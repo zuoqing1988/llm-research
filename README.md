@@ -10,6 +10,7 @@
 
 - [通用大模型端到端生产工序全景（融合版·2026年）](https://zuoqing1988.github.io/llm-research/llm-production-pipeline-2026.html)
 - [前沿结构探索技术讲稿（详细版·2026年）](https://zuoqing1988.github.io/llm-research/frontier-architecture-2026.html)
+- [大模型 Infra 全景调研（深度融合版·2026年）](https://zuoqing1988.github.io/llm-research/llm-infra-2026.html)
 - [决策模型（System One / JEV）文献综述（融合版·2026年）](https://zuoqing1988.github.io/llm-research/decision-review-2026.html)
 - [端侧大模型全景调研（深度融合版·2026年）](https://zuoqing1988.github.io/llm-research/on-device-llm-2026.html)
 - [检索模型全景调研（2026年）](https://zuoqing1988.github.io/llm-research/retrieval-models-2026.html)
@@ -21,6 +22,7 @@
 | `index.html` | 站点入口页（按年份分组） |
 | `llm-production-pipeline-2026.html` | 通用大模型端到端生产工序全景（融合版·2026年） |
 | `frontier-architecture-2026.html` | 前沿结构探索技术讲稿（详细版·2026年） |
+| `llm-infra-2026.html` | 大模型 Infra 全景调研（深度融合版·2026年） |
 | `decision-review-2026.html` | 决策模型文献综述（融合版·2026年） |
 | `on-device-llm-2026.html` | 端侧大模型全景调研（深度融合版·2026年） |
 | `retrieval-models-2026.html` | 检索模型全景调研（2026年） |
