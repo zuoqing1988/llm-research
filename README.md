@@ -14,6 +14,7 @@
 - [大模型 Infra 全景调研（2026年）](https://zuoqing1988.github.io/llm-research/llm-infra-2026.html) — 正文约 31.5 万字 · 附录约 13.2 万字 · 全文约 44.7 万字
 - [Omni 与全双工全景调研（2026年）：从 GPT-4o 到 Skydive](https://zuoqing1988.github.io/llm-research/omni-duplex-2026.html) — 正文约 31.8 万字 · 附录约 5.4 万字 · 全文约 37.3 万字
 - [文生图与文生视频全景调研（2026年）](https://zuoqing1988.github.io/llm-research/text-to-image-video-2026.html) — 正文约 29.6 万字 · 附录约 3.4 万字 · 全文约 33.0 万字
+- [视频理解技术全景调研（2026年）：预算、时序证据与可核验交付](https://zuoqing1988.github.io/llm-research/video-understanding-2026.html) — 正文约 29.6 万字 · 附录约 4.0 万字 · 全文约 33.6 万字
 - [端侧大模型全景调研（2026年）](https://zuoqing1988.github.io/llm-research/on-device-llm-2026.html) — 正文约 12.4 万字 · 附录约 7.3 万字 · 全文约 19.7 万字
 - [决策模型（System One / JEV）文献综述（2026年）](https://zuoqing1988.github.io/llm-research/decision-review-2026.html) — 正文约 7.4 万字 · 附录约 1.9 万字 · 全文约 9.3 万字
 - [检索模型全景调研（2026年）](https://zuoqing1988.github.io/llm-research/retrieval-models-2026.html) — 正文约 4.3 万字 · 附录约 4.0 万字 · 全文约 8.2 万字
@@ -31,6 +32,7 @@
 | `llm-infra-2026.html` | 大模型 Infra 全景调研（2026年） |
 | `omni-duplex-2026.html` | Omni 与全双工全景调研（2026年）：从 GPT-4o 到 Skydive |
 | `text-to-image-video-2026.html` | 文生图与文生视频全景调研（2026年） |
+| `video-understanding-2026.html` | 视频理解技术全景调研（2026年）：预算、时序证据与可核验交付 |
 | `on-device-llm-2026.html` | 端侧大模型全景调研（2026年） |
 | `decision-review-2026.html` | 决策模型文献综述（2026年） |
 | `retrieval-models-2026.html` | 检索模型全景调研（2026年） |
