@@ -15,6 +15,8 @@
 - [端侧大模型全景调研（深度融合版·2026年）](https://zuoqing1988.github.io/llm-research/on-device-llm-2026.html) — 正文约 12.4 万字 · 附录约 7.3 万字 · 全文约 19.7 万字
 - [决策模型（System One / JEV）文献综述（融合版·2026年）](https://zuoqing1988.github.io/llm-research/decision-review-2026.html) — 正文约 7.4 万字 · 附录约 1.9 万字 · 全文约 9.3 万字
 - [检索模型全景调研（2026年）](https://zuoqing1988.github.io/llm-research/retrieval-models-2026.html) — 正文约 4.3 万字 · 附录约 4.0 万字 · 全文约 8.2 万字
+- [文生图与文生视频全景调研（2026年）](https://zuoqing1988.github.io/llm-research/text-to-image-video-2026.html) — 正文约 29.1 万字 · 附录约 3.3 万字 · 全文约 32.4 万字
+- [LLM/VLM 智能起源科普读本（2026年）：原理演进、多模态与推理智能](https://zuoqing1988.github.io/llm-research/llm-vlm-origins-2026.html) — 正文约 13.7 万字 · 附录约 1.9 万字 · 全文约 15.6 万字
 
 > 字数按汉字与英文/数字词粗计，不含标点、空白、目录与图内文字；正文为附录之前的全部内容，分项四舍五入至 0.1 万字。
 
@@ -30,4 +32,6 @@
 | `on-device-llm-2026.html` | 端侧大模型全景调研（深度融合版·2026年） |
 | `decision-review-2026.html` | 决策模型文献综述（融合版·2026年） |
 | `retrieval-models-2026.html` | 检索模型全景调研（2026年） |
+| `text-to-image-video-2026.html` | 文生图与文生视频全景调研（2026年） |
+| `llm-vlm-origins-2026.html` | LLM/VLM 智能起源科普读本（2026年）：原理演进、多模态与推理智能 |
 | `.nojekyll` | 让 GitHub Pages 原样提供静态文件 |
