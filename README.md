@@ -8,7 +8,7 @@
 
 ## 2026 年版
 
-- [LLM/VLM 智能起源科普读本（2026年）：原理演进、多模态与推理智能](https://zuoqing1988.github.io/llm-research/llm-vlm-origins-2026.html) — 正文约 13.9 万字 · 附录约 2.0 万字 · 全文约 15.8 万字
+- [LLM/VLM 智能起源科普读本（2026年）：原理演进、多模态与推理智能](https://zuoqing1988.github.io/llm-research/llm-vlm-origins-2026.html) — 正文约 7.9 万字 · 附录约 1.9 万字 · 全文约 9.9 万字
 - [通用大模型端到端生产工序全景（融合版·2026年）](https://zuoqing1988.github.io/llm-research/llm-production-pipeline-2026.html) — 正文约 18.2 万字 · 附录约 0.6 万字 · 全文约 18.8 万字
 - [前沿结构探索技术讲稿（详细版·2026年）](https://zuoqing1988.github.io/llm-research/frontier-architecture-2026.html) — 正文约 55.9 万字 · 附录约 0.2 万字 · 全文约 56.1 万字
 - [大模型 Infra 全景调研（深度融合版·2026年）](https://zuoqing1988.github.io/llm-research/llm-infra-2026.html) — 正文约 31.5 万字 · 附录约 13.2 万字 · 全文约 44.7 万字
