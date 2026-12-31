@@ -8,16 +8,16 @@
 
 ## 2026 年版
 
-- [LLM/VLM 智能起源（2026年）](https://zuoqing1988.github.io/llm-research/llm-vlm-origins-2026.html) — 正文约 8.1 万字 · 附录约 2.0 万字 · 全文约 10.1 万字
-- 通用大模型端到端生产工序全景（2026年）— [完整版 18.8 万字](https://zuoqing1988.github.io/llm-research/llm-production-pipeline-2026.html)（正文约 18.2 万 · 附录约 0.6 万）｜ [精简版 9.3 万字](https://zuoqing1988.github.io/llm-research/llm-production-pipeline-compact-2026.html)（正文约 9.1 万 · 附录约 0.2 万）
-- 前沿结构探索技术讲稿（2026年）— [完整版 56.1 万字](https://zuoqing1988.github.io/llm-research/frontier-architecture-2026.html)（正文约 55.9 万 · 附录约 0.2 万）｜ [精简版 8.7 万字](https://zuoqing1988.github.io/llm-research/frontier-architecture-compact-2026.html)（正文约 8.4 万 · 附录约 0.3 万）
-- 大模型 Infra 全景调研（2026年）— [完整版 44.7 万字](https://zuoqing1988.github.io/llm-research/llm-infra-2026.html)（正文约 31.5 万 · 附录约 13.2 万）｜ [精简版 9.5 万字](https://zuoqing1988.github.io/llm-research/llm-infra-compact-2026.html)（正文约 8.6 万 · 附录约 0.9 万）
-- Omni 与全双工全景调研（2026年）：从 GPT-4o 到 Skydive — [完整版 37.3 万字](https://zuoqing1988.github.io/llm-research/omni-duplex-2026.html)（正文约 31.8 万 · 附录约 5.4 万）｜ [精简版 8.6 万字](https://zuoqing1988.github.io/llm-research/omni-duplex-compact-2026.html)（正文约 8.2 万 · 附录约 0.4 万）
-- 文生图与文生视频全景调研（2026年）— [完整版 33.0 万字](https://zuoqing1988.github.io/llm-research/text-to-image-video-2026.html)（正文约 29.6 万 · 附录约 3.4 万）｜ [精简版 15.5 万字](https://zuoqing1988.github.io/llm-research/text-to-image-video-compact-2026.html)（正文约 14.5 万 · 附录约 1.0 万）
-- 视频理解技术全景调研（2026年）— [完整版 33.7 万字](https://zuoqing1988.github.io/llm-research/video-understanding-2026.html)（正文约 29.0 万 · 附录约 4.7 万）｜ [精简版 19.3 万字](https://zuoqing1988.github.io/llm-research/video-understanding-compact-2026.html)（正文约 16.5 万 · 附录约 2.8 万）
-- 端侧大模型全景调研（2026年）— [完整版 19.7 万字](https://zuoqing1988.github.io/llm-research/on-device-llm-2026.html)（正文约 12.4 万 · 附录约 7.3 万）｜ [精简版 8.4 万字](https://zuoqing1988.github.io/llm-research/on-device-llm-compact-2026.html)（正文约 7.6 万 · 附录约 0.8 万）
-- [决策模型（System One / JEV）文献综述（2026年）](https://zuoqing1988.github.io/llm-research/decision-review-2026.html) — 正文约 7.4 万字 · 附录约 1.9 万字 · 全文约 9.3 万字
-- [检索模型全景调研（2026年）](https://zuoqing1988.github.io/llm-research/retrieval-models-2026.html) — 正文约 4.3 万字 · 附录约 4.0 万字 · 全文约 8.2 万字
+- [LLM/VLM 智能起源（2026年）](https://zuoqing1988.github.io/llm-research/llm-vlm-origins-2026.html) — 正文约 8.3 万字 · 附录约 2.0 万字 · 全文约 10.3 万字
+- 通用大模型端到端生产工序全景（2026年）— [完整版 19.1 万字](https://zuoqing1988.github.io/llm-research/llm-production-pipeline-2026.html)（正文约 18.4 万 · 附录约 0.6 万）｜ [精简版 12.5 万字](https://zuoqing1988.github.io/llm-research/llm-production-pipeline-compact-2026.html)（正文约 12.2 万 · 附录约 0.2 万）
+- 前沿结构探索技术讲稿（2026年）— [完整版 54.1 万字](https://zuoqing1988.github.io/llm-research/frontier-architecture-2026.html)（正文约 50.1 万 · 附录约 4.0 万）｜ [精简版 42.0 万字](https://zuoqing1988.github.io/llm-research/frontier-architecture-compact-2026.html)（正文约 39.0 万 · 附录约 3.0 万）
+- 大模型 Infra 全景调研（2026年）— [完整版 46.1 万字](https://zuoqing1988.github.io/llm-research/llm-infra-2026.html)（正文约 32.4 万 · 附录约 13.7 万）｜ [精简版 15.4 万字](https://zuoqing1988.github.io/llm-research/llm-infra-compact-2026.html)（正文约 14.1 万 · 附录约 1.2 万）
+- Omni 与全双工全景调研（2026年）：从 GPT-4o 到 Skydive — [完整版 37.9 万字](https://zuoqing1988.github.io/llm-research/omni-duplex-2026.html)（正文约 32.4 万 · 附录约 5.6 万）｜ [精简版 13.8 万字](https://zuoqing1988.github.io/llm-research/omni-duplex-compact-2026.html)（正文约 12.5 万 · 附录约 1.3 万）
+- 文生图与文生视频全景调研（2026年）— [完整版 35.7 万字](https://zuoqing1988.github.io/llm-research/text-to-image-video-2026.html)（正文约 31.8 万 · 附录约 3.9 万）｜ [精简版 17.3 万字](https://zuoqing1988.github.io/llm-research/text-to-image-video-compact-2026.html)（正文约 16.1 万 · 附录约 1.2 万）
+- 视频理解技术全景调研（2026年）— [完整版 34.0 万字](https://zuoqing1988.github.io/llm-research/video-understanding-2026.html)（正文约 29.2 万 · 附录约 4.7 万）｜ [精简版 19.8 万字](https://zuoqing1988.github.io/llm-research/video-understanding-compact-2026.html)（正文约 16.9 万 · 附录约 2.9 万）
+- 端侧大模型全景调研（2026年）— [完整版 20.5 万字](https://zuoqing1988.github.io/llm-research/on-device-llm-2026.html)（正文约 12.7 万 · 附录约 7.8 万）｜ [精简版 12.8 万字](https://zuoqing1988.github.io/llm-research/on-device-llm-compact-2026.html)（正文约 11.8 万 · 附录约 1.0 万）
+- [决策模型（System One / JEV）文献综述（2026年）](https://zuoqing1988.github.io/llm-research/decision-review-2026.html) — 正文约 7.9 万字 · 附录约 2.0 万字 · 全文约 9.8 万字
+- [检索模型全景调研（2026年）](https://zuoqing1988.github.io/llm-research/retrieval-models-2026.html) — 正文约 4.3 万字 · 附录约 4.0 万字 · 全文约 8.3 万字
 
 > 字数按汉字与英文/数字词粗计，不含标点、空白、目录与图内文字；正文为附录之前的全部内容，分项四舍五入至 0.1 万字。
 

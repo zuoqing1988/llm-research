@@ -81,11 +81,11 @@ main figure svg { width:100%; height:auto; }
 .formula sub, .formula sup { font-size:.72em; line-height:0; }
 .formula .fcomment { color:#64748b; font-size:.82em; font-family:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; }
 .formula sub sub, .formula sup sub, .formula sub sup, .formula sup sup { font-size:1em; }
-</style></head><body><div id="layout"><nav id="sidebar"><div class="brand">端侧大模型全景调研<br/>2026年</div><div class="gen-time">生成时间：2026-12-29 14:42:50 UTC+08:00</div><input class="toc-filter" id="toc-filter" placeholder="筛选章节标题…" type="text"/><div class="nav-tools"><button id="expand-all" type="button">全部展开</button><button id="collapse-all" type="button">全部收起</button></div><a class="toc-h2" href="#目录">目录</a><div class="nav-row"><a class="toc-h1" href="#端侧大模型全景调研2026年">端侧大模型全景调研（2026年）</a></div><div class="nav-row"><a class="toc-h1" href="#引言从能跑到持续干活端侧大模型的约束驱动问题链">引言：从“能跑”到“持续干活”——端侧大模型的约束驱动问题链</a><button aria-label="展开或收起 引言：从“能跑”到“持续干活”——端侧大模型的约束驱动问题链" class="nav-toggle" data-target="toc-sub-1" type="button">▸</button></div><div class="toc-sub" id="toc-sub-1"><a class="toc-h2" href="#01-三个原始矛盾为什么端侧不是小号云端">0.1 三个原始矛盾：为什么端侧不是“小号云端”</a><a class="toc-h2" href="#02-问题链从端云差异到演化路线再到端云反哺">0.2 问题链：从端云差异到演化路线，再到端云反哺</a><a class="toc-h2" href="#03-核心判断十条2026-年底的真实水位">0.3 核心判断十条：2026 年底的真实水位</a><a class="toc-h2" href="#04-关键数字速查与全篇阅读地图">0.4 关键数字速查与全篇阅读地图</a><a class="toc-h2" href="#05-证据分级口径纪律与阅读边界">0.5 证据分级、口径纪律与阅读边界</a></div><div class="nav-row"><a class="toc-h1" href="#1-端云之别与演化主线差异驱动与物理账本">1. 端云之别与演化主线：差异、驱动与物理账本</a><button aria-label="展开或收起 1. 端云之别与演化主线：差异、驱动与物理账本" class="nav-toggle" data-target="toc-sub-2" type="button">▸</button></div><div class="toc-sub" id="toc-sub-2"><a class="toc-h2" href="#11-端侧与服务端两种计算问题的主要区别">1.1 端侧与服务端：两种计算问题的主要区别</a><a class="toc-h2" href="#12-演化路线与驱动因素端边云分层与演进逻辑">1.2 演化路线与驱动因素：端、边、云分层与演进逻辑</a><a class="toc-h2" href="#13-演化动机与代价边界为什么值得放到端侧">1.3 演化动机与代价边界：为什么值得放到端侧</a><a class="toc-h2" href="#14-预填充与解码的物理分野与五条不等式">1.4 预填充与解码的物理分野与五条不等式</a><a class="toc-h2" href="#15-带宽上限的算式与实测校准">1.5 带宽上限的算式与实测校准</a><a class="toc-h2" href="#16-权重账标称4-bit并不是真的-4-bpw">1.6 权重账：标称“4-bit”并不是真的 4 bpw</a><a class="toc-h2" href="#17-kv-缓存账为什么标称-128k-在手机上往往不可用">1.7 KV 缓存账：为什么标称 128K 在手机上往往不可用</a><a class="toc-h2" href="#18-运行时与峰值内存系统配额才是隐形天花板">1.8 运行时与峰值内存：系统配额才是隐形天花板</a><a class="toc-h2" href="#19-功耗热与持续性能峰值只能维持几分钟">1.9 功耗、热与持续性能：峰值只能维持几分钟</a><a class="toc-h2" href="#110-五条不等式联立五档参考配置怎么定">1.10 五条不等式联立：五档参考配置怎么定</a></div><div class="nav-row"><a class="toc-h1" href="#2-硬件底座与端侧算力平台">2. 硬件底座与端侧算力平台</a><button aria-label="展开或收起 2. 硬件底座与端侧算力平台" class="nav-toggle" data-target="toc-sub-3" type="button">▸</button></div><div class="toc-sub" id="toc-sub-3"><a class="toc-h2" href="#21-硬件演进主线与-tops-口径陷阱">2.1 硬件演进主线与 TOPS 口径陷阱</a><a class="toc-h2" href="#22-手机-soc-全景表20232026">2.2 手机 SoC 全景表（2023–2026）</a><a class="toc-h2" href="#23-npu-微架构为什么标量向量张量缺一不可">2.3 NPU 微架构：为什么“标量+向量+张量”缺一不可</a><a class="toc-h2" href="#24-其他厂商-npu-路线对比与-lpddr6-内存子系统">2.4 其他厂商 NPU 路线对比与 LPDDR6 内存子系统</a><a class="toc-h2" href="#25-pc--mac--工作站平台统一内存是本地大模型的胜负手">2.5 PC / Mac / 工作站平台：统一内存是本地大模型的胜负手</a><a class="toc-h2" href="#26-边缘嵌入式开发板与-mcu--tinyml">2.6 边缘、嵌入式、开发板与 MCU / TinyML</a><a class="toc-h2" href="#27-汽车座舱与智驾平台">2.7 汽车座舱与智驾平台</a><a class="toc-h2" href="#28-硬件选型速查先看三个数">2.8 硬件选型速查：先看三个数</a></div><div class="nav-row"><a class="toc-h1" href="#3-模型谱系架构取舍与能力水位">3. 模型谱系、架构取舍与能力水位</a><button aria-label="展开或收起 3. 模型谱系、架构取舍与能力水位" class="nav-toggle" data-target="toc-sub-4" type="button">▸</button></div><div class="toc-sub" id="toc-sub-4"><a class="toc-h2" href="#31-三个参数口径与两条主路线">3.1 三个参数口径与两条主路线</a><a class="toc-h2" href="#32-面向端侧的六大结构性取舍收益从哪里来代价付在哪里">3.2 面向端侧的六大结构性取舍：收益从哪里来，代价付在哪里</a><a class="toc-h2" href="#33-两大主力正面对比qwen35-4b-vs-gemma-4-e4b">3.3 两大主力正面对比：Qwen3.5-4B vs Gemma 4 E4B</a><a class="toc-h2" href="#34-主力家族代表速查与全量规格目录导航">3.4 主力家族代表速查与全量规格目录导航</a><a class="toc-h2" href="#35-厂商内置端侧模型os-级为主aion-instruct-已开源-mit-权重">3.5 厂商内置端侧模型（OS 级为主；Aion Instruct 已开源 MIT 权重）</a><a class="toc-h2" href="#36-按参数档位与设备内存的模型选型速查">3.6 按参数档位与设备内存的模型选型速查</a><a class="toc-h2" href="#37-为什么厂商基准分数不能直接当跨厂商排行榜">3.7 为什么厂商基准分数不能直接当跨厂商排行榜</a><a class="toc-h2" href="#38-两代主力模型官方分数表口径与可比性说明">3.8 两代主力模型官方分数表（口径与可比性说明）</a><a class="toc-h2" href="#39-经典小模型公开分数对照与小模型-vs-大模型的五档差距">3.9 经典小模型公开分数对照与小模型 vs 大模型的五档差距</a><a class="toc-h2" href="#310-1b-以下断崖到底在哪里参数断崖知识断崖与任务断崖">3.10 “1B 以下断崖”到底在哪里：参数断崖、知识断崖与任务断崖</a><a class="toc-h2" href="#311-端侧能力边界速查什么任务今天就能做什么别勉强">3.11 端侧能力边界速查：什么任务今天就能做，什么别勉强</a></div><div class="nav-row"><a class="toc-h1" href="#4-模型压缩量化低比特-qat蒸馏与剪枝">4. 模型压缩：量化、低比特 QAT、蒸馏与剪枝</a><button aria-label="展开或收起 4. 模型压缩：量化、低比特 QAT、蒸馏与剪枝" class="nav-toggle" data-target="toc-sub-5" type="button">▸</button></div><div class="toc-sub" id="toc-sub-5"><a class="toc-h2" href="#41-四个杠杆与推理加速的对照">4.1 四个杠杆与推理加速的对照</a><a class="toc-h2" href="#42-训练后量化ptq方法谱系精度开销与端侧适配">4.2 训练后量化（PTQ）方法谱系：精度、开销与端侧适配</a><a class="toc-h2" href="#43-gguf-量化格式谱系kld-与打包选择">4.3 GGUF 量化格式谱系、KLD 与打包选择</a><a class="toc-h2" href="#44-小模型量化敏感度与能力断崖平均分掩盖了什么">4.4 小模型量化敏感度与能力断崖：平均分掩盖了什么</a><a class="toc-h2" href="#45-qat量化感知训练与低比特原生训练为什么-2-bit-必须-qat">4.5 QAT（量化感知训练）与低比特原生训练：为什么 2-bit 必须 QAT</a><a class="toc-h2" href="#46-极限低比特与-158-bitbitnetbitnetcppt-mac-与生态现实">4.6 极限低比特与 1.58-bit：BitNet、bitnet.cpp、T-MAC 与生态现实</a><a class="toc-h2" href="#47-fp8-与-fp4nvfp4--mxfp4格式对比">4.7 FP8 与 FP4（NVFP4 / MXFP4）格式对比</a><a class="toc-h2" href="#48-知识蒸馏与合成数据小模型能力密度的来源">4.8 知识蒸馏与合成数据：小模型能力密度的来源</a><a class="toc-h2" href="#49-剪枝与稀疏为什么端侧小模型一剪就伤">4.9 剪枝与稀疏：为什么端侧小模型“一剪就伤”</a></div><div class="nav-row"><a class="toc-h1" href="#5-推理加速与运行时优化">5. 推理加速与运行时优化</a><button aria-label="展开或收起 5. 推理加速与运行时优化" class="nav-toggle" data-target="toc-sub-6" type="button">▸</button></div><div class="toc-sub" id="toc-sub-6"><a class="toc-h2" href="#51-kv-cache-压缩数值量化与-token-驱逐正交但假设有前提">5.1 KV Cache 压缩：数值量化与 token 驱逐正交，但假设有前提</a><a class="toc-h2" href="#52-kv-量化的工程现实省内存不总是白捡">5.2 KV 量化的工程现实：省内存不总是白捡</a><a class="toc-h2" href="#53-npu-上的-llm-推理prefill-卸载与混合执行">5.3 NPU 上的 LLM 推理：prefill 卸载与混合执行</a><a class="toc-h2" href="#54-投机解码的数学接受率决定一切草稿太深反而变慢">5.4 投机解码的数学：接受率决定一切，草稿太深反而变慢</a><a class="toc-h2" href="#55-三条主力路线与自投机mtpeagle-3dflash-与-n-gram">5.5 三条主力路线与自投机：MTP、EAGLE-3、DFlash 与 n-gram</a><a class="toc-h2" href="#56-厂商与社区端侧投机实测数据统一口径后">5.6 厂商与社区端侧投机实测数据（统一口径后）</a><a class="toc-h2" href="#57-跨设备与端云推测解码广域网下为什么不划算">5.7 跨设备与端云推测解码：广域网下为什么不划算</a><a class="toc-h2" href="#58-稀疏激活与-powerinfer-2版本差异与内存真相">5.8 稀疏激活与 PowerInfer-2：版本差异与内存真相</a><a class="toc-h2" href="#59-闪存专家流式与把-nand-当第二内存2026-年的产品化形态">5.9 闪存专家流式与“把 NAND 当第二内存”：2026 年的产品化形态</a><a class="toc-h2" href="#510-运行时与-kernel-层优化清单">5.10 运行时与 kernel 层优化清单</a></div><div class="nav-row"><a class="toc-h1" href="#6-推理引擎框架-sdk-与操作系统生态">6. 推理引擎、框架 SDK 与操作系统生态</a><button aria-label="展开或收起 6. 推理引擎、框架 SDK 与操作系统生态" class="nav-toggle" data-target="toc-sub-7" type="button">▸</button></div><div class="toc-sub" id="toc-sub-7"><a class="toc-h2" href="#61-五层部署栈与-2026-年四个结构性变化">6.1 五层部署栈与 2026 年四个结构性变化</a><a class="toc-h2" href="#62-通用端侧推理引擎主表">6.2 通用端侧推理引擎主表</a><a class="toc-h2" href="#63-模型格式图编译与内存管理对照">6.3 模型格式、图编译与内存管理对照</a><a class="toc-h2" href="#64-apple-生态core-aimlxfoundation-models-与-ane-现实">6.4 Apple 生态：Core AI、MLX、Foundation Models 与 ANE 现实</a><a class="toc-h2" href="#65-android-与-google-栈aicoreml-kit-genailitert-lm">6.5 Android 与 Google 栈：AICore、ML Kit GenAI、LiteRT-LM</a><a class="toc-h2" href="#66-微软-windows高通与联发科-sdk-的现实坑">6.6 微软 Windows、高通与联发科 SDK 的现实坑</a><a class="toc-h2" href="#67-浏览器与-web-端免后端但受配额与浏览器限制">6.7 浏览器与 Web 端：免后端但受配额与浏览器限制</a><a class="toc-h2" href="#68-引擎选型矩阵与为什么很多团队最后退回-llamacpp">6.8 引擎选型矩阵与“为什么很多团队最后退回 llama.cpp”</a><a class="toc-h2" href="#69-工具链层面的五大工程风险与防范">6.9 工具链层面的五大工程风险与防范</a></div><div class="nav-row"><a class="toc-h1" href="#7-端侧训练记忆与智能体应用架构">7. 端侧训练、记忆与智能体应用架构</a><button aria-label="展开或收起 7. 端侧训练、记忆与智能体应用架构" class="nav-toggle" data-target="toc-sub-8" type="button">▸</button></div><div class="toc-sub" id="toc-sub-8"><a class="toc-h2" href="#71-模型分发后台执行与版本绑定的系统级硬约束ios--android-工程现实">7.1 模型分发、后台执行与版本绑定的系统级硬约束（iOS / Android 工程现实）</a><a class="toc-h2" href="#72-端侧记忆系统个性化真正的工程主战场">7.2 端侧记忆系统：个性化真正的工程主战场</a><a class="toc-h2" href="#73-端侧-rag-全链路内存时延与索引治理">7.3 端侧 RAG 全链路：内存、时延与索引治理</a><a class="toc-h2" href="#74-手机上微调-3b-模型一篇论文给出的完整工程画像">7.4 手机上微调 3B 模型：一篇论文给出的完整工程画像</a><a class="toc-h2" href="#75-峰值内存压缩与零阶优化绕过反向传播的字节墙">7.5 峰值内存压缩与零阶优化：绕过反向传播的字节墙</a><a class="toc-h2" href="#76-个性化与联邦微调三条工程路线与生命周期陷阱">7.6 个性化与联邦微调：三条工程路线与生命周期陷阱</a><a class="toc-h2" href="#77-多模态与语音链路级联流水线还是原生全模态">7.7 多模态与语音链路：级联流水线还是原生全模态</a><a class="toc-h2" href="#78-端侧-agent-的预算模型与工具调用工程">7.8 端侧 Agent 的预算模型与工具调用工程</a><a class="toc-h2" href="#79-端侧-gui-agent-与生态墙豆包事件的完整裁决">7.9 端侧 GUI Agent 与“生态墙”：豆包事件的完整裁决</a><a class="toc-h2" href="#710-端云路由与协同怎么决定哪句话在手机上答哪句话上云">7.10 端云路由与协同：怎么决定“哪句话在手机上答、哪句话上云”</a></div><div class="nav-row"><a class="toc-h1" href="#8-性能实测部署实操与验收规范">8. 性能实测、部署实操与验收规范</a><button aria-label="展开或收起 8. 性能实测、部署实操与验收规范" class="nav-toggle" data-target="toc-sub-9" type="button">▸</button></div><div class="toc-sub" id="toc-sub-9"><a class="toc-h2" href="#81-性能测试方法学指标定义与可比条件">8.1 性能测试方法学：指标定义与可比条件</a><a class="toc-h2" href="#82-标准化基准与评测工具全景">8.2 标准化基准与评测工具全景</a><a class="toc-h2" href="#83-基准体系的四大共性缺陷与正确选数原则">8.3 基准体系的四大共性缺陷与正确选数原则</a><a class="toc-h2" href="#84-手机持续负载横评最干净的一组第三方数据">8.4 手机持续负载横评：最干净的一组第三方数据</a><a class="toc-h2" href="#85-同一台手机换引擎差距可以大到-23-倍">8.5 同一台手机换引擎：差距可以大到 2–3 倍</a><a class="toc-h2" href="#86-高通-ai-hub-实测与厂商宣称的口径拆解">8.6 高通 AI Hub 实测与厂商宣称的口径拆解</a><a class="toc-h2" href="#87-pcmac-与边缘平台的实测参考值">8.7 PC、Mac 与边缘平台的实测参考值</a><a class="toc-h2" href="#88-四个常用引擎的调参顺序与避坑要点">8.8 四个常用引擎的调参顺序与避坑要点</a><a class="toc-h2" href="#89-质量量化与安全验收门禁性能合格只是入场券">8.9 质量、量化与安全验收门禁：性能合格只是入场券</a><a class="toc-h2" href="#810-可直接复制使用的验收清单">8.10 可直接复制使用的验收清单</a></div><div class="nav-row"><a class="toc-h1" href="#9-安全隐私保护与合规准入">9. 安全、隐私保护与合规准入</a><button aria-label="展开或收起 9. 安全、隐私保护与合规准入" class="nav-toggle" data-target="toc-sub-10" type="button">▸</button></div><div class="toc-sub" id="toc-sub-10"><a class="toc-h2" href="#91-安全悖论与端侧威胁地图">9.1 “安全悖论”与端侧威胁地图</a><a class="toc-h2" href="#92-侧信道攻击数据不出设备也会被旁路泄露">9.2 侧信道攻击：“数据不出设备”也会被旁路泄露</a><a class="toc-h2" href="#93-防护技术栈tee权重混淆与本地护栏的现实边界">9.3 防护技术栈：TEE、权重混淆与本地护栏的现实边界</a><a class="toc-h2" href="#94-中国合规全景备案标识拟人化与-42-号文">9.4 中国合规全景：备案、标识、拟人化与 42 号文</a><a class="toc-h2" href="#95-欧盟-ai-act-与-regulation-eu-20261744-修订后的最新规则">9.5 欧盟 AI Act 与 Regulation (EU) 2026/1744 修订后的最新规则</a><a class="toc-h2" href="#96-模型许可证与商用合规与开源许可风险区分">9.6 模型许可证与商用合规（与开源许可风险区分）</a><a class="toc-h2" href="#97-端侧产品合规落地清单8-条可执行项">9.7 端侧产品合规落地清单（8 条可执行项）</a></div><div class="nav-row"><a class="toc-h1" href="#10-应用场景产业市场与商业成本模型">10. 应用场景、产业市场与商业成本模型</a><button aria-label="展开或收起 10. 应用场景、产业市场与商业成本模型" class="nav-toggle" data-target="toc-sub-11" type="button">▸</button></div><div class="toc-sub" id="toc-sub-11"><a class="toc-h2" href="#101-六大场景族与为什么必须是端侧">10.1 六大场景族与“为什么必须是端侧”</a><a class="toc-h2" href="#102-端侧-vs-云端成本结构倒挂测算与商业闭环">10.2 端侧 vs 云端：成本结构、倒挂测算与商业闭环</a><a class="toc-h2" href="#103-商业模式现实端侧到底靠什么赚钱">10.3 商业模式现实：端侧到底靠什么赚钱</a><a class="toc-h2" href="#104-手机端基础体验已普及ai-还没成为用户换机的第一理由">10.4 手机端：基础体验已普及，AI 还没成为用户换机的第一理由</a><a class="toc-h2" href="#105-ai-pc离线办公与企业知识库是真需求ai-换机叙事被成本打断">10.5 AI PC：离线办公与企业知识库是真需求，AI 换机叙事被成本打断</a><a class="toc-h2" href="#106-汽车商业验证最扎实的端侧第三空间">10.6 汽车：商业验证最扎实的端侧“第三空间”</a><a class="toc-h2" href="#107-机器人与物理-ai端侧大模型的高算力分支">10.7 机器人与物理 AI：端侧大模型的“高算力分支”</a><a class="toc-h2" href="#108-可穿戴ai-眼镜耳机与-ai-玩具高增速与高退货并存">10.8 可穿戴、AI 眼镜、耳机与 AI 玩具：高增速与高退货并存</a><a class="toc-h2" href="#109-行业垂直与-iot-边缘场景数据不出域的溢价市场">10.9 行业垂直与 IoT 边缘场景：数据不出域的溢价市场</a><a class="toc-h2" href="#1010-存储超级周期价格涨幅序列bom-结构与采购价真伪">10.10 存储超级周期：价格涨幅序列、BOM 结构与采购价真伪</a><a class="toc-h2" href="#1011-市场与成本数据的典型口径冲突为什么会算错账">10.11 市场与成本数据的典型口径冲突：为什么会“算错账”</a><a class="toc-h2" href="#1012-ai-手机与手机大盘口径表与预测修订时间线">10.12 AI 手机与手机大盘：口径表与预测修订时间线</a><a class="toc-h2" href="#1013-ai-pc口径分层与114-亿43机构误标辨析">10.13 AI PC：口径分层与“1.14 亿/43%”机构误标辨析</a><a class="toc-h2" href="#1014-soc-竞争格局与份额区分全部手机-soc与genai-soc">10.14 SoC 竞争格局与份额（区分“全部手机 SoC”与“GenAI SoC”）</a></div><div class="nav-row"><a class="toc-h1" href="#11-迁移边界落地路线与前沿趋势">11. 迁移边界、落地路线与前沿趋势</a><button aria-label="展开或收起 11. 迁移边界、落地路线与前沿趋势" class="nav-toggle" data-target="toc-sub-12" type="button">▸</button></div><div class="toc-sub" id="toc-sub-12"><a class="toc-h2" href="#111-迁移性总表端侧小模型能外推什么不能外推什么">11.1 迁移性总表：端侧小模型能外推什么、不能外推什么</a><a class="toc-h2" href="#112-选型决策先决定放不放端侧再选模型内存与引擎">11.2 选型决策：先决定放不放端侧，再选模型、内存与引擎</a><a class="toc-h2" href="#113-四套典型落地方案模板可直接裁剪">11.3 四套典型落地方案模板（可直接裁剪）</a><a class="toc-h2" href="#114-90-天落地路线图模板">11.4 90 天落地路线图（模板）</a><a class="toc-h2" href="#115-端到端落地决策八步清单按执行顺序">11.5 端到端落地决策八步清单（按执行顺序）</a><a class="toc-h2" href="#116-状态盘点已基本解决-vs-仍是硬瓶颈">11.6 状态盘点：已基本解决 vs 仍是硬瓶颈</a><a class="toc-h2" href="#117-十二个系统性挑战总表">11.7 十二个系统性挑战总表</a><a class="toc-h2" href="#118-探索性价比与优先级排序p0p3">11.8 探索性价比与优先级排序（P0–P3）</a><a class="toc-h2" href="#119-学术空白清单值得投入研究的真问题">11.9 学术空白清单（值得投入研究的真问题）</a><a class="toc-h2" href="#1110-学术脉络与核心文献坐标">11.10 学术脉络与核心文献坐标</a><a class="toc-h2" href="#1111-趋势判断20272030方向分层与置信度">11.11 趋势判断（2027–2030）：方向分层与置信度</a><a class="toc-h2" href="#1112-回到第-1-章六组驱动因素与五条不等式的-2026-年底对账">11.12 回到第 1 章：六组驱动因素与五条不等式的 2026 年底对账</a></div><div class="nav-row"><a class="toc-h1" href="#附录-a-术语表">附录 A 术语表</a><button aria-label="展开或收起 附录 A 术语表" class="nav-toggle" data-target="toc-sub-13" type="button">▸</button></div><div class="toc-sub" id="toc-sub-13"><a class="toc-h2" href="#a1-模型与架构">A.1 模型与架构</a><a class="toc-h2" href="#a2-量化与压缩">A.2 量化与压缩</a><a class="toc-h2" href="#a3-推理与性能">A.3 推理与性能</a><a class="toc-h2" href="#a4-硬件与平台">A.4 硬件与平台</a><a class="toc-h2" href="#a5-安全隐私与合规">A.5 安全、隐私与合规</a><a class="toc-h2" href="#a6-端侧大模型高频扩展术语">A.6 端侧大模型高频扩展术语</a></div><div class="nav-row"><a class="toc-h1" href="#附录-b-速查换算与部署一页速查">附录 B 速查换算与部署一页速查</a><button aria-label="展开或收起 附录 B 速查换算与部署一页速查" class="nav-toggle" data-target="toc-sub-14" type="button">▸</button></div><div class="toc-sub" id="toc-sub-14"><a class="toc-h2" href="#b1-权重裸体积速算">B.1 权重裸体积速算</a><a class="toc-h2" href="#b2-decode-速度速算">B.2 decode 速度速算</a><a class="toc-h2" href="#b3-常用单位换算">B.3 常用单位换算</a><a class="toc-h2" href="#b4-按标称内存档位的可用内存与模型预算经验表">B.4 按标称内存档位的可用内存与模型预算经验表</a><a class="toc-h2" href="#b5-按设备内存档位的默认配置速查">B.5 按设备内存档位的默认配置速查</a><a class="toc-h2" href="#b6-上机前十项核对清单">B.6 上机前十项核对清单</a><a class="toc-h2" href="#b7-常见口径陷阱速查">B.7 常见口径陷阱速查</a><a class="toc-h2" href="#b8-进阶备查引擎命令参数与遥测字段模板">B.8 进阶备查：引擎命令、参数与遥测字段模板</a></div><div class="nav-row"><a class="toc-h1" href="#附录-c-常见问题faq20-问">附录 C 常见问题（FAQ，20 问）</a><button aria-label="展开或收起 附录 C 常见问题（FAQ，20 问）" class="nav-toggle" data-target="toc-sub-15" type="button">▸</button></div><div class="toc-sub" id="toc-sub-15"><a class="toc-h2" href="#c1-基础问答q1q15">C.1 基础问答（Q1–Q15）</a><a class="toc-h2" href="#c2-高频进阶问答q16q20">C.2 高频进阶问答（Q16–Q20）</a></div><div class="nav-row"><a class="toc-h1" href="#附录-d-参考文献与一手来源">附录 D 参考文献与一手来源</a><button aria-label="展开或收起 附录 D 参考文献与一手来源" class="nav-toggle" data-target="toc-sub-16" type="button">▸</button></div><div class="toc-sub" id="toc-sub-16"><a class="toc-h2" href="#d1-综述与学术论文">D.1 综述与学术论文</a><a class="toc-h2" href="#d2-官方规格与产品发布">D.2 官方规格与产品发布</a><a class="toc-h2" href="#d3-框架工具链与基准">D.3 框架、工具链与基准</a><a class="toc-h2" href="#d4-压缩与推理优化论文">D.4 压缩与推理优化论文</a><a class="toc-h2" href="#d5-市场数据与媒体来源二手与媒体线索注意证据分级">D.5 市场数据与媒体来源（二手与媒体线索，注意证据分级）</a><a class="toc-h2" href="#d6-模型配置官方芯片法规原文与深读论文">D.6 模型配置、官方芯片、法规原文与深读论文</a><a class="toc-h2" href="#d7-市场与存储机构一手来源">D.7 市场与存储机构一手来源</a></div><div class="nav-row"><a class="toc-h1" href="#附录-e-常见误传证伪与数据口径说明">附录 E 常见误传证伪与数据口径说明</a><button aria-label="展开或收起 附录 E 常见误传证伪与数据口径说明" class="nav-toggle" data-target="toc-sub-17" type="button">▸</button></div><div class="toc-sub" id="toc-sub-17"><a class="toc-h2" href="#e1-常见误传与已证伪说法对照">E.1 常见误传与已证伪说法对照</a><a class="toc-h2" href="#e2-未获一手确认的数据与口径留白">E.2 未获一手确认的数据与口径留白</a><a class="toc-h2" href="#e3-关键发布与政策时间线">E.3 关键发布与政策时间线</a></div><div class="nav-row"><a class="toc-h1" href="#附录-f-端侧模型全规格参考目录">附录 F 端侧模型全规格参考目录</a><button aria-label="展开或收起 附录 F 端侧模型全规格参考目录" class="nav-toggle" data-target="toc-sub-18" type="button">▸</button></div><div class="toc-sub" id="toc-sub-18"><a class="toc-h2" href="#f1-开源端侧通用与代码模型全目录按设备档位与规格分层">F.1 开源端侧通用与代码模型全目录（按设备档位与规格分层）</a><a class="toc-h2" href="#f2-端侧多模态全模态与专项模型全目录">F.2 端侧多模态、全模态与专项模型全目录</a></div></nav><main><h1 id="端侧大模型全景调研2026年">端侧大模型全景调研（2026年）</h1>
+</style></head><body><div id="layout"><nav id="sidebar"><div class="brand">端侧大模型全景调研<br/>2026年</div><div class="gen-time">生成时间：2026-12-31 18:47:32 UTC+08:00</div><input class="toc-filter" id="toc-filter" placeholder="筛选章节标题…" type="text"/><div class="nav-tools"><button id="expand-all" type="button">全部展开</button><button id="collapse-all" type="button">全部收起</button></div><a class="toc-h2" href="#目录">目录</a><div class="nav-row"><a class="toc-h1" href="#端侧大模型全景调研2026年">端侧大模型全景调研（2026年）</a></div><div class="nav-row"><a class="toc-h1" href="#引言从能跑到持续干活端侧大模型的约束驱动问题链">引言：从“能跑”到“持续干活”——端侧大模型的约束驱动问题链</a><button aria-label="展开或收起 引言：从“能跑”到“持续干活”——端侧大模型的约束驱动问题链" class="nav-toggle" data-target="toc-sub-1" type="button">▸</button></div><div class="toc-sub" id="toc-sub-1"><a class="toc-h2" href="#01-三个原始矛盾为什么端侧不是小号云端">0.1 三个原始矛盾：为什么端侧不是“小号云端”</a><a class="toc-h2" href="#02-问题链从端云差异到演化路线再到端云反哺">0.2 问题链：从端云差异到演化路线，再到端云反哺</a><a class="toc-h2" href="#03-核心判断十条2026-年底的真实水位">0.3 核心判断十条：2026 年底的真实水位</a><a class="toc-h2" href="#04-关键数字速查与全篇阅读地图">0.4 关键数字速查与全篇阅读地图</a><a class="toc-h2" href="#05-证据分级口径纪律与阅读边界">0.5 证据分级、口径纪律与阅读边界</a></div><div class="nav-row"><a class="toc-h1" href="#1-端云之别与演化主线差异驱动与物理账本">1. 端云之别与演化主线：差异、驱动与物理账本</a><button aria-label="展开或收起 1. 端云之别与演化主线：差异、驱动与物理账本" class="nav-toggle" data-target="toc-sub-2" type="button">▸</button></div><div class="toc-sub" id="toc-sub-2"><a class="toc-h2" href="#11-端侧与服务端两种计算问题的主要区别">1.1 端侧与服务端：两种计算问题的主要区别</a><a class="toc-h2" href="#12-演化路线与驱动因素端边云分层与演进逻辑">1.2 演化路线与驱动因素：端、边、云分层与演进逻辑</a><a class="toc-h2" href="#13-演化动机与代价边界为什么值得放到端侧">1.3 演化动机与代价边界：为什么值得放到端侧</a><a class="toc-h2" href="#14-预填充与解码的物理分野与五条不等式">1.4 预填充与解码的物理分野与五条不等式</a><a class="toc-h2" href="#15-带宽上限的算式与实测校准">1.5 带宽上限的算式与实测校准</a><a class="toc-h2" href="#16-权重账标称4-bit并不是真的-4-bpw">1.6 权重账：标称“4-bit”并不是真的 4 bpw</a><a class="toc-h2" href="#17-kv-缓存账为什么标称-128k-在手机上往往不可用">1.7 KV 缓存账：为什么标称 128K 在手机上往往不可用</a><a class="toc-h2" href="#18-运行时与峰值内存系统配额才是隐形天花板">1.8 运行时与峰值内存：系统配额才是隐形天花板</a><a class="toc-h2" href="#19-功耗热与持续性能峰值只能维持几分钟">1.9 功耗、热与持续性能：峰值只能维持几分钟</a><a class="toc-h2" href="#110-五条不等式联立五档参考配置怎么定">1.10 五条不等式联立：五档参考配置怎么定</a></div><div class="nav-row"><a class="toc-h1" href="#2-硬件底座与端侧算力平台">2. 硬件底座与端侧算力平台</a><button aria-label="展开或收起 2. 硬件底座与端侧算力平台" class="nav-toggle" data-target="toc-sub-3" type="button">▸</button></div><div class="toc-sub" id="toc-sub-3"><a class="toc-h2" href="#21-硬件演进主线与-tops-口径陷阱">2.1 硬件演进主线与 TOPS 口径陷阱</a><a class="toc-h2" href="#22-手机-soc-全景表20232026">2.2 手机 SoC 全景表（2023–2026）</a><a class="toc-h2" href="#23-npu-微架构为什么标量向量张量缺一不可">2.3 NPU 微架构：为什么“标量+向量+张量”缺一不可</a><a class="toc-h2" href="#24-其他厂商-npu-路线对比与-lpddr6-内存子系统">2.4 其他厂商 NPU 路线对比与 LPDDR6 内存子系统</a><a class="toc-h2" href="#25-pc--mac--工作站平台统一内存是本地大模型的胜负手">2.5 PC / Mac / 工作站平台：统一内存是本地大模型的胜负手</a><a class="toc-h2" href="#26-边缘嵌入式开发板与-mcu--tinyml">2.6 边缘、嵌入式、开发板与 MCU / TinyML</a><a class="toc-h2" href="#27-汽车座舱与智驾平台">2.7 汽车座舱与智驾平台</a><a class="toc-h2" href="#28-硬件选型速查先看三个数">2.8 硬件选型速查：先看三个数</a></div><div class="nav-row"><a class="toc-h1" href="#3-模型谱系架构取舍与能力水位">3. 模型谱系、架构取舍与能力水位</a><button aria-label="展开或收起 3. 模型谱系、架构取舍与能力水位" class="nav-toggle" data-target="toc-sub-4" type="button">▸</button></div><div class="toc-sub" id="toc-sub-4"><a class="toc-h2" href="#31-三个参数口径与两条主路线">3.1 三个参数口径与两条主路线</a><a class="toc-h2" href="#32-面向端侧的六大结构性取舍收益从哪里来代价付在哪里">3.2 面向端侧的六大结构性取舍：收益从哪里来，代价付在哪里</a><a class="toc-h2" href="#33-两大主力正面对比qwen35-4b-vs-gemma-4-e4b">3.3 两大主力正面对比：Qwen3.5-4B vs Gemma 4 E4B</a><a class="toc-h2" href="#34-主力家族代表速查与全量规格目录导航">3.4 主力家族代表速查与全量规格目录导航</a><a class="toc-h2" href="#35-厂商内置端侧模型os-级为主aion-instruct-已开源-mit-权重">3.5 厂商内置端侧模型（OS 级为主；Aion Instruct 已开源 MIT 权重）</a><a class="toc-h2" href="#36-按参数档位与设备内存的模型选型速查">3.6 按参数档位与设备内存的模型选型速查</a><a class="toc-h2" href="#37-为什么厂商基准分数不能直接当跨厂商排行榜">3.7 为什么厂商基准分数不能直接当跨厂商排行榜</a><a class="toc-h2" href="#38-两代主力模型官方分数表口径与可比性说明">3.8 两代主力模型官方分数表（口径与可比性说明）</a><a class="toc-h2" href="#39-经典小模型公开分数对照与小模型-vs-大模型的五档差距">3.9 经典小模型公开分数对照与小模型 vs 大模型的五档差距</a><a class="toc-h2" href="#310-1b-以下断崖到底在哪里参数断崖知识断崖与任务断崖">3.10 “1B 以下断崖”到底在哪里：参数断崖、知识断崖与任务断崖</a><a class="toc-h2" href="#311-端侧能力边界速查什么任务今天就能做什么别勉强">3.11 端侧能力边界速查：什么任务今天就能做，什么别勉强</a></div><div class="nav-row"><a class="toc-h1" href="#4-模型压缩量化低比特-qat蒸馏与剪枝">4. 模型压缩：量化、低比特 QAT、蒸馏与剪枝</a><button aria-label="展开或收起 4. 模型压缩：量化、低比特 QAT、蒸馏与剪枝" class="nav-toggle" data-target="toc-sub-5" type="button">▸</button></div><div class="toc-sub" id="toc-sub-5"><a class="toc-h2" href="#41-四个杠杆与推理加速的对照">4.1 四个杠杆与推理加速的对照</a><a class="toc-h2" href="#42-训练后量化ptq方法谱系精度开销与端侧适配">4.2 训练后量化（PTQ）方法谱系：精度、开销与端侧适配</a><a class="toc-h2" href="#43-gguf-量化格式谱系kld-与打包选择">4.3 GGUF 量化格式谱系、KLD 与打包选择</a><a class="toc-h2" href="#44-小模型量化敏感度与能力断崖平均分掩盖了什么">4.4 小模型量化敏感度与能力断崖：平均分掩盖了什么</a><a class="toc-h2" href="#45-qat量化感知训练与低比特原生训练为什么-2-bit-必须-qat">4.5 QAT（量化感知训练）与低比特原生训练：为什么 2-bit 必须 QAT</a><a class="toc-h2" href="#46-极限低比特与-158-bitbitnetbitnetcppt-mac-与生态现实">4.6 极限低比特与 1.58-bit：BitNet、bitnet.cpp、T-MAC 与生态现实</a><a class="toc-h2" href="#47-fp8-与-fp4nvfp4--mxfp4格式对比">4.7 FP8 与 FP4（NVFP4 / MXFP4）格式对比</a><a class="toc-h2" href="#48-知识蒸馏与合成数据小模型能力密度的来源">4.8 知识蒸馏与合成数据：小模型能力密度的来源</a><a class="toc-h2" href="#49-剪枝与稀疏为什么端侧小模型一剪就伤">4.9 剪枝与稀疏：为什么端侧小模型“一剪就伤”</a></div><div class="nav-row"><a class="toc-h1" href="#5-推理加速与运行时优化">5. 推理加速与运行时优化</a><button aria-label="展开或收起 5. 推理加速与运行时优化" class="nav-toggle" data-target="toc-sub-6" type="button">▸</button></div><div class="toc-sub" id="toc-sub-6"><a class="toc-h2" href="#51-kv-cache-压缩数值量化与-token-驱逐正交但假设有前提">5.1 KV Cache 压缩：数值量化与 token 驱逐正交，但假设有前提</a><a class="toc-h2" href="#52-kv-量化的工程现实省内存不总是白捡">5.2 KV 量化的工程现实：省内存不总是白捡</a><a class="toc-h2" href="#53-npu-上的-llm-推理prefill-卸载与混合执行">5.3 NPU 上的 LLM 推理：prefill 卸载与混合执行</a><a class="toc-h2" href="#54-投机解码的数学接受率决定一切草稿太深反而变慢">5.4 投机解码的数学：接受率决定一切，草稿太深反而变慢</a><a class="toc-h2" href="#55-三条主力路线与自投机mtpeagle-3dflash-与-n-gram">5.5 三条主力路线与自投机：MTP、EAGLE-3、DFlash 与 n-gram</a><a class="toc-h2" href="#56-厂商与社区端侧投机实测数据统一口径后">5.6 厂商与社区端侧投机实测数据（统一口径后）</a><a class="toc-h2" href="#57-跨设备与端云推测解码广域网下为什么不划算">5.7 跨设备与端云推测解码：广域网下为什么不划算</a><a class="toc-h2" href="#58-稀疏激活与-powerinfer-2版本差异与内存真相">5.8 稀疏激活与 PowerInfer-2：版本差异与内存真相</a><a class="toc-h2" href="#59-闪存专家流式与把-nand-当第二内存2026-年的产品化形态">5.9 闪存专家流式与“把 NAND 当第二内存”：2026 年的产品化形态</a><a class="toc-h2" href="#510-运行时与-kernel-层优化清单">5.10 运行时与 kernel 层优化清单</a></div><div class="nav-row"><a class="toc-h1" href="#6-推理引擎框架-sdk-与操作系统生态">6. 推理引擎、框架 SDK 与操作系统生态</a><button aria-label="展开或收起 6. 推理引擎、框架 SDK 与操作系统生态" class="nav-toggle" data-target="toc-sub-7" type="button">▸</button></div><div class="toc-sub" id="toc-sub-7"><a class="toc-h2" href="#61-五层部署栈与-2026-年四个结构性变化">6.1 五层部署栈与 2026 年四个结构性变化</a><a class="toc-h2" href="#62-通用端侧推理引擎主表">6.2 通用端侧推理引擎主表</a><a class="toc-h2" href="#63-模型格式图编译与内存管理对照">6.3 模型格式、图编译与内存管理对照</a><a class="toc-h2" href="#64-apple-生态core-aimlxfoundation-models-与-ane-现实">6.4 Apple 生态：Core AI、MLX、Foundation Models 与 ANE 现实</a><a class="toc-h2" href="#65-android-与-google-栈aicoreml-kit-genailitert-lm">6.5 Android 与 Google 栈：AICore、ML Kit GenAI、LiteRT-LM</a><a class="toc-h2" href="#66-微软-windows高通与联发科-sdk-的现实坑">6.6 微软 Windows、高通与联发科 SDK 的现实坑</a><a class="toc-h2" href="#67-浏览器与-web-端免后端但受配额与浏览器限制">6.7 浏览器与 Web 端：免后端但受配额与浏览器限制</a><a class="toc-h2" href="#68-引擎选型矩阵与为什么很多团队最后退回-llamacpp">6.8 引擎选型矩阵与“为什么很多团队最后退回 llama.cpp”</a><a class="toc-h2" href="#69-工具链层面的五大工程风险与防范">6.9 工具链层面的五大工程风险与防范</a></div><div class="nav-row"><a class="toc-h1" href="#7-端侧训练记忆与智能体应用架构">7. 端侧训练、记忆与智能体应用架构</a><button aria-label="展开或收起 7. 端侧训练、记忆与智能体应用架构" class="nav-toggle" data-target="toc-sub-8" type="button">▸</button></div><div class="toc-sub" id="toc-sub-8"><a class="toc-h2" href="#71-模型分发后台执行与版本绑定的系统级硬约束ios--android-工程现实">7.1 模型分发、后台执行与版本绑定的系统级硬约束（iOS / Android 工程现实）</a><a class="toc-h2" href="#72-端侧记忆系统个性化真正的工程主战场">7.2 端侧记忆系统：个性化真正的工程主战场</a><a class="toc-h2" href="#73-端侧-rag-全链路内存时延与索引治理">7.3 端侧 RAG 全链路：内存、时延与索引治理</a><a class="toc-h2" href="#74-手机上微调-3b-模型一篇论文给出的完整工程画像">7.4 手机上微调 3B 模型：一篇论文给出的完整工程画像</a><a class="toc-h2" href="#75-峰值内存压缩与零阶优化绕过反向传播的字节墙">7.5 峰值内存压缩与零阶优化：绕过反向传播的字节墙</a><a class="toc-h2" href="#76-个性化与联邦微调三条工程路线与生命周期陷阱">7.6 个性化与联邦微调：三条工程路线与生命周期陷阱</a><a class="toc-h2" href="#77-多模态与语音链路级联流水线还是原生全模态">7.7 多模态与语音链路：级联流水线还是原生全模态</a><a class="toc-h2" href="#78-端侧-agent-的预算模型与工具调用工程">7.8 端侧 Agent 的预算模型与工具调用工程</a><a class="toc-h2" href="#79-端侧-gui-agent-与生态墙豆包事件的完整裁决">7.9 端侧 GUI Agent 与“生态墙”：豆包事件的完整裁决</a><a class="toc-h2" href="#710-端云路由与协同怎么决定哪句话在手机上答哪句话上云">7.10 端云路由与协同：怎么决定“哪句话在手机上答、哪句话上云”</a></div><div class="nav-row"><a class="toc-h1" href="#8-性能实测部署实操与验收规范">8. 性能实测、部署实操与验收规范</a><button aria-label="展开或收起 8. 性能实测、部署实操与验收规范" class="nav-toggle" data-target="toc-sub-9" type="button">▸</button></div><div class="toc-sub" id="toc-sub-9"><a class="toc-h2" href="#81-性能测试方法学指标定义与可比条件">8.1 性能测试方法学：指标定义与可比条件</a><a class="toc-h2" href="#82-标准化基准与评测工具全景">8.2 标准化基准与评测工具全景</a><a class="toc-h2" href="#83-基准体系的四大共性缺陷与正确选数原则">8.3 基准体系的四大共性缺陷与正确选数原则</a><a class="toc-h2" href="#84-手机持续负载横评最干净的一组第三方数据">8.4 手机持续负载横评：最干净的一组第三方数据</a><a class="toc-h2" href="#85-同一台手机换引擎差距可以大到-23-倍">8.5 同一台手机换引擎：差距可以大到 2–3 倍</a><a class="toc-h2" href="#86-高通-ai-hub-实测与厂商宣称的口径拆解">8.6 高通 AI Hub 实测与厂商宣称的口径拆解</a><a class="toc-h2" href="#87-pcmac-与边缘平台的实测参考值">8.7 PC、Mac 与边缘平台的实测参考值</a><a class="toc-h2" href="#88-四个常用引擎的调参顺序与避坑要点">8.8 四个常用引擎的调参顺序与避坑要点</a><a class="toc-h2" href="#89-质量量化与安全验收门禁性能合格只是入场券">8.9 质量、量化与安全验收门禁：性能合格只是入场券</a><a class="toc-h2" href="#810-可直接复制使用的验收清单">8.10 可直接复制使用的验收清单</a></div><div class="nav-row"><a class="toc-h1" href="#9-安全隐私保护与合规准入">9. 安全、隐私保护与合规准入</a><button aria-label="展开或收起 9. 安全、隐私保护与合规准入" class="nav-toggle" data-target="toc-sub-10" type="button">▸</button></div><div class="toc-sub" id="toc-sub-10"><a class="toc-h2" href="#91-安全悖论与端侧威胁地图">9.1 “安全悖论”与端侧威胁地图</a><a class="toc-h2" href="#92-侧信道攻击数据不出设备也会被旁路泄露">9.2 侧信道攻击：“数据不出设备”也会被旁路泄露</a><a class="toc-h2" href="#93-防护技术栈tee权重混淆与本地护栏的现实边界">9.3 防护技术栈：TEE、权重混淆与本地护栏的现实边界</a><a class="toc-h2" href="#94-中国合规全景备案标识拟人化与-42-号文">9.4 中国合规全景：备案、标识、拟人化与 42 号文</a><a class="toc-h2" href="#95-欧盟-ai-act-与-regulation-eu-20261744-修订后的最新规则">9.5 欧盟 AI Act 与 Regulation (EU) 2026/1744 修订后的最新规则</a><a class="toc-h2" href="#96-模型许可证与商用合规与开源许可风险区分">9.6 模型许可证与商用合规（与开源许可风险区分）</a><a class="toc-h2" href="#97-端侧产品合规落地清单8-条可执行项">9.7 端侧产品合规落地清单（8 条可执行项）</a></div><div class="nav-row"><a class="toc-h1" href="#10-应用场景产业市场与商业成本模型">10. 应用场景、产业市场与商业成本模型</a><button aria-label="展开或收起 10. 应用场景、产业市场与商业成本模型" class="nav-toggle" data-target="toc-sub-11" type="button">▸</button></div><div class="toc-sub" id="toc-sub-11"><a class="toc-h2" href="#101-六大场景族与为什么必须是端侧">10.1 六大场景族与“为什么必须是端侧”</a><a class="toc-h2" href="#102-端侧-vs-云端成本结构倒挂测算与商业闭环">10.2 端侧 vs 云端：成本结构、倒挂测算与商业闭环</a><a class="toc-h2" href="#103-商业模式现实端侧到底靠什么赚钱">10.3 商业模式现实：端侧到底靠什么赚钱</a><a class="toc-h2" href="#104-手机端基础体验已普及ai-还没成为用户换机的第一理由">10.4 手机端：基础体验已普及，AI 还没成为用户换机的第一理由</a><a class="toc-h2" href="#105-ai-pc离线办公与企业知识库是真需求ai-换机叙事被成本打断">10.5 AI PC：离线办公与企业知识库是真需求，AI 换机叙事被成本打断</a><a class="toc-h2" href="#106-汽车商业验证最扎实的端侧第三空间">10.6 汽车：商业验证最扎实的端侧“第三空间”</a><a class="toc-h2" href="#107-机器人与物理-ai端侧大模型的高算力分支">10.7 机器人与物理 AI：端侧大模型的“高算力分支”</a><a class="toc-h2" href="#108-可穿戴ai-眼镜耳机与-ai-玩具高增速与高退货并存">10.8 可穿戴、AI 眼镜、耳机与 AI 玩具：高增速与高退货并存</a><a class="toc-h2" href="#109-行业垂直与-iot-边缘场景数据不出域的溢价市场">10.9 行业垂直与 IoT 边缘场景：数据不出域的溢价市场</a><a class="toc-h2" href="#1010-存储超级周期价格涨幅序列bom-结构与采购价真伪">10.10 存储超级周期：价格涨幅序列、BOM 结构与采购价真伪</a><a class="toc-h2" href="#1011-市场与成本数据的典型口径冲突为什么会算错账">10.11 市场与成本数据的典型口径冲突：为什么会“算错账”</a><a class="toc-h2" href="#1012-ai-手机与手机大盘口径表与预测修订时间线">10.12 AI 手机与手机大盘：口径表与预测修订时间线</a><a class="toc-h2" href="#1013-ai-pc口径分层与114-亿43机构误标辨析">10.13 AI PC：口径分层与“1.14 亿/43%”机构误标辨析</a><a class="toc-h2" href="#1014-soc-竞争格局与份额区分全部手机-soc与genai-soc">10.14 SoC 竞争格局与份额（区分“全部手机 SoC”与“GenAI SoC”）</a></div><div class="nav-row"><a class="toc-h1" href="#11-迁移边界落地路线与前沿趋势">11. 迁移边界、落地路线与前沿趋势</a><button aria-label="展开或收起 11. 迁移边界、落地路线与前沿趋势" class="nav-toggle" data-target="toc-sub-12" type="button">▸</button></div><div class="toc-sub" id="toc-sub-12"><a class="toc-h2" href="#111-迁移性总表端侧小模型能外推什么不能外推什么">11.1 迁移性总表：端侧小模型能外推什么、不能外推什么</a><a class="toc-h2" href="#112-选型决策先决定放不放端侧再选模型内存与引擎">11.2 选型决策：先决定放不放端侧，再选模型、内存与引擎</a><a class="toc-h2" href="#113-四套典型落地方案模板可直接裁剪">11.3 四套典型落地方案模板（可直接裁剪）</a><a class="toc-h2" href="#114-90-天落地路线图模板">11.4 90 天落地路线图（模板）</a><a class="toc-h2" href="#115-端到端落地决策八步清单按执行顺序">11.5 端到端落地决策八步清单（按执行顺序）</a><a class="toc-h2" href="#116-状态盘点已基本解决-vs-仍是硬瓶颈">11.6 状态盘点：已基本解决 vs 仍是硬瓶颈</a><a class="toc-h2" href="#117-十二个系统性挑战总表">11.7 十二个系统性挑战总表</a><a class="toc-h2" href="#118-探索性价比与优先级排序p0p3">11.8 探索性价比与优先级排序（P0–P3）</a><a class="toc-h2" href="#119-学术空白清单值得投入研究的真问题">11.9 学术空白清单（值得投入研究的真问题）</a><a class="toc-h2" href="#1110-学术脉络与核心文献坐标">11.10 学术脉络与核心文献坐标</a><a class="toc-h2" href="#1111-趋势判断20272030方向分层与置信度">11.11 趋势判断（2027–2030）：方向分层与置信度</a><a class="toc-h2" href="#1112-回到第-1-章六组驱动因素与五条不等式的-2026-年底对账">11.12 回到第 1 章：六组驱动因素与五条不等式的 2026 年底对账</a></div><div class="nav-row"><a class="toc-h1" href="#附录-a-术语表">附录 A 术语表</a><button aria-label="展开或收起 附录 A 术语表" class="nav-toggle" data-target="toc-sub-13" type="button">▸</button></div><div class="toc-sub" id="toc-sub-13"><a class="toc-h2" href="#a1-模型与架构">A.1 模型与架构</a><a class="toc-h2" href="#a2-量化与压缩">A.2 量化与压缩</a><a class="toc-h2" href="#a3-推理与性能">A.3 推理与性能</a><a class="toc-h2" href="#a4-硬件与平台">A.4 硬件与平台</a><a class="toc-h2" href="#a5-安全隐私与合规">A.5 安全、隐私与合规</a><a class="toc-h2" href="#a6-端侧大模型高频扩展术语">A.6 端侧大模型高频扩展术语</a></div><div class="nav-row"><a class="toc-h1" href="#附录-b-速查换算与部署一页速查">附录 B 速查换算与部署一页速查</a><button aria-label="展开或收起 附录 B 速查换算与部署一页速查" class="nav-toggle" data-target="toc-sub-14" type="button">▸</button></div><div class="toc-sub" id="toc-sub-14"><a class="toc-h2" href="#b1-权重裸体积速算">B.1 权重裸体积速算</a><a class="toc-h2" href="#b2-decode-速度速算">B.2 decode 速度速算</a><a class="toc-h2" href="#b3-常用单位换算">B.3 常用单位换算</a><a class="toc-h2" href="#b4-按标称内存档位的可用内存与模型预算经验表">B.4 按标称内存档位的可用内存与模型预算经验表</a><a class="toc-h2" href="#b5-按设备内存档位的默认配置速查">B.5 按设备内存档位的默认配置速查</a><a class="toc-h2" href="#b6-上机前十项核对清单">B.6 上机前十项核对清单</a><a class="toc-h2" href="#b7-常见口径陷阱速查">B.7 常见口径陷阱速查</a><a class="toc-h2" href="#b8-进阶备查引擎命令参数与遥测字段模板">B.8 进阶备查：引擎命令、参数与遥测字段模板</a></div><div class="nav-row"><a class="toc-h1" href="#附录-c-常见问题faq20-问">附录 C 常见问题（FAQ，20 问）</a><button aria-label="展开或收起 附录 C 常见问题（FAQ，20 问）" class="nav-toggle" data-target="toc-sub-15" type="button">▸</button></div><div class="toc-sub" id="toc-sub-15"><a class="toc-h2" href="#c1-基础问答q1q15">C.1 基础问答（Q1–Q15）</a><a class="toc-h2" href="#c2-高频进阶问答q16q20">C.2 高频进阶问答（Q16–Q20）</a></div><div class="nav-row"><a class="toc-h1" href="#附录-d-参考文献与一手来源">附录 D 参考文献与一手来源</a><button aria-label="展开或收起 附录 D 参考文献与一手来源" class="nav-toggle" data-target="toc-sub-16" type="button">▸</button></div><div class="toc-sub" id="toc-sub-16"><a class="toc-h2" href="#d1-综述与学术论文">D.1 综述与学术论文</a><a class="toc-h2" href="#d2-官方规格与产品发布">D.2 官方规格与产品发布</a><a class="toc-h2" href="#d3-框架工具链与基准">D.3 框架、工具链与基准</a><a class="toc-h2" href="#d4-压缩与推理优化论文">D.4 压缩与推理优化论文</a><a class="toc-h2" href="#d5-市场数据与媒体来源二手与媒体线索注意证据分级">D.5 市场数据与媒体来源（二手与媒体线索，注意证据分级）</a><a class="toc-h2" href="#d6-模型配置官方芯片法规原文与深读论文">D.6 模型配置、官方芯片、法规原文与深读论文</a><a class="toc-h2" href="#d7-市场与存储机构一手来源">D.7 市场与存储机构一手来源</a></div><div class="nav-row"><a class="toc-h1" href="#附录-e-常见误传证伪与数据口径说明">附录 E 常见误传证伪与数据口径说明</a><button aria-label="展开或收起 附录 E 常见误传证伪与数据口径说明" class="nav-toggle" data-target="toc-sub-17" type="button">▸</button></div><div class="toc-sub" id="toc-sub-17"><a class="toc-h2" href="#e1-常见误传与已证伪说法对照">E.1 常见误传与已证伪说法对照</a><a class="toc-h2" href="#e2-未获一手确认的数据与口径留白">E.2 未获一手确认的数据与口径留白</a><a class="toc-h2" href="#e3-关键发布与政策时间线">E.3 关键发布与政策时间线</a></div><div class="nav-row"><a class="toc-h1" href="#附录-f-端侧模型全规格参考目录">附录 F 端侧模型全规格参考目录</a><button aria-label="展开或收起 附录 F 端侧模型全规格参考目录" class="nav-toggle" data-target="toc-sub-18" type="button">▸</button></div><div class="toc-sub" id="toc-sub-18"><a class="toc-h2" href="#f1-开源端侧通用与代码模型全目录按设备档位与规格分层">F.1 开源端侧通用与代码模型全目录（按设备档位与规格分层）</a><a class="toc-h2" href="#f2-端侧多模态全模态与专项模型全目录">F.2 端侧多模态、全模态与专项模型全目录</a></div></nav><main><h1 id="端侧大模型全景调研2026年">端侧大模型全景调研（2026年）</h1>
 <blockquote>
 <p><strong>作者</strong>：<a href="https://github.com/zuoqing1988" rel="noopener" target="_blank">左庆</a> · <strong>GitHub</strong>：<a href="https://github.com/zuoqing1988/llm-research" rel="noopener" target="_blank">zuoqing1988/llm-research</a> · <strong>GitHub Pages</strong>：<a href="https://zuoqing1988.github.io/llm-research/on-device-llm-2026.html" rel="noopener" target="_blank">在线页面</a></p>
-<p><strong>篇幅</strong>：正文约 12.4 万字 · 附录约 7.3 万字 · 全文约 19.7 万字（按汉字与英文/数字词计，不含标点、空白、目录与图内文字）</p>
-<p><strong>版本与日期</strong>：2026-12-27 · 检索、官方仓库与模型卡数据截至 2026-12-27（Asia/Shanghai） · 关键数据均已回溯一手原文核对</p>
+<p><strong>篇幅</strong>：正文约 12.7 万字 · 附录约 7.8 万字 · 全文约 20.5 万字（按汉字与英文/数字词计，不含标点、空白、目录与图内文字）</p>
+<p><strong>版本与日期</strong>：2026-12-31 · 检索、官方仓库与模型卡数据截至 2026-12-31（Asia/Shanghai） · 关键数据均已回溯一手原文核对</p>
 <p><strong>定位</strong>：覆盖端侧大模型从硬件底座、模型谱系、量化压缩、推理引擎、系统生态到部署实测、安全合规与市场成本的全景技术调研。文中关键数据均回溯官方模型卡、<code>config.json</code>、论文原表、芯片规格书、法规原文与第三方实测，并交叉核对多个独立来源；证据分级与口径原则见引言 §0.5。全文自成体系，证据链与算式均在文内给出。</p>
 <p><strong>阅读对象</strong>：端侧模型/系统研究者、移动端与 PC/边缘工程师、产品与技术决策者。文中“落地建议/选型参考”属于基于公开证据的一般性归纳，具体上线前仍须在目标机型按第 8 章方法学实测。</p>
 </blockquote>
@@ -267,7 +267,7 @@ main figure svg { width:100%; height:auto; }
 </ol>
 <p>表中另有个别细分来源标签（如【媒体/沟通会口径】【报道·多方一致】【官方】【论文】），分别对应“二手·转引/媒体报道”或“官方·一手/论文·一手”等级。</p>
 <p>少数对照表还用 ✅ 表示“已获一手原文确认”、⚠️ 表示“存在口径限制或仅部分确认”、❌ 表示“与一手来源不符或不采用”；这三类符号与上表的证据标签对应，仅作表内快速标记。</p>
-<p>最后划清时间与判断边界：文中检索与模型卡数据截至 2026-12-27（Asia/Shanghai），此后新发布的模型、权重开放状态、价格与法规配套细则需按官方最新公告复核。机构出货与份额预测均带预测时点，不混作已实现事实；“同等智能参数减半”等厂商经验拟合只作趋势参照，不当物理定律。文中所有选型建议属于基于公开证据的一般性归纳，上线前务必在目标底线机型上按 §8.1 的六元组口径实测验收。</p>
+<p>最后划清时间与判断边界：文中检索与模型卡数据截至 2026-12-31（Asia/Shanghai），此后新发布的模型、权重开放状态、价格与法规配套细则需按官方最新公告复核。机构出货与份额预测均带预测时点，不混作已实现事实；“同等智能参数减半”等厂商经验拟合只作趋势参照，不当物理定律。文中所有选型建议属于基于公开证据的一般性归纳，上线前务必在目标底线机型上按 §8.1 的六元组口径实测验收。</p>
 <h1 id="1-端云之别与演化主线差异驱动与物理账本">1. 端云之别与演化主线：差异、驱动与物理账本</h1>
 <p>引言给出了问题链与十条核心判断，本章把地基打实。先厘清“端侧、边缘与 SLM”的边界，并逐维对比服务端与端侧的计算问题（§1.1）；再拆解六组演化驱动因素与不同设备形态的分层（§1.2）；随后讲清放到端侧的动机与代价边界（§1.3）；最后把物理约束落成五条不等式和可手算的账本，推出五档参考配置（§1.4–§1.10）。</p>
 <h2 id="11-端侧与服务端两种计算问题的主要区别">1.1 端侧与服务端：两种计算问题的主要区别</h2>
@@ -1516,7 +1516,7 @@ main figure svg { width:100%; height:auto; }
 </table></div>
 <p><strong>低端 NPU 上 CPU 反而更快的原因（RK3588 争议裁决）</strong>：关于 RK3588 常见两种看似冲突的说法，一种称“CPU Qwen2.5-1.5B 22.57 tok/s &gt; NPU 10–19”，另一种称“NPU 7B 15–25 &gt; CPU 3–6”。分歧的根源是<strong>这两组数字本来就不在同一张表里，也不是同条件</strong>。官方 RKLLM 表只给 NPU 数字，且 W8A8 是 <strong>8-bit 权重</strong>，每 token 搬运字节约是 4-bit 的 2 倍；第三方 CPU llama.cpp 常用 <strong>Q4_K_M/Q4_0（约 4.5–4.8 bit）</strong>，7B/1.5B 模型档位和上下文输入长度也不同。在共享 LPDDR 带宽的低端 SoC 上，decode 受带宽封顶：小模型 4-bit 时，优化好的 CPU（NEON/KleidiAI）完全可能跑赢 NPU；prefill 和大模型合理量化下，NPU 才有吞吐与能效优势。<strong>判断标准是：同模型、同位宽、同输入长度做 A/B 测试，而不是拿两张来源不同的表比大小。</strong></p>
 <p><strong>MCU 与 TinyML：不跑大语言模型，跑专用小网络。</strong></p>
-<p>MCU 级目标硬件为 Cortex-M / RISC-V，64KB–512KB RAM、主频低于 200MHz；典型成果是 28–120KB 模型、16–80KB RAM、5–200ms 推理、1–50mW。2026 年全球 AI MCU 与边缘 AI SoC 出货突破 48 亿颗、市场规模 215 亿美元（行业统计口径）。硬件上有三条路线。一是 CPU+NPU 异构：STM32N6 内置 Neural-ART NPU，1GHz 下 600 GOPS，推理较 Cortex-M7 提升 600 倍；瑞萨 RA8P1 的 M85 + Ethos-U55 使 TinyML 提速 35 倍。二是内核向量扩展：Cortex-M55/M85 的 Helium 128 位 SIMD。三是 RISC-V AI SoC：K210 峰值约 1 TOPS、典型功耗 0.3W，K230 支持 INT8/INT16 混合精度。2026 Q1 RISC-V 在边缘 AI 芯片中占比从 9% 升至 18%。工具链以 TFLite Micro、Edge Impulse、STM32Cube.AI 为主，STM32Cube.AI 7.2.0 新增 1–8 位混合精度深度量化。</p>
+<p>MCU 级目标硬件为 Cortex-M / RISC-V，64KB–512KB RAM、主频低于 200MHz；典型成果是 28–120KB 模型、16–80KB RAM、5–200ms 推理、1–50mW。2026 年全球 AI MCU 与边缘 AI SoC 出货突破 48 亿颗、市场规模 215 亿美元（行业统计口径）。硬件上有三条路线。一是 CPU+NPU 异构：STM32N6 内置 Neural-ART NPU，1GHz 下 600 GOPS，推理较 Cortex-M7 提升 600 倍；瑞萨 RA8P1 的 M85 + Ethos-U55 使 TinyML 提速 35 倍。二是内核向量扩展：Cortex-M55/M85 的 Helium 128 位 SIMD。三是 RISC-V AI SoC：K210 峰值约 1 TOPS、典型功耗 0.3W，K230 支持 INT8/INT16 混合精度。2026 Q1 RISC-V 在边缘 AI 芯片中占比从 9% 升至 18%。工具链以 TFLite Micro、Edge Impulse、STM32Cube.AI 为主，STM32Cube.AI 7.2.0 新增 1–8 位混合精度深度量化。MCU 上连极微型语音生成也已出现可下载权重，但“能装下”与“能实时”要分开看：<a href="https://huggingface.co/kantiml/kanti-tiny" rel="noopener" target="_blank">Kanti Tiny</a>（建仓 2026-12-27，Apache-2.0）是仅支持英文的 MCU TTS，整包 254 KB（含 C99 引擎、词典规则与约 19 万参数权重），工作内存约 0.5 MB；官方真机自测在双核向量版的 ESP32-P4 上约 0.5 秒合成 1 秒语音（实时），而在 ESP32-C3 上要约 6 秒合成 1 秒语音（不实时），其余部分板卡数字仍是模拟估算，作者亦自曝约 1/5 生僻词、超 1/3 生僻人名读错【厂商自测】。</p>
 <p>（注：上述 AI MCU 市场规模与 RISC-V 占比来自行业汇编二手转引，未获一手报告确认，仅作方向参考；STM32N6、RA8P1、Ethos-U85 等芯片规格为厂商公开产品参数。）</p>
 <h2 id="27-汽车座舱与智驾平台">2.7 汽车座舱与智驾平台</h2>
 <div class="table-wrap"><table>
@@ -2082,7 +2082,7 @@ main figure svg { width:100%; height:auto; }
 <p>学术侧的 <strong>MobileMoE</strong>（<a href="https://arxiv.org/abs/2605.27358" rel="noopener" target="_blank">arXiv:2605.27358</a>，NeurIPS 2026，权重未开放）专门研究了 10 亿参数以下激活规模的 MoE 缩放规律，提出三个档位 S/M/L（<strong>激活 0.3 / 0.5 / 0.9B，对应总参 1.3 / 2.8 / 5.3B</strong>），在 14 项基准上以<strong>少 2–4× 的推理 FLOPs</strong>匹配或超过主流端侧稠密模型；相同 INT4 权重内存预算下，MobileMoE-S 的 prefill 比稠密 MobileLLM-Pro 快 1.8–3.8×、decode 快 2.2–3.4×（论文自测）。细粒度专家 + 共享专家 + 中等稀疏度在亚十亿激活规模同样成立，前提是端侧运行时能够高效调度专家。</p>
 <h3 id="324-权重共享与循环looped--recurrent">3.2.4 权重共享与循环（Looped / Recurrent）</h3>
 <p>Ouro（<code>arXiv:2510.25741</code>）把同一组 Transformer 层在潜空间迭代多步（latent reasoning），预训练循环步数 <strong>R=4</strong>、训练 <strong>7.7T tokens</strong>。论文贡献列表称 1.4B/2.6B 在<strong>多数基准</strong>上对标 4B/8B 标准 Transformer；摘要另给最高可比肩 12B 的上限口径，须带“多数基准/特定任务”限定，并非全指标无条件等价。字节 Seed 朱文佳于 <strong>2026-12-03 北京字节跳动奖学金活动现场</strong>公开解释“Seed 为何不依赖外部模型蒸馏”（新浪科技 12-04 现场稿、财联社/科创板日报 12-05 等多家一致报道）。核心理由有两条：<strong>未来潜空间思考会让可读蒸馏数据质量下降</strong>；<strong>蒸馏数据会掩盖预训练阶段的真实反馈信号</strong>。这是“不依赖外部蒸馏捷径、坚持自研基座”的路线选择，并非反对一切自蒸馏或小模型蒸馏技术。Relaxed Recursive Transformers（DeepMind）则用逐层 LoRA 打破纯权重共享瓶颈。</p>
-<p>这类模型与投机解码结合产生了 <strong>LOON</strong>（<a href="https://arxiv.org/abs/2612.05572" rel="noopener" target="_blank">arXiv:2612.05572</a>，2026-12-03）：在移动 NPU 上对循环语言模型做自投机解码，无需额外大草稿模型，而是复用循环块本身做草稿/验证。论文摘要报告，在 <strong>3 台手机 × 3 个循环模型 × 3 个基准共 27 组测试中，吞吐达到最快基线的 1.31–3.94×</strong>，且准确率无显著下降。</p>
+<p>这类模型与投机解码结合产生了 <strong>LOON</strong>（<a href="https://arxiv.org/abs/2612.05572" rel="noopener" target="_blank">arXiv:2612.05572</a>，2026-12-03）：在移动 NPU 上对循环语言模型做自投机解码，无需额外大草稿模型，而是复用循环块本身做草稿/验证。论文摘要报告，在 <strong>3 台手机 × 3 个循环模型 × 3 个基准共 27 组测试中，吞吐达到最快基线的 1.31–3.94×</strong>，且准确率无显著下降。这一思路在 2026 年 12 月下旬又分出两条面向特定任务的开源分支：AMD SR 团队的 <a href="https://huggingface.co/vllm-sr/mobius-1-flash" rel="noopener" target="_blank">MOBIUS-1 Flash</a>（建仓 2026-12-28，Apache-2.0）把循环用于判别式决策而非自由聊天——<code>config.json</code> 为 <code>model_type: qwen3_5</code> 的自定义循环包装，32 个物理层（4 前奏 + 12 循环 + 16 尾段）中 12 个中间层跑两遍形成 44 有效层，一次前向并行回答多类问题并给出校准概率，官方标 INT4 权重 6.4 GiB、可装入 12 GB 显卡（规格见 §F.1.4，路由口径见 §7.8）；SimeronAI 的 <a href="https://huggingface.co/SimeronAI/Marlin-4B-Dory" rel="noopener" target="_blank">Marlin-4B-Dory</a>（12-29 建仓）则在 NVIDIA Dory2.0-4B 的 <code>K=2</code> 循环模式上做自蒸馏后训练，许可为 <code>OpenMDW-1.1</code> 而非 Apache（同门基于 Qwen3.5 的 Marlin-4B/9B 见 §F.1.4）。</p>
 <h3 id="325-线性注意力与混合架构2026-年的新默认">3.2.5 线性注意力与混合架构（2026 年的新默认）</h3>
 <p>纯全注意力不再是端侧小模型默认。下表对比已落地的几条路线及其注意力配比：</p>
 <div class="table-wrap"><table>
@@ -4021,7 +4021,7 @@ main figure svg { width:100%; height:auto; }
 </tr>
 <tr>
 <td>DFlash 块扩散草稿（<a href="https://arxiv.org/abs/2602.06036" rel="noopener" target="_blank">2602.06036</a>）</td>
-<td>5 个草稿层（部分 8 层）、block size 16，hidden features 以 KV injection 注入；Qwen3-8B 配套草稿实测 1.05B 参数（非误传 0.1B）</td>
+<td>5 个草稿层（部分 8 层）、block size 16，hidden features 以 KV injection 注入；Qwen3-8B 配套草稿实测 1.05B 参数（非误传 0.1B）；面壁 MiniCPM-o 5.5 配套 <code>MiniCPM-o-5_5-VL-only-DSpark</code>（12-29 建仓，Apache-2.0）为 5 层、约 0.39B 草稿参数，官方称每次前向提议 15 token，<strong>仅用于文本与视觉，不用于双工语音</strong></td>
 <td>Qwen3-8B temp=0 七任务平均 4.86×、MATH-500 最高 6.08×，MT-Bench 仅 2.75×；网传的 30B-A3B 5.54× 实属 DEER 论文</td>
 <td>枚举含 <code>draft-dflash</code>、<code>draft-dflash2</code>、<code>draft-dspark</code>；ExecuTorch v1.6 GPU 路径支持</td>
 </tr>
@@ -4033,7 +4033,7 @@ main figure svg { width:100%; height:auto; }
 </tr>
 <tr>
 <td>自投机</td>
-<td>LayerSkip 早退层草稿（1.5–3×）；LOON 复用循环块在手机 NPU 达 1.31–3.94×（§3.2.4）；高通模型卡后缀 <code>SSD</code> 指 Self Speculative Decoding</td>
+<td>LayerSkip 早退层草稿（1.5–3×）；LOON 复用循环块在手机 NPU 达 1.31–3.94×（§3.2.4）；高通模型卡后缀 <code>SSD</code> 指 Self Speculative Decoding；LLaDA3.0-Live 用同一 MoE 主干做块扩散起草、自回归验证，官方自测自投机平均 <strong>2.63 token/前向</strong></td>
 <td>省去独立草稿模型驻留，但依赖退出/循环结构或专门训练</td>
 <td>视模型与后端而定；车端/存储语境的“SSD 投机”缩写须另辨全称</td>
 </tr>
@@ -4158,7 +4158,7 @@ RTT &lt; t_ar ×（1 − α^(γ+1)）÷（1 − α）− t_ar − γ × t_d。
 <li><strong>边界</strong>：这个设计能工作，前提是共享专家承载了大部分稳定计算、专家切换频率低到 UFS 带宽能承受。“20B 全量权重放 NAND 时体积约 20GB 级”的用户实测说法未获一手确认，但存储占用必然远大于普通 3B 模型，这也是它只开放给旗舰设备的重要原因。</li>
 </ul>
 </li>
-<li><strong>MiniCPM-V 4.7 35B-A3B + LES + DSpark（OpenBMB 厂商自测）</strong>：OpenBMB 在 35B-A3B MoE 上采用专家从存储流式加载，配合 <strong>LES（Lookahead Expert Scheduling，前瞻专家调度，提前预测下一层要用的专家并预取）</strong> 与 <strong>DSpark 投机草稿</strong>。官方披露在 iPhone（12GB RAM）上约 <strong>3GB 运行内存</strong>（PR Newswire 通稿口径），并有“配合 LES + DSpark 在 iPhone 18 Pro Max 上达 <strong>20.51 tok/s</strong>、比未优化存储专家加载基线快 <strong>6.07×</strong>”的数据（官方披露口径）。注意：<strong>这里的“SSD 专家加载”指从 SSD/闪存存储加载专家权重（Solid State Drive 本义），与高通 AI Hub 里的 <code>SSD = Self Speculative Decoding</code> 不是一回事</strong>。同一个缩写 <code>SSD</code>，在高通模型卡里是“自投机”，在存储卸载语境里是“闪存”；做文献引用时务必看上下文展开全称，不能一刀切替换。</li>
+<li><strong>MiniCPM-V 4.7 35B-A3B + LES + DSpark（OpenBMB 厂商自测）</strong>：OpenBMB 在 35B-A3B MoE 上采用专家从存储流式加载，配合 <strong>LES（Lookahead Expert Scheduling，前瞻专家调度，提前预测下一层要用的专家并预取）</strong> 与 <strong>DSpark 投机草稿</strong>。官方披露在 iPhone（12GB RAM）上约 <strong>3GB 运行内存</strong>（PR Newswire 通稿口径），并有“配合 LES + DSpark 在 iPhone 18 Pro Max 上达 <strong>20.51 tok/s</strong>、比未优化存储专家加载基线快 <strong>6.07×</strong>”的数据（官方披露口径）。注意：<strong>这里的“SSD 专家加载”指从 SSD/闪存存储加载专家权重（Solid State Drive 本义），与高通 AI Hub 里的 <code>SSD = Self Speculative Decoding</code> 不是一回事</strong>。同一个缩写 <code>SSD</code>，在高通模型卡里是“自投机”，在存储卸载语境里是“闪存”；做文献引用时务必看上下文展开全称，不能一刀切替换。同门全模态后继 <a href="https://huggingface.co/openbmb/MiniCPM-o-5_5" rel="noopener" target="_blank">MiniCPM-o 5.5</a> 已于 <strong>2026-12-29</strong> 以 Apache-2.0 开放权重，LES 2.0 把前瞻专家预读扩展到 prefill（权重下载体积与 iPad 驻留内存的区分见 §7.7）。</li>
 <li><strong>芯片平台级支持（骁龙 Gen 6 Extreme 与联发科 9600 Pro）</strong>：高通官方 OnQ 博客明确说“30B MoE 可让数百亿参数可用、每步只激活约 3B 路由参数”，依靠 UFS 闪存到内存的专家加载与 NPU 共享内存缓存；联发科 9600 Pro 用 CPU+NPU 智算融合与 34.5MB 缓存支持 30B 模型。芯片厂、OS 厂、模型厂三方在这一点上方向完全一致：<strong>30B 级端侧模型的未来形态是“闪存为大库、DRAM 为热专家缓存、SRAM/片上内存为当前层工作集”的三级存储体系。</strong> 未来最大的研究课题，就是给这套三级体系补上精确的 I/O 能耗与 P99 尾延迟模型。</li>
 </ol>
 <h2 id="510-运行时与-kernel-层优化清单">5.10 运行时与 kernel 层优化清单</h2>
@@ -4572,6 +4572,7 @@ RTT &lt; t_ar ×（1 − α^(γ+1)）÷（1 − α）− t_ar − γ × t_d。
 <li><strong>LiteRT-LM 与 LiteRT NeuroPilot Accelerator（联发科 NPU 合作）</strong>：
 <ul>
 <li>对 Gemma 4 E2B/E4B，LiteRT-LM 提供官方 <code>.litertlm</code> 包（支持 GPU 后端与 MTP 开关），是 Android 上跑开源 Gemma 的最省事路径之一。</li>
+<li><strong>LiteRT 社区端侧转换在 12 月底扩到非 Gemma 大模型与 ASR</strong>（<code>litert-community</code>，Apache-2.0）：<a href="https://huggingface.co/litert-community/MiniCPM-o-5_5" rel="noopener" target="_blank">MiniCPM-o-5_5 LiteRT 包</a>（12-29 建仓）提供 INT4 <code>.litertlm</code> 文件 <strong>19.48 GB</strong>（仓库另有约 20.74 GB 的另一打包件及拆分的 tflite/bin 语音组件），转换卡示例为在 Mac GPU 上用 <code>litert-lm 0.21.0</code> 直接跑图文与录音输入；<a href="https://huggingface.co/litert-community/TinyASR" rel="noopener" target="_blank">TinyASR LiteRT 包</a>（12-30 建仓）提供 38 个语言包的 TFLite 版（INT4 encoder 单文件约 46.7–61.9 MB，解压后 <code>.tflite</code> 文件大于 Telegram 原仓的 gzip 下载包），供 Android GPU 或手机/电脑 CPU 调用，转换方自测骁龙 Galaxy S26 上 110 秒日语音频用 GPU encoder 约 1.0 s 转完、4 CPU 线程约 2.1 s【厂商自测】。</li>
 <li><strong>联发科 NPU 加速已有一手合作数据</strong>：Google Developers Blog 2025-12-08 官方合作文章《MediaTek NPU and LiteRT: Powering the next generation of on-device AI》披露：在 <strong>Dimensity 9500 + vivo X300 Pro</strong> 上，通过新推出的 <strong>LiteRT NeuroPilot Accelerator（<code>CompiledModel</code> AOT/端上编译路径）</strong>，<strong>Gemma 3n E2B 在 4K 上下文下 prefill 超过 1,600 tok/s、decode 28 tok/s</strong>；相对 CPU 最高加速 <strong>12×</strong>、相对 GPU 最高加速 <strong>10×</strong>，属厂商合作自测口径。支持的模型清单包含 Qwen3-0.6B、Gemma-3-270M/1B、Gemma-3n E2B、EmbeddingGemma 300M 等。<strong>限制</strong>：自定义微调 Gemma 转联发科 NPU 在官方页面上曾长期写“即将推出”；升级 Android 17 后出现过 LiteRT 联发科编译器拒绝旧模型的工程报告案例，因此必须做 OS 大版本回归测试。</li>
 </ul>
 </li>
@@ -4726,6 +4727,7 @@ RTT &lt; t_ar ×（1 − α^(γ+1)）÷（1 − α）− t_ar − γ × t_d。
 </tr>
 </tbody>
 </table></div>
+<p>浏览器语音小模型则不完全依赖 WebGPU：<a href="https://huggingface.co/onnx-community/TinyASR-ONNX" rel="noopener" target="_blank">onnx-community/TinyASR-ONNX</a>（2026-12-31 建仓，Apache-2.0）已提供面向 Transformers.js 的 q4 / q4f16 / int8 ONNX 语言包（如中文包 q4 约 80 MB），但官方模型卡注明 Transformers.js 对多子目录语言包的加载支持仍在开发中（<a href="https://github.com/huggingface/transformers.js/issues/2036" rel="noopener" target="_blank">transformers.js #2036</a>）；纯 CPU 路线的 <code>mili-tts</code> 则直接用 WASM（<code>wasm32</code> <code>relaxed-simd</code>）在浏览器内做中文合成并提供了在线 demo（见 §F.2.7）。</p>
 <h2 id="68-引擎选型矩阵与为什么很多团队最后退回-llamacpp">6.8 引擎选型矩阵与“为什么很多团队最后退回 llama.cpp”</h2>
 <div class="table-wrap"><table>
 <thead>
@@ -5195,7 +5197,7 @@ RTT &lt; t_ar ×（1 − α^(γ+1)）÷（1 − α）− t_ar − γ × t_d。
 </tr>
 </tbody>
 </table></div>
-<p>表中全模态型号还要区分“能否下载权重”与“运行内存 ≠ 权重文件体积”：MiniCPM-o 5.5（35B-A3B，截至 2026-12-27 仅开放 API、权重未开源）公布过在 iPad M4 上配合 LES 2.0 闪存专家流式实现约 <strong>7.58 GiB</strong> 运行内存的自测值，但这只是换入部分专家后的驻留内存——35B 权重即使按纯 INT4 裸算下限（<code>35×4÷8</code>）也约 <strong>17.5 GB</strong>。看到“几 GB 跑 35B”宣传时，应先问清剩余权重放在闪存还是云端，并分别核对下载包体积与峰值 RSS（其他未披露项见附录 E.2）。</p>
+<p>表中全模态型号还要区分“能否下载权重”与“运行内存 ≠ 权重文件体积”：<a href="https://huggingface.co/openbmb/MiniCPM-o-5_5" rel="noopener" target="_blank">MiniCPM-o 5.5</a>（2026-12-23 开放 API，<strong>2026-12-29 开放 Apache-2.0 权重</strong>）官方标称 <strong>35B-A3B MoE</strong>，仓库 <code>safetensors</code> 计数 <strong>35.94B</strong>；<code>config.json</code> 的文本侧 <code>text_model_type</code> 为 <code>qwen3_5_moe_text</code>（HF 未标 <code>base_model</code>），40 层、hidden 2048、256 路由专家选 8，<code>max_position_embeddings</code> 为 262,144（256K）。下载侧 BF16 整仓约 73.25 GB，官方 GGUF <code>Q4_K_M</code> 单文件 <strong>21.17 GB</strong>（另有约 15.50 GB 的混合低比特 GGUF 件，<code>-int4</code> 仓约 26.74 GB）；而官方宣传的 <strong>7.58 GiB</strong> 只是 LES 2.0 在 <strong>M4 iPad</strong> 上把部分专家留在闪存时的<strong>驻留运行内存</strong>自测值（较基线 −82%，P95 帧级决策延迟 2.28→0.88 s），<strong>不是权重包体积，也不等于手机可常驻运行</strong>。官方 README 现可直接核对的一手分数为 Omni-StreamingEval <strong>76.6</strong>、FDB v1.5 <strong>86.4</strong>、FDB v3 <strong>60.0</strong>【厂商自测】；部署支持 llama.cpp / llama.cpp-omni、vLLM、SGLang-Omni 及 AWQ/GPTQ 量化仓，但 CUA 桌面操作仍需外配 <code>CPM-o Desktop</code> 与后台 Agent 总线，尚非模型端到端原生能力。相邻代际上，它把 4.5 代 9B 级 <code>Qwen3-8B</code> 稠密全双工主干推到了 35B-A3B MoE + 可变长思考工具调用 + 256K 上下文，普通手机常驻全双工并未因此变容易（明细见 §F.2.1）。</p>
 <p><strong>级联式语音链路的单环节时延预算</strong>（按各环节工程预算综合估算）：</p>
 <div class="table-wrap"><table>
 <thead>
@@ -5221,7 +5223,7 @@ RTT &lt; t_ar ×（1 − α^(γ+1)）÷（1 − α）− t_ar − γ × t_d。
 </tr>
 <tr>
 <td>流式 ASR</td>
-<td>Whisper tiny/base、Moonshine、Qwen3-ASR-0.6B、Parakeet 0.6B</td>
+<td>Whisper tiny/base、Moonshine、TinyASR、Qwen3-ASR-0.6B、Parakeet 0.6B</td>
 <td>流式首字 <strong>200–500 ms</strong></td>
 <td>用户说话过程中增量转写；远场/方言仍吃模型档</td>
 </tr>
@@ -5233,13 +5235,15 @@ RTT &lt; t_ar ×（1 − α^(γ+1)）÷（1 − α）− t_ar − γ × t_d。
 </tr>
 <tr>
 <td>流式 TTS</td>
-<td>Kokoro-82M、Qwen3-TTS、Apple 系统 TTS</td>
+<td>Kokoro-82M、mili-tts、Qwen3-TTS、Apple 系统 TTS</td>
 <td>首包 <strong>100–300 ms</strong></td>
 <td>TTS 与 LLM 文本流式分句并行合成，无需等 LLM 说完</td>
 </tr>
 </tbody>
 </table></div>
 <p>叠加各环节增量时间，<strong>全端侧实时语音从“用户说完最后一个字”到“听到设备第一句回答”做到约 1–2.5 秒是现实的工程目标</strong>。若全链路严格串行且冷启动会更久；若 ASR 或 LLM 上云，网络往返再增 0.2–1 秒且受弱网抖动影响。<strong>语音助手因此是端侧小模型最确定的价值场景之一</strong>，这也解释了 Google 把语音识别纳入 ML Kit GenAI、Apple 把端侧转写（SpeechAnalyzer）与 Foundation Models 串联的设计。</p>
+<p>2026 年 12 月中下旬这批新开放的小模型，把上面几档预算落到了可直接下载的权重上。<strong>多语种纯 CPU ASR</strong> 有 Telegram <a href="https://huggingface.co/TelegramMessenger/TinyASR" rel="noopener" target="_blank">TinyASR</a>（HF 建仓 12-17，GitHub 于 <strong>12-29</strong> 将许可从 GPLv3 放宽为 <strong>Apache-2.0</strong>）：INT4 Zipformer，38 个语言包覆盖官方口径 75 种语言与文字体系，单包 gzipped 约 <strong>30–38 MiB</strong>，运行时保持 INT4 驻留（最新 README 写加载内存约 40–46 MB），Rust 内核带 C API 与 WebAssembly、零外部依赖；官方自测 Galaxy Z Fold7 上约 <strong>48× 实时</strong>，FLEURS 简体中文 WER 10.0（同表 Apple Speech 9.2、ML Kit 20.2）【厂商自测】。<strong>英文高精度小 ASR</strong> 有 <a href="https://huggingface.co/BananaPeelLabs/peel-listen-1" rel="noopener" target="_blank">Peel Listen 1</a>（12-28 建仓，Apache-2.0）：65M Zipformer transducer（微调自 SpeedASR-v1-65M），sherpa-onnx 纯 CPU 运行，int8 ONNX 有 <strong>45.8 MB</strong>（约 46 MB 下载档）与 <strong>70.5 MB</strong> 两档，官方自测 Open ASR 七项英文均值 <strong>93.2%（46MB 档）/ 93.5%（71MB 档）</strong>，高于同表 Whisper large-v3 的 92.2%（下载 3.1 GB），噪声语音命令准确率 81.9%，但<strong>不支持其他语种</strong>【厂商自测】。</p>
+<p><strong>超小中文 TTS</strong> 有 <a href="https://huggingface.co/kevinzhow/mili-tts" rel="noopener" target="_blank">mili-tts</a>（12-28 建仓，v0.1.0 于 12-29、v0.2.0 于 12-30 发布，权重与代码均 Apache-2.0）：基于 tiny-voca/chibi-tts 系的纯普通话 24 kHz 合成，<code>Q4_1</code> 声学权重 <strong>2.96 MiB</strong> 加 <code>mili-yomi-zh</code> 多音字韵律前端 1.88 MiB（Q8_0 声学为 4.82 MiB），官方单核 CPU 自测 Q8_0 合成 RTF 约 0.033（约 30× 实时）、峰值 RSS 约 78.4 MiB，兼容 chibi-runtime 并提供浏览器 WASM demo；作者自曝 <code>luchuan</code> 声线部分句子仍有低频嗡声【厂商自测】。<strong>打断与轮次判别</strong>这一常被忽略的环节也有新轻量件：<a href="https://huggingface.co/anandh8x/ATD-Nano" rel="noopener" target="_blank">ATD-Nano</a>（12-27 建仓，Apache-2.0，编码器源自 BSD-2-Clause 的 Smart Turn v3）参数 <strong>8.59M</strong>，ONNX FP32 34.71 MB，单笔记本 CPU 核处理 320 ms 音频块约 91 ms（约 3.5× 实时），输出 <code>stop_playback</code> 与 <code>commit_turn</code>；作者在 FDB v1.5 的 498 段英文素材上测了误停与停止表现，但明确注明 <strong><code>commit_turn</code> 准确率未测</strong>【厂商自测】。</p>
 <p><strong>多模态 token 预算要点</strong>：</p>
 <ul>
 <li>Gemma 3n 的音频编码约为每 <strong>160 ms 一个音频 token（即 6.25 token/s，与 160 ms 互为倒数）</strong>；图像在 256/512/768 等分辨率档编码为固定少量 token（如约 256 token，视模型与压缩配置而定）；视频通常按 <strong>1 FPS 抽帧逐帧处理</strong>，而非连续流编码。</li>
@@ -5300,7 +5304,7 @@ RTT &lt; t_ar ×（1 − α^(γ+1)）÷（1 − α）− t_ar − γ × t_d。
 <li><strong>高风险操作强制“人在回路（Human-in-the-loop）”</strong>：支付、删除、向第三方发消息、修改系统设置等操作必须二次确认；单任务设工具调用最大轮数与相同错误重复上限，防止死循环。</li>
 <li><strong>约束解码用于“结构生成”，不替代业务校验</strong>：llama.cpp GBNF、ExecuTorch <code>GenerationConfig</code> grammar、Apple <code>@Generable</code>、ML Kit Structured Output 都能保证语法与 schema 合法。但按 <code>arXiv:2609.23742</code> 的结论，<strong>多步函数调用的语义正确性仍需参数校验与执行反馈闭环</strong>。长链推理任务推荐“先自由思考、再单独一轮抽取结构”。</li>
 </ol>
-<p><strong>多模型分工：谁负责听懂、谁负责动手、谁负责分流。</strong> 第 1 章驱动因素⑤提到的模型分工，在工程上对应三类端侧小模型协作：通用 2–4B 模型负责感知理解与语言表达；GUI 定位或 Function Calling 专用小模型负责输出动作与参数（代表型号见 §F.2.4 表）；判别式“决策模型”一次前向直接输出各选项或路由的校准概率，用来判断是否调用工具、派给哪个模型或是否上云。系统侧也在跟进这一分工，如 §6.5 的 ML Kit Decisions API 提供端侧判别式决策入口。一次前向的概率输出不需要长链生成，可作为外部轻量 router 降低对主模型自报置信度的依赖（小模型自评估陷阱实证见 §7.10.2）。</p>
+<p><strong>多模型分工：谁负责听懂、谁负责动手、谁负责分流。</strong> 第 1 章驱动因素⑤提到的模型分工，在工程上对应三类端侧小模型协作：通用 2–4B 模型负责感知理解与语言表达；GUI 定位或 Function Calling 专用小模型负责输出动作与参数（代表型号见 §F.2.4 表）；判别式“决策模型”一次前向直接输出各选项或路由的校准概率，用来判断是否调用工具、派给哪个模型或是否上云。系统侧也在跟进这一分工，如 §6.5 的 ML Kit Decisions API 提供端侧判别式决策入口；开源权重一侧，AMD SR 团队（vLLM Semantic Router 组织）的 <a href="https://huggingface.co/vllm-sr/mobius-1-flash" rel="noopener" target="_blank">MOBIUS-1 Flash</a>（建仓 2026-12-28，Apache-2.0；INT4/FP8 仓 12-26 建仓）是这条路线少见的公开权重代表：输入文本、图像、视频或 PDF，一次前向并行回答最多 4,096 个问题，支持选择、是非、打分、抽取、片段、核验、关系、框选、跟踪九类题型，直接返回选项与概率置信度而不生成输出 token；官方标 INT4 权重 6.4 GiB、可装入 <strong>12 GB 显卡</strong>（FP8 9.2 GiB、BF16 15.7 GiB，另有 NVFP4 包）。其 Decision Bench 93.1%、标题所称“70 ms 决策、64 问 222 ms”是官方在<strong>单张 AMD Instinct MI325X</strong>（FP8、约 2,000 token 输入）上的自测【厂商自测】，可类比边缘 GPU 路由卡，不能直接外推成手机 NPU 延迟。一次前向的概率输出不需要长链生成，可作为外部轻量 router 降低对主模型自报置信度的依赖（小模型自评估陷阱实证见 §7.10.2）。</p>
 <h2 id="79-端侧-gui-agent-与生态墙豆包事件的完整裁决">7.9 端侧 GUI Agent 与“生态墙”：豆包事件的完整裁决</h2>
 <h3 id="791-技术瓶颈gui-不是为机器设计的接口">7.9.1 技术瓶颈：GUI 不是为机器设计的接口</h3>
 <p>GUI Agent（读屏幕截图或视图树 → 输出点击坐标或动作 → 执行 → 再读屏）难在<strong>每一步都是一次昂贵的多模态推理</strong>：每次都要重新 prefill 一张屏幕截图（数百到上千视觉 token）、系统指令和历史操作，却只输出十几个 token 的“点击 (x, y)”动作。点 20 次屏幕就要做 20 次多模态 prefill，<strong>累积延迟与能耗在端侧非常突出</strong>。</p>
@@ -6390,7 +6394,7 @@ RTT &lt; t_ar ×（1 − α^(γ+1)）÷（1 − α）− t_ar − γ × t_d。
 <h3 id="934-本地安全护栏guardrail的成本与静默失效">9.3.4 本地安全护栏（Guardrail）的成本与“静默失效”</h3>
 <p>端侧生成内容不经服务器，平台难以像云端那样统一拦截违规内容，因此端侧需要<strong>系统层与模型层两级护栏</strong>：</p>
 <ul>
-<li><strong>护栏架构</strong>：常见做法是 <strong>1B 级轻量预过滤分类器 + 几 B 级安全审核模型 + 系统策略（代码层硬规则）</strong> 的级联，并配合关键词/正则确定性规则兜底。Apple 有独立的 guardrail 模型与多语言红队；Android AICore 把内容策略放在系统服务层统一实施，App 调系统模型无法自行绕过。</li>
+<li><strong>护栏架构</strong>：常见做法是 <strong>1B 级轻量预过滤分类器 + 几 B 级安全审核模型 + 系统策略（代码层硬规则）</strong> 的级联，并配合关键词/正则确定性规则兜底。Apple 有独立的 guardrail 模型与多语言红队；Android AICore 把内容策略放在系统服务层统一实施，App 调系统模型无法自行绕过。几 B 级审核层近期新增了开源权重件：蚂蚁 <a href="https://huggingface.co/inclusionAI/SingGuard-RSI-4B" rel="noopener" target="_blank">SingGuard-RSI-Base</a>（HF 仓 12-29 建仓，Apache-2.0；注意论文里的 <code>Evolved</code> 版未开放，实际开放 checkpoint 名为 <code>SingGuard-RSI-Base</code>）基于 <code>Qwen3.5-4B</code>，整包 <code>safetensors</code> 计数 <strong>5.17B</strong>，关闭 thinking、不生成 CoT，单次前向直接读 <code>"A"/"B"</code> 的 <code>lm_head</code> logits 给出违规概率，统一 Agent 行为安全与内容安全并支持运行时自定义策略零样本适配；官方自测七项 Agent 安全基准 79.68% Acc、五项内容子集 86.60% Macro Unsafe F1，但其 P50 <strong>181.96 ms</strong> 是单张 GPU BF16 延迟而非手机实测，手机上更适合当边缘/本地旁路审核而非硬实时首包门控【厂商自测】（规格亦见 §F.2.3）。</li>
 <li><strong>本地护栏的固有弱点</strong>：① 端侧模型和护栏都跑在用户手里，Root 用户可以直接 patch 掉护栏；② <strong>提示词压缩与上下文截断会让护栏“静默蒸发”</strong>——安全规则若写在 system prompt 里，当上下文窗口只有 4K（Gemini Nano Prompt API）或 3.5K（Phi Silica）时，历史一长或做了上下文压缩，安全指令最先被挤掉。<strong>所以安全策略绝不能只写在 prompt 里，必须由宿主代码在模型调用之外强制拦截高风险工具与输出。</strong> ③ 本地护栏自身的延迟与耗电成本公开量化数据极少，<strong>端侧内容审核的具体成本数据基本空白</strong>。</li>
 <li><strong>云端护栏对照与未成年人场景</strong>：云端方案如阿里云“AI 安全护栏”（内容合规、敏感数据、提示词攻击等）与“内容安全增强版”（宣称毫秒级检测、千级 QPS）可作能力参照，但它们都是云端服务，不能直接代表端侧本地分类器的时延与功耗。未成年人保护方面，三星官方声明 Galaxy AI 在部分地区的未成年人使用受限【二手·转引】，FoloToy 声明拒绝成瘾性设计；AI 玩具行业则被监管与媒体持续点名内容伦理与个人信息安全风险。</li>
 <li><strong>稳妥的工程双层结构</strong>：采用“<strong>独立的小型安全分类模型（或系统 API 内置审查接口）+ 明确白名单工具权限</strong>”，既避免安全规则随 prompt 截断被挤掉，也避免 Root 用户一键 patch 掉模型内拒答。额外分类器开销目标控制在百毫秒级以内；具体开销需在目标机型实测，目前公开论文缺统一能耗横评（空白分析见 §11.9 第 3 条）。</li>
@@ -6603,8 +6607,8 @@ RTT &lt; t_ar ×（1 − α^(γ+1)）÷（1 − α）− t_ar − γ × t_d。
 <tbody>
 <tr>
 <td>Apache-2.0</td>
-<td>Gemma 4 全系、Qwen3/Qwen3.5 主力小杯与 Qwen3-VL/ASR/TTS、MiniCPM5 / MiniCPM-V 4.5–4.7、SmolLM2/3、Granite 4.x、Ministral 3、gpt-oss-20b、PaddleOCR-VL 等</td>
-<td>宽松商用，但须保留版权/许可文本与 NOTICE（若有）、标注修改；注意 MiniCPM-o 4.5 开源权重为 Apache，而未开权重的 5.5 不能据此视为开源</td>
+<td>Gemma 4 全系、Qwen3/Qwen3.5 主力小杯与 Qwen3-VL/ASR/TTS、MiniCPM5 / MiniCPM-V 4.5–4.7 / MiniCPM-o 4.5 与 5.5、SmolLM2/3、Granite 4.x、Ministral 3、gpt-oss-20b、PaddleOCR-VL 等</td>
+<td>宽松商用，但须保留版权/许可文本与 NOTICE（若有）、标注修改；MiniCPM-o 5.5 权重已于 2026-12-29 以 Apache-2.0 开放（与 4.5 同许可），Telegram TinyASR 亦于 12-29 由 GPLv3 改为 Apache-2.0</td>
 </tr>
 <tr>
 <td>MIT</td>
@@ -6623,13 +6627,13 @@ RTT &lt; t_ar ×（1 − α^(γ+1)）÷（1 − α）− t_ar − γ × t_d。
 </tr>
 <tr>
 <td>非商用 / 研究 / 门槛型自定义许可</td>
-<td>FastVLM（Apple AMLR 研究许可）、Qwen 系 3B 非商用家族（Qwen2.5-3B / Coder-3B / VL-3B / Omni-3B）、LFM Open License（部分版本如 v1.0 年营收 ≥$10M 受限）、CC-BY-NC 系（Jina v5、xLAM、F5-TTS 权重、InternVLA、EdgeIn-Omni-2B 等）</td>
-<td>商业嵌入前必须读 LICENSE 原文；<strong>同公司代码仓 Apache 不代表权重 Apache</strong>。EdgeIn-Omni-2B 由 Apache 基座自行改成 CC-BY-NC-SA；许可待定的 <code>UI-Venus-2-9B</code> 等未发正式许可前不建议商用（逐型号许可明细查附录 F，误传证伪见附录 E.1）</td>
+<td>FastVLM（Apple AMLR 研究许可）、Qwen 系 3B 非商用家族（Qwen2.5-3B / Coder-3B / VL-3B / Omni-3B）、LFM Open License（部分版本如 v1.0 年营收 ≥$10M 受限）、CC-BY-NC 系（Jina v5、xLAM、F5-TTS 权重、InternVLA、EdgeIn-Omni-2B、DreamLite2 权重、pingo-en-edge 等）</td>
+<td>商业嵌入前必须读 LICENSE 原文；<strong>同公司代码仓 Apache 不代表权重 Apache</strong>。EdgeIn-Omni-2B 由 Apache 基座自行改成 CC-BY-NC-SA；许可待定的 <code>UI-Venus-2-9B</code> 等未发正式许可前不建议商用；字节 DreamLite2 文生图权重为 CC BY-NC 4.0，晰见 <code>XeeVision-1-9B</code> 当前仅模型卡标 CC BY-NC 4.0 且权重与权重许可均未放出（见 §F.2.11）（逐型号许可明细查附录 F，误传证伪见附录 E.1）</td>
 </tr>
 <tr>
 <td>GPL-3.0 / AGPL-3.0 等强 copyleft 许可</td>
 <td>TTS 引擎新旧仓分叉（经典 <code>rhasspy/piper</code> 与 HF <code>piper-voices</code> 为 MIT，社区新版 <code>OHF-Voice/piper1-gpl</code> 为 <strong>GPL-3.0</strong>）；文档解析不同代版本（<code>MinerU2.5-2509-1.2B</code> 为 <strong>AGPL-3.0</strong>，而 Pro 2604/2605 已改 Apache-2.0）</td>
-<td>GPL 系组件组合进闭源分发软件有 copyleft 义务风险；AGPL 在修改后通过网络提供服务时也可能触发对应源码提供义务。<strong>同名项目的新旧仓或 Pro/非 Pro 版许可可能分叉</strong>，闭源商用应选许可明确的 MIT/Apache 版本并核查全部依赖组件（逐仓规格见 §F.2.5、§F.2.7）</td>
+<td>GPL 系组件组合进闭源分发软件有 copyleft 义务风险；AGPL 在修改后通过网络提供服务时也可能触发对应源码提供义务。许可也会随时间改宽：Telegram TinyASR 于 2026-12-29 从 GPLv3 改为 Apache-2.0，部分网页缓存仍显示旧 GPL 文本，应以 GitHub API 的 <code>license.spdx_id</code> 与 LICENSE 最近 commit 时间为准；反向的改严与<strong>同名项目的新旧仓或 Pro/非 Pro 版许可分叉</strong>，闭源商用应选许可明确的 MIT/Apache 版本并核查全部依赖组件（逐仓规格见 §F.2.5、§F.2.7）</td>
 </tr>
 <tr>
 <td>闭源系统模型（不发权重）</td>
@@ -6844,6 +6848,7 @@ RTT &lt; t_ar ×（1 − α^(γ+1)）÷（1 − α）− t_ar − γ × t_d。
 <li><strong>算力底座</strong>：机器人这一层的核心平台是 <strong>NVIDIA Jetson AGX Thor</strong>（128GB 统一内存、273 GB/s、2070 稀疏 FP4 TFLOPS/1035 稠密、40–130W，JetPack 7/CUDA 13 支持 NVFP4），覆盖人形、物流与工业机器人原型与小批量部署；同时产品线向 T4000/T3000 等档位延伸。机器人 SoC 选型看实时控制栈与内存余量，具体平台规格见 §2.6。</li>
 <li><strong>闭源/有限开放的端侧路线</strong>：Google DeepMind 2025-06 发布 <em>Gemini Robotics On-Device</em>，<strong>2026-07-30</strong> 扩展为 Gemini Robotics 2 系列——全身/双臂控制的 Robotics 2、任务规划与工具调用的 ER 2，以及在机器人本地芯片运行的 <strong>On-Device 2</strong>（<a href="https://deepmind.google/models/gemini-robotics/on-device/" rel="noopener" target="_blank">官方模型页</a>，早期合作伙伴有限开放）；Figure <strong>Helix</strong> 为自研自用、不开放权重。</li>
 <li><strong>开放权重与国产具身路线</strong>：NVIDIA <strong>GR00T</strong> 已开放 N1.5/N1.6/N1.7（N1.7 整包 3.14B），2026 GTC 预告的 <strong>GR00T N2</strong>（DreamZero WAM 思路）在 VLA 综述 <code>arXiv:2611.18372</code> 中仍属“有预告无公开方法细节”，不能把预告当已评审方法；Physical Intelligence <strong>π0 / π0-FAST / π0.5</strong> 经 <code>openpi</code> 开放权重（π0.6/0.7 未开放）。面壁官方机器人仓名是 <strong><code>MiniCPM-RobotManip</code></strong>（整包 1.54B，Qwen3.5-0.8B 基座，视觉 token 256→64）与 <strong>RobotTrack</strong>（0.45B，MiniCPM4-0.5B 基座），并非泛称的“MiniCPM-Robot 1.5B”。上述型号的精确参数、基座、许可与体积见 §F.2.10（如 π0/π0.5 用 PaliGemma 基座并受 Gemma Terms 约束，开源不等于 Apache）。</li>
+<li><strong>具身开源在 12 月下旬的分工细化（规划层与动作层拆开）</strong>：原力灵机 Dexmal <a href="https://huggingface.co/Dexmal/DM1-Flash" rel="noopener" target="_blank">DM1-Flash</a>（HF 先建仓 12-25，官方正式开源发布 <strong>12-28</strong>，权重与主干均 <strong>Apache-2.0</strong>）以 <code>Qwen3.5-4B</code> 为基座、整包 <code>safetensors</code> <strong>5.40B</strong>，统一显式具身推理 Thinking 与低延迟 Non-Thinking 双模式与跨本体动作表示；官方自测 178 项零样本真机任务成功率 Thinking <strong>62.92%</strong>（Non-Thinking 54.87%，低于 GPT-6.3 Astra 的 74.16%），但单次耗时 64.25 s 远低于 Astra 的 1,028.37 s，折算每小时成功次数 <strong>24.86 vs 2.26</strong>【厂商自测】——部署硬件写的是<strong>单张 RTX 4090 24GB</strong>（约需 20 GiB 显存），属机载/边缘工作站档而非手机。范式智能 <a href="https://huggingface.co/PhaiModelLab/Phai-E1" rel="noopener" target="_blank">Phai-E1</a>（12-24 建仓，Apache-2.0 并需遵守基座许可）基于 <code>Qwen3.5-4B-Instruct</code>（整包 <strong>4.54B</strong>），只做<strong>高层规划层</strong>：输出高层规划 tool call、把动作执行交给 π0.5 等 VLA，支持离线端侧多步规划与失败重规划（LIBERO-Pro 分数在模型卡图内、文字未列数字）。未开权重的在途新品另需与开源区分：小米 <strong>Xiaomi-Robotics-2</strong>（12-30 发布，官方称计划近期全面开源，截至 12-31 未放权重、未给确定日期与许可）与智平方 <strong>AlphaBrain 2.0</strong>（12-29 报告，媒体称同步开源但权重下载与许可证状态矛盾、未见明确权重许可）均不能按已可商用开源选型，详见 §F.2.11。</li>
 <li><strong>工程难点（量化的特殊困难）</strong>：<strong>运行时说“支持 FP8/FP4/INT8”，不等于它有现成的 VLA 扩散头量化链路。</strong> 很多 VLA 采用<strong>扩散策略头（diffusion action head）或动作 token 自回归头</strong>，扩散头反复迭代去噪对量化误差积累敏感，在 NPU/TensorRT 上常常要手动放置 Q/DQ 节点、把扩散头保留在高精度，只量化骨干 LLM/VLM。这也是端侧 VLA 加速比公开 LLM 少得多且难复现的原因之一。</li>
 </ul>
 <p><strong>人形机器人出货量有三套互不相同但各自成立的口径，引用时必须分开。</strong> <strong>Omdia</strong>（《通用具身机器人市场雷达》，含轮式双臂等广义人形）：2025 全球约 <strong>1.33 万台</strong>，智元 <strong>5,168 台 / 39%</strong> 第一、宇树 <strong>4,200 台 / 32%</strong> 第二、优必选 1,000 台第三。<strong>宇树官方澄清声明</strong>（2026-01-22，纯双足口径、不含轮式双臂）：2025 实际出货<strong>超 5,500 台</strong>（本体下线超 6,500 台），明确表示不认可 Omdia 的 4,200 台口径。<strong>IDC</strong>（2026-01）：2025 全球约 <strong>1.8 万台（同比约 +508%）</strong>，智元约 5,200 台第一。把“宇树 5,500”与“Omdia 智元 39%”直接放进同一张对比表属于混用口径。</p>
@@ -7915,7 +7920,7 @@ RTT &lt; t_ar ×（1 − α^(γ+1)）÷（1 − α）− t_ar − γ × t_d。
 <ul>
 <li><strong>30B 级 MoE 走“系统内置先行、第三方后跟进”</strong>：2026 年已有华为 Mate 90 端侧 30B MoE（官网一处写全系、芯片段点名 9050 Pro，非 9050 Pro 覆盖范围仍待官方明确）、AFM 3 Core Advanced 20B（激活 1–4B）与 vivo 预研（管理层称 2028 年底前后 MoE 端侧能力将显著兑现，属厂商预期判断）。2027–2028 能否在独立 App 普及，取决于专家 I/O 功耗与 P99 尾延迟能否解决。</li>
 <li><strong>混合线性注意力继续压 KV</strong>：Qwen3.5（3:1 Gated DeltaNet）与 LFM3、Gemma 4 等代表路线说明状态固定层与滑窗层成为主流设计之一；但落地速度受手机 NPU 对递推/混合 kernel 的原生支持制约。</li>
-<li><strong>原生多模态分层下沉</strong>：2–4B 通用模型中文本+图像已趋标配；原生音频输入在通用 2–4B 档仍以 Gemma 4 E 系为代表（并非“所有其他模型都只能外挂 ASR”——Qwen2.5-Omni、MiniCPM-o、LFM 语音系等走专门全模态/语音架构，规格见 §F.2.1、§F.2.2）。视频理解继续向 4–9B 下沉，高质量写实文生图则更多留在云端 PCC（如 ADM 3 Cloud）。</li>
+<li><strong>原生多模态分层下沉</strong>：2–4B 通用模型中文本+图像已趋标配；原生音频输入在通用 2–4B 档仍以 Gemma 4 E 系为代表（并非“所有其他模型都只能外挂 ASR”——Qwen2.5-Omni、MiniCPM-o、LFM 语音系等走专门全模态/语音架构，规格见 §F.2.1、§F.2.2）。视频理解继续向 4–9B 下沉，高质量写实文生图则更多留在云端 PCC（如 ADM 3 Cloud）；不过超小 DiT 的本地出图速度正在下探——字节 <a href="https://huggingface.co/ByteDance/DreamLite2" rel="noopener" target="_blank">DreamLite2</a>（12-30 上传权重，论文 12-08 已挂出）的 0.39B Mobile 版以 4 步无 CFG 蒸馏在 iPhone 17 Pro 上自测 1024² 生图 1.926 s（峰值内存约 1.75 GiB），只是权重为 <strong>CC BY-NC 4.0 非商用</strong>（完整双机实测表见 §F.2.9）【厂商自测】。</li>
 <li><strong>个性化与 Agent 分层，许可整体趋宽</strong>：系统共享基座 + 本地索引/个人知识图谱 + 可插拔 adapter 成为主流路径（adapter 训练多在 Mac/服务端完成，端侧负责加载与局部微调，见 §6.4、§7.6）；函数调用与结构化输出成为 4B+ 常见能力。Gemma 4 与 Qwen3.5 主力杯转 Apache-2.0 压缩闭源模型差异空间，但 Qwen2.5-3B 系与 <code>Qwen3.8-Flash-Next</code> 等仍为非商用或自定义许可，不能按品牌一概而论。</li>
 </ul>
 <h3 id="11113-系统与生态agent-os可验证隐私云与基准">11.11.3 系统与生态：Agent OS、可验证隐私云与基准</h3>
@@ -9244,13 +9249,13 @@ raw_log_path:
 <p>Qwen4-35B-A3B 官方模型卡：https://huggingface.co/Qwen/Qwen4-35B-A3B ；Qwen3.8-Flash-Next：https://huggingface.co/Qwen/Qwen3.8-Flash-Next ；Qwen2.5-Omni-3B / 7B：https://huggingface.co/Qwen/Qwen2.5-Omni-3B 与 https://huggingface.co/Qwen/Qwen2.5-Omni-7B ；Qwen3-Omni-30B-A3B-Instruct：https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct</p>
 </li>
 <li>
-<p>面壁 MiniCPM-o 开源权重与发布仓库：MiniCPM-o 4.5 https://huggingface.co/openbmb/MiniCPM-o-4_5 （论文 https://arxiv.org/abs/2604.27393 ）；官方 GitHub（含 5.5 API 发布公告与 README） https://github.com/OpenBMB/MiniCPM-o ；桌面全双工框架 CPM-o-Desktop https://github.com/OpenBMB/CPM-o-Desktop ；MiniCPM-V 4.7 https://huggingface.co/openbmb/MiniCPM-V-4.7-1B 与 https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B</p>
+<p>面壁 MiniCPM-o 开源权重与发布仓库：MiniCPM-o 4.5 https://huggingface.co/openbmb/MiniCPM-o-4_5 （论文 https://arxiv.org/abs/2604.27393 ）；MiniCPM-o 5.5 权重仓 https://huggingface.co/openbmb/MiniCPM-o-5_5 与 DSpark 草稿仓 https://huggingface.co/openbmb/MiniCPM-o-5_5-VL-only-DSpark ；官方 GitHub（含 5.5 发布与开权重说明） https://github.com/OpenBMB/MiniCPM-o ；桌面全双工框架 CPM-o-Desktop https://github.com/OpenBMB/CPM-o-Desktop ；MiniCPM-V 4.7 https://huggingface.co/openbmb/MiniCPM-V-4.7-1B 与 https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B</p>
 </li>
 <li>
 <p>开源全模态与语音对话代表官方仓：Liquid LFM3-Omni-2B https://huggingface.co/LiquidAI/LFM3-Omni-2B 与 LFM3-Audio-2B https://huggingface.co/LiquidAI/LFM3-Audio-2B ；蚂蚁 Realtime-Venus https://huggingface.co/inclusionAI/Realtime-Venus ；Ming-Lite-Omni-1.5 https://huggingface.co/inclusionAI/Ming-Lite-Omni-1.5 ；InteractiveOmni https://huggingface.co/sensenova/InteractiveOmni-4B ；Kimi-Audio https://huggingface.co/moonshotai/Kimi-Audio-7B-Instruct ；FLM-Audio https://huggingface.co/CofeAI/FLM-Audio ；Kyutai Moshi 与 Pocket TTS https://github.com/kyutai-labs/moshi 、https://huggingface.co/kyutai/pocket-tts ；NVIDIA PersonaPlex https://huggingface.co/nvidia/personaplex-7b-v1</p>
 </li>
 <li>
-<p>专项模型一手仓与配置核对入口：PaddleOCR-VL-1.8 https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8 ；MinerU2.5-Pro https://huggingface.co/opendatalab/MinerU2.5-Pro-2605-1.2B ；DeepSeek-OCR-2 https://huggingface.co/deepseek-ai/DeepSeek-OCR-2 ；TeleOCR https://huggingface.co/XingChen-AGI/TeleOCR ；Qwen3-ASR https://huggingface.co/Qwen/Qwen3-ASR-0.6B ；Qwen3-TTS https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice ；dots.scribe-mini https://huggingface.co/dots-studio/dots.scribe-mini ；VibeVoice-ASR-BitNet https://huggingface.co/microsoft/VibeVoice-ASR-BitNet ；granite-embedding r2 https://huggingface.co/ibm-granite/granite-embedding-311m-multilingual-r2 ；Sico-GUI https://huggingface.co/microsoft/Sico-GUI-0.8B ；GUI-Owl-1.5 https://huggingface.co/mPLUG/GUI-Owl-1.5-2B-Instruct ；FLUX.2-klein-4B https://huggingface.co/black-forest-labs/FLUX.2-klein-4B ；bonsai-image-ternary https://huggingface.co/prism-ml/bonsai-image-ternary-4B-unpacked ；K2-Horizon https://huggingface.co/IFM/K2-Horizon-0.9B ；Dory2.0-4B https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16</p>
+<p>专项模型一手仓与配置核对入口：PaddleOCR-VL-1.8 https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8 ；MinerU2.5-Pro https://huggingface.co/opendatalab/MinerU2.5-Pro-2605-1.2B ；DeepSeek-OCR-2 https://huggingface.co/deepseek-ai/DeepSeek-OCR-2 ；TeleOCR https://huggingface.co/XingChen-AGI/TeleOCR ；Qwen3-ASR https://huggingface.co/Qwen/Qwen3-ASR-0.6B ；Qwen3-TTS https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice ；dots.scribe-mini https://huggingface.co/dots-studio/dots.scribe-mini ；VibeVoice-ASR-BitNet https://huggingface.co/microsoft/VibeVoice-ASR-BitNet ；granite-embedding r2 https://huggingface.co/ibm-granite/granite-embedding-311m-multilingual-r2 ；Sico-GUI https://huggingface.co/microsoft/Sico-GUI-0.8B ；GUI-Owl-1.5 https://huggingface.co/mPLUG/GUI-Owl-1.5-2B-Instruct ；FLUX.2-klein-4B https://huggingface.co/black-forest-labs/FLUX.2-klein-4B ；bonsai-image-ternary https://huggingface.co/prism-ml/bonsai-image-ternary-4B-unpacked ；K2-Horizon https://huggingface.co/IFM/K2-Horizon-0.9B ；Dory2.0-4B https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 ；12 月下旬新增核源：LLaDA3.0-Live https://huggingface.co/inclusionAI/LLaDA3.0-Live ；DT-OCR-1.0 https://huggingface.co/inclusionAI/DT-OCR-1.0 与其 GitHub https://github.com/ant-research/DT-OCR ；TinyASR https://huggingface.co/TelegramMessenger/TinyASR 及 LiteRT 端口 https://huggingface.co/litert-community/TinyASR 与 ONNX 端口 https://huggingface.co/onnx-community/TinyASR-ONNX ；peel-listen-1 https://huggingface.co/BananaPeelLabs/peel-listen-1 ；mili-tts https://huggingface.co/kevinzhow/mili-tts ；Kanti Tiny https://huggingface.co/kantiml/kanti-tiny ；ATD-Nano https://huggingface.co/anandh8x/ATD-Nano ；DreamLite2 https://huggingface.co/ByteDance/DreamLite2 与代码 https://github.com/bytedance/DreamLite2 ；MOBIUS-1 Flash https://huggingface.co/vllm-sr/mobius-1-flash ；SingGuard-RSI-Base https://huggingface.co/inclusionAI/SingGuard-RSI-4B ；Marlin-4B https://huggingface.co/SimeronAI/Marlin-4B 与 Marlin-9B https://huggingface.co/SimeronAI/Marlin-9B ；DM1-Flash https://huggingface.co/Dexmal/DM1-Flash ；Phai-E1 https://huggingface.co/PhaiModelLab/Phai-E1 ；XeeVision-1-9B https://huggingface.co/XeeAGI/XeeVision-1-9B 。</p>
 </li>
 </ul>
 <p><strong>芯片官方 PDF 与新闻稿</strong></p>
@@ -9422,7 +9427,7 @@ raw_log_path:
 </tr>
 <tr>
 <td>“Qwen3.5-Omni-Light 已开放权重”（二手博客误传）</td>
-<td>经 HF 与 ModelScope 官方 Qwen 组织核验均无此模型；Qwen3-Omni-Flash、Qwen3.5-Omni（Plus/Flash/Realtime）与 Qwen3.8-Omni-Flash 均为闭源 API，不可本地端侧运行</td>
+<td>经 HF 与 ModelScope 官方 Qwen 组织核验均无此模型；Qwen3-Omni-Flash、Qwen3.5-Omni（Plus/Flash/Realtime）与 Qwen3.8-Omni-Flash 均为闭源 API，不可本地端侧运行；Qwen-Audio-4（Live/TTS/ASR 等）与 Qwen-Image-3.5（12-30）亦仅百炼 API、官方 HF 无权重仓</td>
 <td><a href="https://arxiv.org/abs/2604.15804" rel="noopener" target="_blank">arXiv:2604.15804</a> 与 <a href="https://arxiv.org/abs/2609.25611" rel="noopener" target="_blank">arXiv:2609.25611</a></td>
 </tr>
 <tr>
@@ -9446,9 +9451,29 @@ raw_log_path:
 <td><a href="https://huggingface.co/Qwen/Qwen2.5-Omni-3B" rel="noopener" target="_blank">Qwen2.5-Omni-3B</a> 与 <a href="https://huggingface.co/bigcode/starcoder2-3b" rel="noopener" target="_blank">starcoder2-3b</a></td>
 </tr>
 <tr>
-<td>“MiniCPM-o 5.5 已开源，7.58 GiB 就是权重体积”（误读官方自测）</td>
-<td>5.5 截至 2026-12-27 未开源权重（仅 API）；7.58 GiB 是 <strong>iPad M4 平板</strong>上 LES 2.0 闪存专家流式加载下的<strong>运行内存</strong>自测值，35B INT4 权重文件算术下限约 17.5 GB</td>
-<td><a href="https://github.com/OpenBMB/MiniCPM-o" rel="noopener" target="_blank">OpenBMB/MiniCPM-o GitHub</a></td>
+<td>“MiniCPM-o 5.5 权重未开源、仅 API”（2026-12-27 前的旧口径延续），或把 7.58 GiB 当成权重文件体积</td>
+<td>5.5 权重已于 <strong>2026-12-29</strong> 以 <strong>Apache-2.0</strong> 开放（HF 建仓 12-28；整包 <code>safetensors</code> 计数 35.94B，官方 GGUF <code>Q4_K_M</code> 文件约 <strong>21.17 GB</strong>，<code>-int4</code> 仓约 26.74 GB）；7.58 GiB 是 <strong>M4 iPad</strong> 上 LES 2.0 闪存流式的<strong>驻留运行内存</strong>自测值，不是下载包体积，也不等于手机可常驻</td>
+<td><a href="https://huggingface.co/openbmb/MiniCPM-o-5_5" rel="noopener" target="_blank">openbmb/MiniCPM-o-5_5</a> 与 <a href="https://github.com/OpenBMB/MiniCPM-o" rel="noopener" target="_blank">GitHub</a></td>
+</tr>
+<tr>
+<td>“Marlin-4B 用 2.6 GB 文件打赢 24B 模型（66.0% 均分）”被当成同精度直接对比</td>
+<td>2.6 GB 是 <strong>Q4_K_M GGUF 文件体积</strong>（约 2.55 GiB），66.0% 是 <strong>BF16、H100、<code>k=8, B=512</code></strong> 下的 6 项均值；直接加载权重 <code>k=1</code> 跑为 <strong>64.8%</strong>；官方自曝 Q4_K_M 在 30 题切片上 GPQA 从 BF16 54.0% 掉到 <strong>43.3%</strong>。拿量化文件体积比别人的 BF16 分数属跨口径拼接</td>
+<td><a href="https://huggingface.co/SimeronAI/Marlin-4B" rel="noopener" target="_blank">SimeronAI/Marlin-4B</a></td>
+</tr>
+<tr>
+<td>“Telegram TinyASR 是 GPLv3，闭源商用必踩 copyleft”（引用缓存网页或旧快照）</td>
+<td>TinyASR HF 建仓 12-17 时确为 GPLv3，但 GitHub 于 <strong>2026-12-29</strong> 以 commit <code>License update from GPL-v3 to Apache 2.0</code> 正式改为 <strong>Apache-2.0</strong>（此前 12-28 另有 App Store 许可例外 commit）；GitHub HTML 页可能返回缓存旧版 GPLv3，核实许可以 GitHub API <code>license.spdx_id</code> 与 LICENSE commit 时间为准</td>
+<td><a href="https://github.com/TelegramMessenger/TinyASR" rel="noopener" target="_blank">Telegram TinyASR GitHub</a></td>
+</tr>
+<tr>
+<td>“DT-OCR-1.0 非标准 Apache（含竞品托管限制）”，或把 4.09 页/s 当手机 OCR 速度</td>
+<td>直接读取 HF <code>inclusionAI/DT-OCR-1.0</code> 的 <code>LICENSE</code> 全文，是<strong>标准 Apache-2.0</strong>，无二手传闻所谓竞品托管限制；权重于 <strong>12-28</strong> 开放（12-21 只是 CLI 工具链）。官方 4.09 页/s（均值 95.95 分口径）是<strong>单张 A800、并发 160</strong> 的服务端吞吐，不是手机端实测</td>
+<td><a href="https://huggingface.co/inclusionAI/DT-OCR-1.0" rel="noopener" target="_blank">inclusionAI/DT-OCR-1.0</a> 与 <a href="https://github.com/ant-research/DT-OCR" rel="noopener" target="_blank">GitHub</a></td>
+</tr>
+<tr>
+<td>“名字带 Nano / Live 就是手机可跑的小模型”（按命名猜体量）</td>
+<td>窗口内 HF 高热仓 <code>NemoChonk-Nano-95B-A7B</code>、<code>Mistral-5-Nano-95B</code> 名字带 <code>Nano</code> 实为 <strong>95B 级</strong>合并/衍生模型（大量为个人量化/去审查仓）；<code>LLaDA3.0-Live</code> 虽已 Apache-2.0 开权重，BF16 权重文件合计约 <strong>22.1 GB</strong>，官方要求单张 BF16 CUDA GPU；<code>MOBIUS-1 Flash</code> 的 INT4 6.4 GiB 也只是 12 GB <strong>显卡</strong>可装</td>
+<td>各仓 <code>config.json</code> 与 HF API <code>blobs=true</code> 文件字节（链接见 §F.1.4、§F.2.1）</td>
 </tr>
 <tr>
 <td>“Jina v5 嵌入 / xLAM / F5-TTS 权重可直接免费商用”（许可误读）</td>
@@ -9915,7 +9940,7 @@ raw_log_path:
 <p><strong>厂商自测与内部评测口径（缺第三方同条件复现，正文标【厂商自测】或【自报】）</strong></p>
 <ul>
 <li>MiniCPM5-15B 端侧 <strong>52 tok/s</strong> 与“AA-Index 11 分”：注意 52 tok/s 对应特定推理后端/芯片/量化配置，AA-Index 11 与 1B 档 17.9 分属不同榜单版本/评分体系，不可直接横向比；Artificial Analysis 智能指数版本更新频繁（同模型不同时间指数会变）。</li>
-<li><strong>MiniCPM-o 5.5 未披露项</strong>：精确总参/激活参数、专家数量、上下文长度、端侧 tok/s 与功耗、存储包体积均未公开；官方 7.58 GiB 与 P95 0.88 s 为 iPad M4 原型自测；Omni-StreamingEval 75.1 等分数仅见媒体转引，本文未采为官方一手值。</li>
+<li><strong>MiniCPM-o 5.5 已公开项与仍留白项</strong>：12-29 开权重后，整包 <code>safetensors</code> 参数计数（35.94B）、GGUF <code>Q4_K_M</code> 文件体积（21.17 GB）与 <code>config.json</code> 的 MoE 结构（256 路由专家选 8、40 层、<code>max_position_embeddings</code> 262,144）均已可一手核查；Omni-StreamingEval 官方 README 现写 <strong>76.6</strong>（此前媒体转引的 75.1 已过时）。仍未在模型卡正文给出的官方说明是精确激活参数细分、端侧持续 tok/s 与功耗（官方标称 <code>35B-A3B</code> 并给 iPad M4 LES 自测内存与延迟），引用端侧吞吐仍须按机型实测。</li>
 <li><strong>MiniCPM-V 4.7 与 LFM3-Omni 的手机实测缺口</strong>：MiniCPM-V 4.7-1B 的“iPhone 17 Pro Max 3GB 运行内存 13+ tok/s”为厂商自测；LFM3-Omni-2B 与 LFM3-Audio-2B 官方 GGUF Q4 体积约 1.39 / 1.27 GB，但<strong>手机端实测延迟与常驻内存未披露</strong>。</li>
 <li><strong>多组件分发模型的总参数精确值</strong>：Kokoro-82M（官方标 82M）、CosyVoice 系、GLM-TTS、MegaTTS3 等以 <code>.pth</code> 或多子模块分文件发布的模型，HF <code>safetensors.total</code> 无单一汇总，正文用官方标称参数并明确标注，不把多子模型文件或重复 checkpoint 的字节数简单相加充当参数量。</li>
 <li>FireAnt、GUI-Owl 等 GUI 模型的具体 ScreenSpot/AndroidWorld 分数（多为厂商仓库自报截图与测试子集口径）。</li>
@@ -9936,7 +9961,8 @@ raw_log_path:
 <li>IDC 中国 2027 GenAI 手机渗透率 <code>71.9%</code>（官方只写“超过 70%”）；IDC 中国 2026 手机 <code>-11.6%</code>；全球手机 <code>10.724 亿</code> 高精度值；IDC AI PC <code>1.23 亿/45%</code>。</li>
 <li>Canalys <code>43.5%</code>（40+ TOPS AI PC）与摩根士丹利 <code>28%</code>（Copilot+ 且启用）——并入 Omdia 后的 2026-08 官方口径为 2025 年 33%、2027 年 60%。</li>
 <li><code>DDR5 16Gb 颗粒 49.17 美元</code>；Omdia“换机周期 36–40 个月”官网原页；Exynos 2600 “6 核 + 8MB SRAM”；Tensor G5 “12K→32K 上下文”；SOTAAZ 之外的特定手机 KV 量化“84KB/token”固定值。</li>
-<li><strong>闭源 API 模型的未披露参数</strong>：<code>MiniCPM-o 5.5</code>（仅标 35B-A3B）、<code>Qwen3.5-Omni</code> Plus/Flash（论文仅写“数千亿参数级”）、<code>Qwen3.8-Omni-Flash</code>、<code>Voxtral 3</code> 全系与 <code>MiMo-V2-Omni</code> 的精确参数均未公开，表内如实写“未披露”而不按传闻编造。</li>
+<li><strong>闭源 API 模型的未披露参数</strong>：<code>Qwen-Audio-4</code> 系列与 <code>Qwen-Image-3.5</code>（12-30 仅 API）、<code>Qwen3.5-Omni</code> Plus/Flash（论文仅写“数千亿参数级”）、<code>Qwen3.8-Omni-Flash</code>、<code>Voxtral 3</code> 全系与 <code>MiMo-V2-Omni</code> 的精确参数均未公开，表内如实写“未披露”而不按传闻编造。</li>
+<li><strong>NVIDIA <code>Nemotron 4</code> 发布传闻与 <code>LLaDA3.0-Live</code> 的 GGUF 传闻</strong>：<code>Nemotron 4</code> 在 12-29 仅有爆料/推文传闻，截至 2026-12-31 HF <code>nvidia</code> 官方组织无对应权重仓，标未证实传闻而不进选型与排雷表；<code>LLaDA3.0-Live</code> 官方 README 只写“单张支持 BF16 的 CUDA GPU”未标显存 GB 数，仓库内无 GGUF，二手流传的“GGUF 最低约 8.1 GB”未获一手证实，本文不采。</li>
 <li><strong><code>MOSS-Live</code> 与个别系统仓的开放状态</strong>：<code>OpenMOSS/MOSS-Live</code> GitHub 仓存在，但未核到完整权重文件开放清单与仓库 license；模块化框架（如 FireRedChat）的实际内存取决于所选 ASR/TTS 组件组合，无单一参数总数。</li>
 <li>FastContext-1.0-4B 在 M4 Mac 上“4-bit 量化后反复猜错仓库根路径、幻觉 <code>file:line</code> 且工具报错后不能恢复，8-bit 同题全对”：仅见模型卡 Quality note 转引，未获可复现一手数据，不作正文定量依据，仅在此留档提示定性风险。</li>
 <li>“7B 工具调用格式正确率约 70%、20B 可达 95%+”：未获统一基准与一手来源确认，不作为定量结论；schema 约束解码只能保证格式合法，不保证字段语义正确。</li>
@@ -10164,8 +10190,28 @@ raw_log_path:
 </tr>
 <tr>
 <td><strong>2026-12-23</strong></td>
-<td>面壁智能发布 <strong>MiniCPM-o 5.5</strong>（35B-A3B MoE）并开放 API（权重截至 12-27 未开源）；dots-studio 上架 <code>dots.scribe-mini</code>（基座 <code>Qwen3-ASR-1.7B</code>）</td>
-<td>5.5 权重未开源；dots.scribe-mini 为 HF 建仓日（12-24 更新）</td>
+<td>面壁智能发布 <strong>MiniCPM-o 5.5</strong>（35B-A3B MoE）并开放 API（权重于 12-29 开放）；dots-studio 上架 <code>dots.scribe-mini</code>（基座 <code>Qwen3-ASR-1.7B</code>）</td>
+<td>区分 5.5 的 API 发布日（12-23）与权重开放日（12-29）；dots.scribe-mini 为 HF 建仓日（12-24 更新）</td>
+</tr>
+<tr>
+<td><strong>2026-12-28</strong></td>
+<td>蚂蚁 <a href="https://huggingface.co/inclusionAI/LLaDA3.0-Live" rel="noopener" target="_blank">LLaDA3.0-Live</a> HF 建仓并传权重（Apache-2.0）；蚂蚁数科 <code>DT-OCR-1.0</code> 开放权重与代码（区别于 12-21 的 CLI 工具链）；<code>peel-listen-1</code>（65M 英文 ASR）建仓；<code>MiniCPM-o 5.5</code> HF 仓建仓（次日开权重）；原力灵机 <code>DM1-Flash</code> 官方开源发布（HF 先建仓 12-25）</td>
+<td>区分建仓日、权重上传日与工具链先发日</td>
+</tr>
+<tr>
+<td><strong>2026-12-29</strong></td>
+<td><strong>MiniCPM-o 5.5</strong> 开放 Apache-2.0 权重与文本视觉 DSpark 草稿头；Telegram <code>TinyASR</code> GitHub 许可由 GPLv3 改为 <strong>Apache-2.0</strong>（commit <code>License update from GPL-v3 to Apache 2.0</code>，HF 建仓为 12-17）；SimeronAI <code>Marlin-4B / 9B</code> 建仓</td>
+<td>权重开放日 ≠ API 首发日；许可变更以 GitHub commit 与 API 为准</td>
+</tr>
+<tr>
+<td><strong>2026-12-30</strong></td>
+<td>阿里 <code>Qwen-Audio-4</code> 系列与 <code>Qwen-Image-3.5</code> 仅 API 发布（百炼）；小米 <code>Xiaomi-Robotics-2</code> 发布（计划近期开源但未放权重与许可）；字节 <code>DreamLite2</code> HF 权重上传（CC BY-NC 4.0 非商用；arXiv 论文 12-08）；<code>litert-community/TinyASR</code> 转换上架；<code>SimeronAI</code> 更新 Marlin 口径说明</td>
+<td>区分“计划开源 / 仅 API”与“权重已可下载”；DreamLite2 区分论文日与权重上传日</td>
+</tr>
+<tr>
+<td><strong>2026-12-31</strong></td>
+<td>晰见 <code>XeeAGI-Vision</code>（<code>XeeVision-1-9B</code>）发布，权重、推理代码与技术报告均 coming soon；<code>onnx-community/TinyASR-ONNX</code> 建仓（Transformers.js 多语言包子目录加载支持仍在开发）；本文数据检索与口径截止日更新至本日</td>
+<td>截至 2026-12-31（Asia/Shanghai）时点核验，后续状态以官方仓与 LICENSE 为准</td>
 </tr>
 </tbody>
 </table></div>
@@ -10889,7 +10935,7 @@ raw_log_path:
 </table></div>
 <p>手机主表之外，有几个家族级事实值得单独写清，避免被仓库名或标题误导：</p>
 <ul>
-<li><strong>Qwen 的小杯与中杯分界</strong>：截至 2026-12-27，<code>Qwen3.5</code> 的 0.8B / 2B / 4B / 9B（2026-03-02 发布）仍是 Qwen 唯一的 ≤14B 通用开放权重主力；此后的 Qwen3.6 只开放 27B（2026-04-22 上架，建仓 04-21）与 35B-A3B（04-16 上架，建仓 04-15），Qwen3.8 开放 27B（08-14 上架，建仓 08-05）与 Flash-Next（建仓 08-24），Qwen4 开源首发是 Qwen4-35B-A3B（建仓 12-03）——这些中大杯与 MoE 型号都列在下方的 L 档表或高内存边界表。<code>Qwen3.8-Flash-Next</code> 与 <code>Qwen4-35B-A3B</code> 都带超大 n-gram 嵌入表：前者 config 的 <code>ngram_vocab_size_base</code> 达 2,000 万，使含表 safetensors 总参高达 <strong>180.00B</strong>（名义 MoE 主干远小于此），后者含 20B n-gram 表与 2B MTP 后整包为 <strong>56.82B</strong>；算内存时绝不能只拿“35B”去乘位宽。</li>
+<li><strong>Qwen 的小杯与中杯分界</strong>：截至 2026-12-31，<code>Qwen3.5</code> 的 0.8B / 2B / 4B / 9B（2026-03-02 发布）仍是 Qwen 唯一的 ≤14B 通用开放权重主力（12-27 后 Qwen 无新开放小模型权重）；此后的 Qwen3.6 只开放 27B（2026-04-22 上架，建仓 04-21）与 35B-A3B（04-16 上架，建仓 04-15），Qwen3.8 开放 27B（08-14 上架，建仓 08-05）与 Flash-Next（建仓 08-24），Qwen4 开源首发是 Qwen4-35B-A3B（建仓 12-03）——这些中大杯与 MoE 型号都列在下方的 L 档表或高内存边界表。<code>Qwen3.8-Flash-Next</code> 与 <code>Qwen4-35B-A3B</code> 都带超大 n-gram 嵌入表：前者 config 的 <code>ngram_vocab_size_base</code> 达 2,000 万，使含表 safetensors 总参高达 <strong>180.00B</strong>（名义 MoE 主干远小于此），后者含 20B n-gram 表与 2B MTP 后整包为 <strong>56.82B</strong>；算内存时绝不能只拿“35B”去乘位宽。</li>
 <li><strong>被误传为“编造型号”的新模型其实全部真实存在</strong>：<code>Qwen3.6-35B-A3B</code>、<code>Qwen3.8-27B</code>、<code>Qwen3.8-Flash-Next</code> 均在 Qwen 官方 HF 组织下带 <code>image-text-to-text</code> 管线与真实权重；真正查无官方仓库的传闻型号（如“OpenAI O1-Edge 自研芯片已量产装机”）只有自媒体孤证，不采信。反过来，“仓库存在”也不等于“权重开放”（如 Skywork <code>R1V4</code> 仓内没有任何权重文件）或“许可宽松”（见各表许可列）。</li>
 <li><strong>三值与低比特家族的真实谱系</strong>：PrismML 的 HF 组织名是小写 <strong><code>prism-ml</code></strong>（不是 <code>PrismML</code>）。整条 Bonsai 线几乎都是 Qwen 基座：2026-03 的 1-bit 初代 1.7B/4B/8B（基座 Qwen3）→ 04 月 Qwen3-8B 三值 → 07 月基座换为 <code>Qwen3.6-27B</code> 的 Bonsai-27B → 09 月基于 Qwen3.5-2B/4B/9B 保留视觉塔的 Ternary Bonsai 2 2B/4B/9B，以及基于 <code>Qwen3.8-27B</code> 的 Bonsai 2 27B（09-16）与智能体向 Bonsai 2.5 27B（11-24）。其 PTQ1_0（约 1.75 bpw，27B 包约 5.95 GB）与 PQ2_0（约 2.13 bpw，约 7.21 GB）在发布初期需配合 PrismML 指定或修改的 llama.cpp；上游 llama.cpp 后续虽加入量化类型枚举，具体算子兼容性仍以模型卡说明与实测为准；“iPhone 几十到上百 tok/s、保留 98% 智能”均为厂商自测。此外社区三值改造还有 <code>LISNlab/Triolet-1.7B</code>（2026-11 建仓，基座 <code>LiquidAI/LFM3-1.7B</code>，<code>lfm1.0</code> 许可，标签主打 WASM/WebGPU 浏览器离线运行）。</li>
 <li><strong>Meta 的端侧研究线很活跃，但研究许可与开放状态要分开看</strong>：MobileLLM 在 R1/R1.5 之后于 2026-11-30 发布 <strong>MobileLLM-R2</strong>（<code>arXiv:2611.39870</code>，2.5B 档，FAIR 非商业研究许可，官方 GGUF Q4_K_M 1.67 GB 齐全），与上表开源权重同列；而 <strong>MobileLLM-Flash</strong>（350M/650M/1.4B，<code>arXiv:2603.15954</code>，2026-03）和 <strong>MobileMoE</strong>（<code>arXiv:2605.27358</code>，激活 0.3/0.5/0.9B、总参 1.3/2.8/5.3B）<strong>都未开放权重</strong>，本文引用它们的手机速度或延迟相关性 Kendall τ（0.40–0.55）只能当论文方法与厂商自测数据。Meta 商用 Llama 线（Llama 4 Scout/Maverick）未推出手机小模型，<strong>Llama 3.2 1B/3B 仍是 Meta 最后一代官方手机级 Llama 权重</strong>。</li>
@@ -11468,6 +11514,42 @@ raw_log_path:
 </thead>
 <tbody>
 <tr>
+<td>SimeronAI</td>
+<td><a href="https://huggingface.co/SimeronAI/Marlin-4B" rel="noopener" target="_blank">Marlin-4B</a>（建仓 2026-12-29）</td>
+<td>4.21B（<code>safetensors</code> 精确 4,205,751,296）</td>
+<td>基座 <code>Qwen/Qwen3.5-4B</code>（<code>Qwen3_5ForCausalLM</code>、32 层，零额外参数后训练：≤512 槽位有界内部思考蒸馏 + soft top-k 投影 + RL），原生 256K 上下文；官方提供 BF16、Q4_K_M（约 2.55 GiB）与 IQ3_M（约 2.05 GiB）GGUF</td>
+<td>文本 → 文本</td>
+<td>Apache-2.0</td>
+<td>M 手机/PC 档：Q4_K_M 文件约 2.6 GB；官方 M4 Max llama.cpp tg256 自测 114.9 tok/s（Q4_K_M，需 FA、q8 KV、推理预算 512 与 n-gram 投机）；<strong>分数口径分开</strong>：6 项均值 66.0% 为 BF16 H100、<code>k=8, B=512</code> 下成绩，直接加载 <code>k=1</code> 为 64.8%，官方自测 Q4_K_M 在 30 题切片上 GPQA 从 BF16 54.0% 掉到 43.3%【厂商自测】</td>
+</tr>
+<tr>
+<td>SimeronAI</td>
+<td><a href="https://huggingface.co/SimeronAI/Marlin-9B" rel="noopener" target="_blank">Marlin-9B</a>（建仓 2026-12-29）</td>
+<td>8.95B（<code>safetensors</code> 计数）</td>
+<td>基于 <code>Qwen3.5-9B</code> 的同系列后训练（与 4B 同批开放），官方基准直接按 <code>k=1</code> 报告</td>
+<td>文本 → 文本</td>
+<td>Apache-2.0</td>
+<td>L 手机/PC 档：Q4_K_M 约 5.3 GB；官方 <code>k=1</code> GPQA-D 62.1%（较基座 +12.6 pp）、HumanEval 90.8%【厂商自测】</td>
+</tr>
+<tr>
+<td>SimeronAI</td>
+<td><a href="https://huggingface.co/SimeronAI/Marlin-4B-Dory" rel="noopener" target="_blank">Marlin-4B-Dory</a>（建仓 2026-12-29）</td>
+<td>4.12B（Dory 系整包）</td>
+<td><strong>直接基座是 <code>nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16</code></strong>（<code>model_type: dory2</code> 循环模型，非 Qwen 架构标签，作同门非 Qwen 对照）；用 Marlin KV-memory 方法在 Dory <code>K=2</code> 快速循环模式做纯自蒸馏（零外部教师轨迹，arXiv:2612.39723）</td>
+<td>文本 → 文本</td>
+<td><strong>OpenMDW-1.1</strong>（非 Apache）</td>
+<td>边缘/PC 4B 档：官方自测同 <code>K=2</code> 模式 MATH-500 从 21.4% 升到 70.0%【厂商自测】；商用须按 OpenMDW-1.1 原文核查条款</td>
+</tr>
+<tr>
+<td>vLLM Semantic Router（AMD SR 团队）</td>
+<td><a href="https://huggingface.co/vllm-sr/mobius-1-flash" rel="noopener" target="_blank">MOBIUS-1 Flash</a>（建仓 2026-12-28；INT4/FP8 仓 12-26）</td>
+<td><code>safetensors</code> 计数 7.94B（官方图注标 9B 档）</td>
+<td><code>config.json</code> 为 <code>model_type: qwen3_5</code>（<code>Qwen3_5ForConditionalGeneration</code> 自定义 <code>modeling_mobius</code> 循环包装，未标 HF <code>base_model</code>）：32 物理层（4 前奏 + 12 循环 + 16 尾段）中 12 层循环跑两遍成 44 有效层；一次前向并行回答最多 4,096 个类型化问题（9 类题型）并输出校准概率，<code>output_tokens</code> 可为 0</td>
+<td>文/图/视频/PDF → 结构化决策与概率</td>
+<td>Apache-2.0</td>
+<td>边缘/PC GPU 档（非手机）：BF16 15.7 GiB / FP8 9.2 GiB / INT4 6.4 GiB（INT4 可装 12 GB 显卡，官方称 99/100 答案与 BF16 一致，另有 NVFP4 包）；Decision Bench 93.1% 与 64 问 222 ms 为单张 MI325X FP8 自测【厂商自测】</td>
+</tr>
+<tr>
 <td>蚂蚁 InclusionAI</td>
 <td><a href="https://huggingface.co/inclusionAI/Agent-Venus-35BA3B" rel="noopener" target="_blank">Agent-Venus-35BA3B</a>（建仓 2026-12-22）</td>
 <td>35B-A3B 多模态 MoE 智能体</td>
@@ -11971,13 +12053,13 @@ raw_log_path:
 </table></div>
 <h2 id="f2-端侧多模态全模态与专项模型全目录">F.2 端侧多模态、全模态与专项模型全目录</h2>
 <p>2026 年端侧多模态的真实图景是：<strong>纯 OCR、ASR、TTS、向量嵌入早已压进几百 MB 到 1GB 级，而“全模态（Omni）”则分裂成三条完全不同的路线</strong>——（a）真全双工音视频流式交互（边听边看边说、随时可打断）；（b）多模态输入加语音输出的半双工对话；（c）名字带 Omni/Audio 却只输出文本的理解模型。选错路线最常见的结果是：下载了一个 30B 级模型以为能在手机上语音聊天，最后发现要么没有语音输出头（Talker），要么需要工作站显卡。</p>
-<p>先把<strong>面壁最新 Omni 的现状</strong>说清楚，这也是最容易被新旧报道混写的一点：</p>
+<p>先把<strong>面壁 Omni 最新权重开放状态与手机可得性</strong>说清楚，这也是最容易被新旧报道混写的一点（5.5 在 12-23 仅发 API，6 天后的 12-29 才开放权重）：</p>
 <ul>
-<li><strong>MiniCPM-o 5.5（2026-12-23 发布，权重尚未开源）</strong>：面壁官方 GitHub README 宣布 <code>We release MiniCPM-o 5.5 API, the world's first native full-duplex omnimodal agent model</code>——发布当日开放的是 <strong>API 与在线体验</strong>，模型权重（HF 与 ModelScope）截至 <strong>2026-12-27</strong> 均未放出（官方 README 开源区块仍是占位，官方标注 coming soon）。它是 <strong>35B-A3B MoE</strong>，核心升级为 <strong>OmniAgent-Flow</strong>（在 TDM 时分复用流式交互上加入可变长度思考与原生工具调用）、<strong>DuFlex</strong> 可定制交互，以及 <strong>LES 2.0</strong>（把专家预读扩展到 prefill，结合分层剪枝、精度感知混合量化与 NPU/GPU 协同）。媒体热议的 <strong>“内存 42.4 → 7.58 GiB、P95 帧级判定 2.28 → 0.88 s”</strong> 是官方在 <strong>iPad M4 平板</strong>上闪存专家流式加载下的原型自测运行内存，<strong>不是权重文件体积</strong>——35B-A3B 的 INT4 权重算术下限约 <strong>17.5 GB</strong>，tok/s 与功耗未披露。架构上官方配套开源了桌面 Agent 框架 <a href="https://github.com/OpenBMB/CPM-o-Desktop" rel="noopener" target="_blank">CPM-o-Desktop</a>（前后台分工：前台 5.5 持续处理音视频与轻量工具，后台另一语言模型经 <code>delegate_task</code> 消息总线做复杂任务；注意这是工程编排框架，且端侧原型据 36氪 2026-12-23 现场报道尚未包含完整工具调用——二手口径）。官方仓可见的一手指标是 <strong>OmniLiveAct Pass@1 37.0</strong>；媒体转引的 Omni-StreamingEval 75.1 等分数未逐张核到官方原表，引用需标二手。</li>
-<li><strong>面壁已开源的最新全模态权重仍是 MiniCPM-o 4.5</strong>（2026-02 开放权重）：基座 LLM 为 <code>Qwen3-8B</code>（论文精确 8,189.2M），整包论文精确 <strong>9.34B</strong>（HF 汇总 9.37B），原生全双工 Omni-Flow（1s 时间片、1Hz 主动说话）；但即便 INT4 经 <code>llama.cpp-omni</code> 跑，官方 RTF 0.21、占用约 <strong>11 GB</strong> 的数字也是 PC/工作站级口径，普通手机跑全双工仍吃力。</li>
+<li><strong>MiniCPM-o 5.5（12-23 发 API，12-29 开放 Apache-2.0 权重）</strong>：HF <a href="https://huggingface.co/openbmb/MiniCPM-o-5_5" rel="noopener" target="_blank">openbmb/MiniCPM-o-5_5</a> 建仓于 12-28，权重于 12-29 上架，代码与权重许可均为 <strong>Apache-2.0</strong>（不再是“仅 API”）。标称 <strong>35B-A3B MoE</strong>，仓库 <code>safetensors</code> 计数 <strong>35.94B</strong>；<code>config.json</code> 文本侧 <code>text_model_type</code> 为 <code>qwen3_5_moe_text</code>（未标 HF <code>base_model</code>）、256 路由专家选 8、上下文 262,144（256K）。核心升级为 <strong>OmniAgent-Flow</strong>（TDM 流式交互 + 可变长思考与原生工具调用）、<strong>DuFlex</strong> 可定制交互与 <strong>LES 2.0</strong>（专家预读扩展到 prefill）；官方 README 一手分数为 Omni-StreamingEval <strong>76.6</strong>、FDB v1.5 <strong>86.4</strong>、FDB v3 <strong>60.0</strong>，以及 M4 iPad 上 LES 2.0 内存 42.4→<strong>7.58 GiB</strong>、P95 帧级决策 2.28→0.88 s【厂商自测】。注意 <strong>7.58 GiB 是闪存流式驻留内存，不是权重文件体积</strong>：BF16 整仓约 73.25 GB，官方 GGUF <code>Q4_K_M</code> 单文件 <strong>21.17 GB</strong>。配套开源桌面框架 <code>CPM-o Desktop</code> 负责前后台分工，CUA 尚非模型端到端原生能力（端侧体积与驻留口径详见 §7.7）。</li>
+<li><strong>上一代开源全模态 MiniCPM-o 4.5（2026-02-03 开权重）与更大开源模型的档位落差</strong>：4.5 基座 LLM 为 <code>Qwen3-8B</code>（论文精确 8,189.2M），整包论文精确 <strong>9.34B</strong>（HF 汇总 9.37B），原生全双工 Omni-Flow（1s 时间片、1Hz 主动说话），即便 INT4 经 <code>llama.cpp-omni</code> 跑，官方 RTF 0.21、占用约 <strong>11 GB</strong> 也是 PC/工作站级口径【厂商自测】。12-28 开放权重的蚂蚁 <a href="https://huggingface.co/inclusionAI/LLaDA3.0-Live" rel="noopener" target="_blank">LLaDA3.0-Live</a> 走了另一条块扩散路线（Thinker 7.9B-A1.3B MoE 块扩散自投机 + 24 kHz Talker，Apache-2.0），但 BF16 权重文件合计约 <strong>22.1 GB</strong>（Thinker 17.09 GB + Talker 4.98 GB），官方硬件要求为支持 BF16 的单张 CUDA GPU，同样属于工作站/边缘 GPU 档而非手机档（见 §F.2.1）。</li>
 <li><strong>真正能在手机上本地跑全模态语音输出的开源主力</strong>：原生路线里 <strong>Qwen2.5-Omni-7B</strong>（官方 MNN 峰值约 5.8 GB）与 <strong>Qwen2.5-Omni-3B</strong>（MNN 峰值约 3.6 GB、自测 15.8–23.3 tok/s，但 <strong>3B 是 Qwen Research 非商用</strong>）最扎实；超轻量候选有 <strong>LFM3-Omni-2B</strong>（2026-10-27 发布，2.17B，官方 GGUF Q4 合计约 <strong>1.39 GB</strong>，支持文/图/带声视频输入并出 24kHz 语音，但<strong>非全双工、手机实测延迟未披露</strong>，且 LFM 许可有年营收 ≥$10M 条款）和 <strong>LFM3-Audio-2B</strong>（纯语音版，GGUF Q4 共约 1.27 GB）。</li>
 </ul>
-<p>除上述四个判断维度（输入模态、是否出语音、是否全双工、权重与许可是否允许本地商用），本节各专表全部按<strong>官方型号与规格版本</strong>穷举，同厂商相邻、组内按时间从新到旧：</p>
+<p>除上述四个判断维度（输入模态、是否出语音、是否全双工、权重与许可是否允许本地商用），本节各专表按<strong>官方型号与规格版本</strong>汇总，同厂商相邻、组内按时间从新到旧、各厂商组按组内最新型号时间从新到旧：</p>
 <figure><svg aria-label="端侧全模态 Omni 与原生语音模型代际谱系与开放权重状态" role="img" viewbox="0 0 1600 1154" width="100%" xmlns="http://www.w3.org/2000/svg">
 <title>端侧全模态 Omni 与原生语音模型代际谱系与开放权重状态</title>
 <rect fill="#f8fafc" height="1154" rx="12" stroke="#cbd5e1" width="1600"></rect>
@@ -12009,8 +12091,8 @@ raw_log_path:
 <text fill="#e2e8f0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="400" text-anchor="middle" x="86.0" y="581.0">Liquid AI</text>
 <rect fill="#f8fafc" height="146.0" rx="8" stroke="#e2e8f0" stroke-width="1" width="1428.0" x="166.0" y="646.0"></rect>
 <rect fill="#b45309" height="146.0" rx="9" width="144.0" x="14.0" y="646.0"></rect>
-<text fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" x="86.0" y="711.0">Ming 全模态</text>
-<text fill="#e2e8f0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="400" text-anchor="middle" x="86.0" y="734.0">蚂蚁 Inclusion</text>
+<text fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" x="86.0" y="711.0">蚂蚁全模态语音</text>
+<text fill="#e2e8f0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12" font-weight="400" text-anchor="middle" x="86.0" y="734.0">Ming 与 LLaDA 线</text>
 <rect fill="#ffffff" height="164.0" rx="8" stroke="#e2e8f0" stroke-width="1" width="1428.0" x="166.0" y="804.0"></rect>
 <rect fill="#be123c" height="164.0" rx="9" width="144.0" x="14.0" y="804.0"></rect>
 <text fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="17" font-weight="700" text-anchor="middle" x="86.0" y="878.0">语音对话模型</text>
@@ -12029,13 +12111,13 @@ raw_log_path:
 <text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.6" font-weight="400" text-anchor="start" x="467.0" y="210.0">Qwen3-8B｜全双工 Omni-Flow</text>
 <rect fill="#047857" height="20.0" opacity="0.12" rx="4" width="234.0" x="460.0" y="231.0"></rect>
 <text fill="#047857" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="700" text-anchor="start" x="467.0" y="246.0">INT4 约 11GB｜Apache-2.0</text>
-<rect fill="#fff1f2" height="108.0" rx="9" stroke="#fb7185" stroke-dasharray="6 4" stroke-width="1.5" width="252.0" x="1036.0" y="148.0"></rect>
-<rect fill="#be123c" height="108.0" rx="2.5" width="5.0" x="1036.0" y="148.0"></rect>
-<text fill="#9f1239" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15.2" font-weight="700" text-anchor="start" x="1051.0" y="172.0">MiniCPM-o 5.5（仅 API）</text>
-<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.6" font-weight="400" text-anchor="start" x="1051.0" y="191.0">2026-12-23｜35B-A3B MoE</text>
-<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.6" font-weight="400" text-anchor="start" x="1051.0" y="210.0">权重未上架（HF/MS 无仓）</text>
-<rect fill="#be123c" height="20.0" opacity="0.12" rx="4" width="238.0" x="1044.0" y="231.0"></rect>
-<text fill="#be123c" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="700" text-anchor="start" x="1051.0" y="246.0">OmniAgent-Flow｜权重待开源</text>
+<rect fill="#ecfdf5" height="108.0" rx="9" stroke="#10b981" stroke-width="1.5" width="252.0" x="1036.0" y="148.0"></rect>
+<rect fill="#047857" height="108.0" rx="2.5" width="5.0" x="1036.0" y="148.0"></rect>
+<text fill="#065f46" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15.2" font-weight="700" text-anchor="start" x="1051.0" y="172.0">MiniCPM-o 5.5</text>
+<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="400" text-anchor="start" x="1051.0" y="191.0">12-23 API｜12-29 开权重</text>
+<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="400" text-anchor="start" x="1051.0" y="210.0">35B-A3B MoE｜Apache-2.0</text>
+<rect fill="#047857" height="20.0" opacity="0.12" rx="4" width="238.0" x="1044.0" y="231.0"></rect>
+<text fill="#047857" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.0" font-weight="700" text-anchor="start" x="1051.0" y="246.0">Q4_K_M 21.17GB｜整包 35.94B</text>
 <rect fill="#ecfeff" height="108.0" rx="9" stroke="#06b6d4" stroke-width="1.5" width="252.0" x="1332.0" y="148.0"></rect>
 <rect fill="#0e7490" height="108.0" rx="2.5" width="5.0" x="1332.0" y="148.0"></rect>
 <text fill="#155e75" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.6" font-weight="700" text-anchor="start" x="1347.0" y="172.0">Sage-Interaction（分支）</text>
@@ -12051,7 +12133,7 @@ raw_log_path:
 <text fill="#1e3a8a" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.8" font-weight="600" text-anchor="middle" x="868.0" y="134.5">稠密 9B → 35B-A3B MoE + 工具调用</text>
 <path d="M 642.0 257.0 L 642.0 273.0 L 1432.0 273.0 L 1432.0 264.8" fill="none" stroke="#0e7490" stroke-dasharray="5 4" stroke-linejoin="round" stroke-width="2.0"></path>
 <polygon fill="#0e7490" points="1432.0,258.0 1436.0,266.0 1428.0,266.0"></polygon>
-<text fill="#475569" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" x="800.0" y="299.0">下方虚线：Sage-Interaction 衍生自 4.5｜5.5 自测 iPad M4 运行内存 7.58 GiB（闪存流式加载）</text>
+<text fill="#475569" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.8" font-weight="400" text-anchor="middle" x="800.0" y="299.0">下方虚线：Sage-Interaction 衍生自 4.5｜5.5 已开 Apache 权重，7.58 GiB 为 LES 驻留内存而非包体积</text>
 <rect fill="#ecfdf5" height="106.0" rx="9" stroke="#10b981" stroke-width="1.5" width="236.0" x="172.0" y="358.0"></rect>
 <rect fill="#047857" height="106.0" rx="2.5" width="5.0" x="172.0" y="358.0"></rect>
 <text fill="#065f46" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.8" font-weight="700" text-anchor="start" x="187.0" y="382.0">Qwen2.5-Omni-7B</text>
@@ -12134,38 +12216,49 @@ raw_log_path:
 <text fill="#92400e" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="700" text-anchor="start" x="1346.0" y="556.0">端侧与许可要点</text>
 <text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="400" text-anchor="start" x="1346.0" y="578.0">非全双工（轮流说话）</text>
 <text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="400" text-anchor="start" x="1346.0" y="599.0">手机实测延迟官方未披露</text>
-<rect fill="#fff1f2" height="100.0" rx="9" stroke="#fb7185" stroke-dasharray="6 4" stroke-width="1.4" width="236.0" x="172.0" y="682.0"></rect>
-<text fill="#9f1239" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.5" font-weight="700" text-anchor="start" x="186.0" y="706.0">边界排除说明</text>
-<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="400" text-anchor="start" x="186.0" y="729.0">Ming-flash-omni 2.0</text>
-<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="400" text-anchor="start" x="186.0" y="750.0">100B/6B（INT4 约 56GB）</text>
-<text fill="#64748b" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" x="186.0" y="770.0">超主流消费端侧权重档</text>
+<rect fill="#ecfdf5" height="100.0" rx="9" stroke="#10b981" stroke-width="1.5" width="236.0" x="172.0" y="682.0"></rect>
+<rect fill="#047857" height="100.0" rx="2.5" width="5.0" x="172.0" y="682.0"></rect>
+<text fill="#065f46" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.6" font-weight="700" text-anchor="start" x="187.0" y="706.0">Ming-Lite-Omni v1</text>
+<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="400" text-anchor="start" x="187.0" y="725.0">2025-05-28｜Ling-lite 基座</text>
+<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="400" text-anchor="start" x="187.0" y="744.0">多模态入 → 文+语音+图</text>
+<rect fill="#047857" height="20.0" opacity="0.12" rx="4" width="222.0" x="180.0" y="757.0"></rect>
+<text fill="#047857" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.4" font-weight="700" text-anchor="start" x="187.0" y="772.0">MIT｜约 18–19B 总参</text>
 <rect fill="#ecfdf5" height="100.0" rx="9" stroke="#10b981" stroke-width="1.5" width="248.0" x="452.0" y="682.0"></rect>
 <rect fill="#047857" height="100.0" rx="2.5" width="5.0" x="452.0" y="682.0"></rect>
-<text fill="#065f46" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.8" font-weight="700" text-anchor="start" x="467.0" y="706.0">Ming-Lite-Omni v1</text>
-<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="400" text-anchor="start" x="467.0" y="725.0">2025-05-28｜Ling-lite 基座</text>
-<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="400" text-anchor="start" x="467.0" y="744.0">多模态入 → 文+语音+图</text>
+<text fill="#065f46" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.6" font-weight="700" text-anchor="start" x="467.0" y="706.0">Ming-Lite-Omni v1.5</text>
+<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="400" text-anchor="start" x="467.0" y="725.0">2025-07-15｜20.3B / 3B</text>
+<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="400" text-anchor="start" x="467.0" y="744.0">PC 24GB / INT4 约 11–12GB</text>
 <rect fill="#047857" height="20.0" opacity="0.12" rx="4" width="234.0" x="460.0" y="757.0"></rect>
-<text fill="#047857" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.4" font-weight="700" text-anchor="start" x="467.0" y="772.0">MIT｜约 18–19B 总参</text>
+<text fill="#047857" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.4" font-weight="700" text-anchor="start" x="467.0" y="772.0">MIT｜可本地跑的全模态</text>
 <rect fill="#ecfdf5" height="100.0" rx="9" stroke="#10b981" stroke-width="1.5" width="248.0" x="744.0" y="682.0"></rect>
 <rect fill="#047857" height="100.0" rx="2.5" width="5.0" x="744.0" y="682.0"></rect>
-<text fill="#065f46" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.6" font-weight="700" text-anchor="start" x="759.0" y="706.0">Ming-Lite-Omni v1.5</text>
-<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="400" text-anchor="start" x="759.0" y="725.0">2025-07-15｜20.3B / 3B</text>
-<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="400" text-anchor="start" x="759.0" y="744.0">PC 24GB / INT4 约 11–12GB</text>
+<text fill="#065f46" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.6" font-weight="700" text-anchor="start" x="759.0" y="706.0">Ming-3.0-audio-tiny</text>
+<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="400" text-anchor="start" x="759.0" y="725.0">2026-09-03｜整包 8.87B</text>
+<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="400" text-anchor="start" x="759.0" y="744.0">音频+文 → 文本/可选语音</text>
 <rect fill="#047857" height="20.0" opacity="0.12" rx="4" width="234.0" x="752.0" y="757.0"></rect>
-<text fill="#047857" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.4" font-weight="700" text-anchor="start" x="759.0" y="772.0">MIT｜可本地跑的全模态</text>
-<rect fill="#ecfdf5" height="100.0" rx="9" stroke="#10b981" stroke-width="1.5" width="252.0" x="1332.0" y="682.0"></rect>
-<rect fill="#047857" height="100.0" rx="2.5" width="5.0" x="1332.0" y="682.0"></rect>
-<text fill="#065f46" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.8" font-weight="700" text-anchor="start" x="1347.0" y="706.0">Ming-3.0-audio-tiny</text>
-<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="400" text-anchor="start" x="1347.0" y="725.0">2026-09-03｜整包 8.87B</text>
-<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.2" font-weight="400" text-anchor="start" x="1347.0" y="744.0">音频+文 → 文本/可选语音</text>
-<rect fill="#047857" height="20.0" opacity="0.12" rx="4" width="238.0" x="1340.0" y="757.0"></rect>
-<text fill="#047857" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.4" font-weight="700" text-anchor="start" x="1347.0" y="772.0">MIT｜轻量音频 MoE</text>
+<text fill="#047857" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.4" font-weight="700" text-anchor="start" x="759.0" y="772.0">MIT｜轻量音频 MoE</text>
+<rect fill="#ecfdf5" height="100.0" rx="9" stroke="#10b981" stroke-width="1.5" width="252.0" x="1036.0" y="682.0"></rect>
+<rect fill="#047857" height="100.0" rx="2.5" width="5.0" x="1036.0" y="682.0"></rect>
+<text fill="#065f46" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15.0" font-weight="700" text-anchor="start" x="1051.0" y="706.0">LLaDA3.0-Live</text>
+<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.8" font-weight="400" text-anchor="start" x="1051.0" y="725.0">12-28 开权重｜Apache-2.0</text>
+<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.8" font-weight="400" text-anchor="start" x="1051.0" y="744.0">Thinker 7.9B-A1.3B 块扩散</text>
+<rect fill="#047857" height="20.0" opacity="0.12" rx="4" width="238.0" x="1044.0" y="757.0"></rect>
+<text fill="#047857" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10.8" font-weight="700" text-anchor="start" x="1051.0" y="772.0">自投机｜BF16 文件 22.1GB 非手机</text>
+<rect fill="#fffbeb" height="100.0" rx="9" stroke="#f59e0b" stroke-width="1.5" width="252.0" x="1332.0" y="682.0"></rect>
+<rect fill="#b45309" height="100.0" rx="2.5" width="5.0" x="1332.0" y="682.0"></rect>
+<text fill="#92400e" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.5" font-weight="700" text-anchor="start" x="1347.0" y="706.0">规模与设备边界</text>
+<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.6" font-weight="400" text-anchor="start" x="1347.0" y="725.0">Ming-flash-omni 2.0 超端侧</text>
+<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.6" font-weight="400" text-anchor="start" x="1347.0" y="744.0">LLaDA Live 需 BF16 CUDA GPU</text>
+<rect fill="#b45309" height="20.0" opacity="0.12" rx="4" width="238.0" x="1340.0" y="757.0"></rect>
+<text fill="#b45309" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.0" font-weight="700" text-anchor="start" x="1347.0" y="772.0">Ming-flash 100B/6B 亦超端侧</text>
+<path d="M 408.0 732.0 L 442.6 732.0" fill="none" stroke="#b45309" stroke-linejoin="round" stroke-width="2.0"></path>
+<polygon fill="#b45309" points="452.0,732.0 441.0,736.5 441.0,727.5"></polygon>
 <path d="M 700.0 732.0 L 734.6 732.0" fill="none" stroke="#b45309" stroke-linejoin="round" stroke-width="2.0"></path>
 <polygon fill="#b45309" points="744.0,732.0 733.0,736.5 733.0,727.5"></polygon>
-<path d="M 992.0 732.0 L 1322.7 732.0" fill="none" stroke="#b45309" stroke-dasharray="5 4" stroke-linejoin="round" stroke-width="2.0"></path>
-<polygon fill="#b45309" points="1332.0,732.0 1321.0,736.5 1321.0,727.5"></polygon>
-<rect fill="#ffffff" height="25.0" rx="12" stroke="#cbd5e1" stroke-width="1.0" width="169.8" x="1077.1" y="651.0"></rect>
-<text fill="#92400e" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.4" font-weight="600" text-anchor="middle" x="1162.0" y="668.5">后继演进到轻量音频 MoE 线</text>
+<path d="M 992.0 732.0 L 1026.7 732.0" fill="none" stroke="#0e7490" stroke-dasharray="5 4" stroke-linejoin="round" stroke-width="2.0"></path>
+<polygon fill="#0e7490" points="1036.0,732.0 1025.0,736.5 1025.0,727.5"></polygon>
+<rect fill="#ffffff" height="25.0" rx="12" stroke="#cbd5e1" stroke-width="1.0" width="118.0" x="955.0" y="651.0"></rect>
+<text fill="#0e7490" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.2" font-weight="600" text-anchor="middle" x="1014.0" y="668.5">LLaDA 块扩散支线</text>
 <rect fill="#ecfdf5" height="108.0" rx="9" stroke="#10b981" stroke-width="1.5" width="236.0" x="172.0" y="840.0"></rect>
 <rect fill="#047857" height="108.0" rx="2.5" width="5.0" x="172.0" y="840.0"></rect>
 <text fill="#065f46" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="15" font-weight="700" text-anchor="start" x="187.0" y="864.0">Kyutai Moshi 7B</text>
@@ -12223,9 +12316,9 @@ raw_log_path:
 <text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.4" font-weight="400" text-anchor="start" x="817.0" y="1088.0">均只输出文本（仅 Instruct 带语音）</text>
 <rect fill="#fff1f2" height="92.0" rx="9" stroke="#fb7185" stroke-width="1.5" width="374.0" x="1190.0" y="1026.0"></rect>
 <rect fill="#be123c" height="92.0" rx="2.5" width="5.0" x="1190.0" y="1026.0"></rect>
-<text fill="#9f1239" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.0" font-weight="700" text-anchor="start" x="1205.0" y="1050.0">小米 / 字节 / Mistral 语音 API</text>
-<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.4" font-weight="400" text-anchor="start" x="1205.0" y="1069.0">MiMo-V2-Omni、SeedRealtime</text>
-<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.4" font-weight="400" text-anchor="start" x="1205.0" y="1088.0">Voxtral 3 均仅闭源 API 未开源</text>
+<text fill="#9f1239" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.0" font-weight="700" text-anchor="start" x="1205.0" y="1050.0">Qwen-Audio-4 与闭源语音 API</text>
+<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.4" font-weight="400" text-anchor="start" x="1205.0" y="1069.0">Qwen-Audio-4 系（12-30）仅 API</text>
+<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.4" font-weight="400" text-anchor="start" x="1205.0" y="1088.0">Voxtral 3 / MiMo-Omni 未开权重</text>
 </svg><figcaption>端侧全模态 Omni 与原生语音对话模型代际谱系</figcaption></figure>
 <p>本节包含 11 个子表小节（其中 F.2.3 内另附 1 张视觉压缩机制对照表），按下表或编号直达对应子表：</p>
 <div class="table-wrap"><table>
@@ -12310,6 +12403,78 @@ raw_log_path:
 </thead>
 <tbody>
 <tr>
+<td>面壁智能</td>
+<td><a href="https://huggingface.co/openbmb/MiniCPM-o-5_5" rel="noopener" target="_blank">MiniCPM-o 5.5</a>（API 发布 2026-12-23；权重开源 2026-12-29（HF 建仓 2026-12-28））</td>
+<td>35.94B（整包 <code>safetensors</code> 实测；官方标 35B-A3B）</td>
+<td>原生全双工 OmniAgent-Flow（可变长思考 + 原生工具调用）+ DuFlex + LES 2.0；<code>config.json</code> 文本侧 <code>text_model_type</code> 为 <code>qwen3_5_moe_text</code>（未标 HF <code>base_model</code>），40 层 hidden 2048、256 路由专家选 8、<code>max_position_embeddings</code> 262,144（256K）；官方 GGUF Q4_K_M 21.17 GB、int4 仓约 26.74 GB、另有 AWQ/GPTQ 与 0.39B 文本视觉 DSpark 草稿头</td>
+<td>连续音/视频/图/文 → 文本 + 流式语音 + 工具调用</td>
+<td>Apache-2.0（权重与代码）</td>
+<td>L/XL PC·工作站档（非普通手机常驻）：官方 iPad M4 上 LES 2.0 驻留内存 42.4→7.58 GiB、P95 2.28→0.88 s 为闪存流式自测而非包体积；Omni-StreamingEval 76.6、FDB v1.5 86.4、FDB v3 60.0【厂商自测】；CUA 需外配 <code>CPM-o Desktop</code></td>
+</tr>
+<tr>
+<td>面壁智能</td>
+<td><a href="https://huggingface.co/openbmb/MiniCPM-o-4_5" rel="noopener" target="_blank">MiniCPM-o 4.5</a>（2026-02-03 权重开源（01/02 仓先后就位））</td>
+<td>9.34B（论文精确口径）/ 9.37B（HF 整包汇总）</td>
+<td>基座 LLM 为 Qwen3-8B（论文 Table 13 精确 8,189.2M）+ SigLIP 417.8M + Whisper-M 307.2M + 语音解码器；论文口径精确总参 9.34B；原生全双工 Omni-Flow（1s TDM 时间片、1Hz 主动说话），主上下文 40,960 / Talker 上限 4,096；论文 arXiv:2604.27393</td>
+<td>文/图/视频/语音 → 文本 + 语音（全双工）</td>
+<td>Apache-2.0</td>
+<td>PC/工作站级：llama.cpp-omni INT4 厂商自测 RTF 0.21、运行占用约 11 GB（非手机级常驻；手机需 12GB+ 且视运行时）</td>
+</tr>
+<tr>
+<td>面壁智能</td>
+<td><a href="https://huggingface.co/openbmb/MiniCPM-o-2_6" rel="noopener" target="_blank">MiniCPM-o 2.6</a>（建仓 2025-01-12（2025-01 开源））</td>
+<td>8.67B（整包）</td>
+<td>基座 Qwen2.5-7B + 视觉/语音模块；标称 8B / HF 整包 8.67B；流式语音视频对话（半双工/轮次式，非 4.5 的原生全双工 Omni-Flow）</td>
+<td>文/图/视频/语音 → 文本 + 语音（非全双工）</td>
+<td>Apache-2.0</td>
+<td>L 档 PC/Mac：INT4 约 4.8 GB 权重（推算），官方 GGUF/INT4/gguf-llama 仓齐备</td>
+</tr>
+<tr>
+<td>蚂蚁 InclusionAI</td>
+<td><a href="https://huggingface.co/inclusionAI/LLaDA3.0-Live" rel="noopener" target="_blank">LLaDA3.0-Live（块扩散全双工语音）</a>（建仓并传权重 2026-12-28（12-29 补齐模型文件））</td>
+<td>Thinker 标称 7.9B MoE（激活 1.3B）+ 24 kHz Talker；BF16 权重文件合计约 22.1 GB（Thinker 17.09 GB + Talker 4.98 GB，换算参数约 8.5B+2.5B 推算）</td>
+<td>块扩散全双工 Thinker（<code>llada3_live</code>，24 层 hidden 1536、128 专家选 8 + 1 共享；同主干块扩散起草 + 自回归验证的自投机平均 2.63 token/前向）+ 80 ms 帧流式 Talker（可单独 CPU 跑）；外部任务委派外部 Agent（后端路由 Qwen3.5-9B / DeepSeek4.1-Flash / Ling3.2-Flash）</td>
+<td>16 kHz 音频流/文本 → 流式语音 + 外部 Agent 委派</td>
+<td>Apache-2.0</td>
+<td>工作站/边缘 BF16 GPU 档（非手机）：官方要求单张支持 BF16 的 CUDA GPU（未标具体显存 GB），仓库无官方 GGUF（网传“8.1GB GGUF”未获一手确认）；官方 FDB v3 Pass@1 53.0%（三种后端均报）、AA 对话动态 94.3/100、FDB v1.5 打断后 600 ms 停止/结束后 990 ms 接话【厂商自测】</td>
+</tr>
+<tr>
+<td>蚂蚁 InclusionAI</td>
+<td><a href="https://huggingface.co/inclusionAI/Realtime-Venus" rel="noopener" target="_blank">Realtime-Venus-Omni / Realtime-Venus-Audio（9B 双 checkpoint）</a>（建仓 2026-09-16）</td>
+<td>各 checkpoint 官方标称 9B（Omni 与 Audio 双目录，多组件系统仓未给单一 safetensors 汇总）</td>
+<td>原生全双工 + 异步工具委派系统（arXiv:2609.13814）：Whisper-Medium 音频编码器 + S3 离散语音 token + 流式 flow-matching 声码器（附 Token2wav）；Omni 版支持免训练长视频 Memory（示例 40 分钟窗口检索 96+4 帧）；代码栈基于 minicpmo 工具链（模型卡未标 HF base_model）</td>
+<td>视频/图/音/文 → 文本 + 语音（原生全双工）</td>
+<td>Apache-2.0（另需遵守上游模型及第三方组件条款）</td>
+<td>官方标称各 checkpoint 9B（多目录发布未给单一 safetensors 汇总）；INT4 粗估约 5 GB（推算），官方未给手机实测，定位 PC/工作站自托管</td>
+</tr>
+<tr>
+<td>蚂蚁 InclusionAI</td>
+<td><a href="https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny" rel="noopener" target="_blank">Ming-3.0-audio-tiny（语音对话）</a>（建仓 2026-09-03）</td>
+<td>8.87B（整包）</td>
+<td>Ling 系 MoE 语音对话 tiny 档（HF 整包 8.87B；官方系列口径约 9B 总 / 2.7B 级激活）；同族有 Ming-3.0-asr-tiny（ASR）与 Ming-3.0-audio-flash（128.2B 超端侧）</td>
+<td>音频/文本 → 文本 + 语音（非全双工）</td>
+<td>MIT</td>
+<td>M 旗舰手机档（12–16GB 手机，INT4 权重约 4.88 GB，推算）</td>
+</tr>
+<tr>
+<td>蚂蚁 InclusionAI</td>
+<td><a href="https://huggingface.co/inclusionAI/Ming-Lite-Omni-1.5" rel="noopener" target="_blank">Ming-Lite-Omni-1.5</a>（2025-07-15 发布（建仓同日））</td>
+<td>18.89B（实测整包；卡标 20.3B/激活 3B）</td>
+<td>基座 Ling-lite MoE（HF bm 指向 Ling-lite 系）；卡标约 20.3B 总 / 3B 激活，safetensors 实测整包 18.89B；支持多模态输入 → 文本 + 语音 + 图像生成</td>
+<td>文/图/音/视频 → 文本 + 语音/图像（非全双工）</td>
+<td>MIT</td>
+<td>L PC·Mac 档：官方卡建议约 24GB 显存，INT4 约 11–12 GB（模型卡口径）</td>
+</tr>
+<tr>
+<td>蚂蚁 InclusionAI</td>
+<td><a href="https://huggingface.co/inclusionAI/Ming-Lite-Omni" rel="noopener" target="_blank">Ming-Lite-Omni v1</a>（2025-05-28 发布（建仓 05-02））</td>
+<td>19.05B（整包实测；系列口径约 18–19B / 激活约 2.8B）</td>
+<td>初代 Ming-Lite-Omni（Ling-lite MoE 底座，HF 整包 19.05B，激活约 2.8B 级）；多模态理解 + 语音/图像输出</td>
+<td>文/图/音/视频 → 文本 + 语音/图像（非全双工）</td>
+<td>MIT</td>
+<td>L 档 PC/工作站：INT4 权重约 10.5 GB（推算）</td>
+</tr>
+<tr>
 <td>边缘瞬智 EdgeInstant</td>
 <td><a href="https://huggingface.co/EdgeInstant/EdgeIn-Omni-2B" rel="noopener" target="_blank">EdgeIn-Omni-2B（衍生改为非商用许可）</a>（建仓 2026-12-15（有官方 INT8 版））</td>
 <td>2.60B（整包）</td>
@@ -12382,42 +12547,6 @@ raw_log_path:
 <td>S/M 手机档：INT4 权重约 0.8 GB（推算）；官方 GGUF 与 MNN 适配</td>
 </tr>
 <tr>
-<td>蚂蚁 InclusionAI</td>
-<td><a href="https://huggingface.co/inclusionAI/Realtime-Venus" rel="noopener" target="_blank">Realtime-Venus-Omni / Realtime-Venus-Audio（9B 双 checkpoint）</a>（建仓 2026-09-16）</td>
-<td>各 checkpoint 官方标称 9B（Omni 与 Audio 双目录，多组件系统仓未给单一 safetensors 汇总）</td>
-<td>原生全双工 + 异步工具委派系统（arXiv:2609.13814）：Whisper-Medium 音频编码器 + S3 离散语音 token + 流式 flow-matching 声码器（附 Token2wav）；Omni 版支持免训练长视频 Memory（示例 40 分钟窗口检索 96+4 帧）；代码栈基于 minicpmo 工具链（模型卡未标 HF base_model）</td>
-<td>视频/图/音/文 → 文本 + 语音（原生全双工）</td>
-<td>Apache-2.0（另需遵守上游模型及第三方组件条款）</td>
-<td>官方标称各 checkpoint 9B（多目录发布未给单一 safetensors 汇总）；INT4 粗估约 5 GB（推算），官方未给手机实测，定位 PC/工作站自托管</td>
-</tr>
-<tr>
-<td>蚂蚁 InclusionAI</td>
-<td><a href="https://huggingface.co/inclusionAI/Ming-3.0-audio-tiny" rel="noopener" target="_blank">Ming-3.0-audio-tiny（语音对话）</a>（建仓 2026-09-03）</td>
-<td>8.87B（整包）</td>
-<td>Ling 系 MoE 语音对话 tiny 档（HF 整包 8.87B；官方系列口径约 9B 总 / 2.7B 级激活）；同族有 Ming-3.0-asr-tiny（ASR）与 Ming-3.0-audio-flash（128.2B 超端侧）</td>
-<td>音频/文本 → 文本 + 语音（非全双工）</td>
-<td>MIT</td>
-<td>M 旗舰手机档（12–16GB 手机，INT4 权重约 4.88 GB，推算）</td>
-</tr>
-<tr>
-<td>蚂蚁 InclusionAI</td>
-<td><a href="https://huggingface.co/inclusionAI/Ming-Lite-Omni-1.5" rel="noopener" target="_blank">Ming-Lite-Omni-1.5</a>（2025-07-15 发布（建仓同日））</td>
-<td>18.89B（实测整包；卡标 20.3B/激活 3B）</td>
-<td>基座 Ling-lite MoE（HF bm 指向 Ling-lite 系）；卡标约 20.3B 总 / 3B 激活，safetensors 实测整包 18.89B；支持多模态输入 → 文本 + 语音 + 图像生成</td>
-<td>文/图/音/视频 → 文本 + 语音/图像（非全双工）</td>
-<td>MIT</td>
-<td>L PC·Mac 档：官方卡建议约 24GB 显存，INT4 约 11–12 GB（模型卡口径）</td>
-</tr>
-<tr>
-<td>蚂蚁 InclusionAI</td>
-<td><a href="https://huggingface.co/inclusionAI/Ming-Lite-Omni" rel="noopener" target="_blank">Ming-Lite-Omni v1</a>（2025-05-28 发布（建仓 05-02））</td>
-<td>19.05B（整包实测；系列口径约 18–19B / 激活约 2.8B）</td>
-<td>初代 Ming-Lite-Omni（Ling-lite MoE 底座，HF 整包 19.05B，激活约 2.8B 级）；多模态理解 + 语音/图像输出</td>
-<td>文/图/音/视频 → 文本 + 语音/图像（非全双工）</td>
-<td>MIT</td>
-<td>L 档 PC/工作站：INT4 权重约 10.5 GB（推算）</td>
-</tr>
-<tr>
 <td>NVIDIA</td>
 <td><a href="https://huggingface.co/nvidia/NVIDIA-NemotronLabs-VoiceChat-11B" rel="noopener" target="_blank">VoiceChat-11B（英文全双工）</a>（建仓 2026-07-29）</td>
 <td>11.10B（整包）</td>
@@ -12434,24 +12563,6 @@ raw_log_path:
 <td>语音 → 语音/文本（真全双工）</td>
 <td>NVIDIA Open Model License</td>
 <td>工作站级：官方建议 24GB+ 显存 GPU（非手机档）；NVIDIA 官方有 MLX/量化生态衍生</td>
-</tr>
-<tr>
-<td>面壁智能</td>
-<td><a href="https://huggingface.co/openbmb/MiniCPM-o-4_5" rel="noopener" target="_blank">MiniCPM-o 4.5（当前已开源最新 o 代）</a>（2026-02-03 权重开源（01/02 仓先后就位））</td>
-<td>9.34B（论文精确口径）/ 9.37B（HF 整包汇总）</td>
-<td>基座 LLM 为 Qwen3-8B（论文 Table 13 精确 8,189.2M）+ SigLIP 417.8M + Whisper-M 307.2M + 语音解码器；论文口径精确总参 9.34B；原生全双工 Omni-Flow（1s TDM 时间片、1Hz 主动说话），主上下文 40,960 / Talker 上限 4,096；论文 arXiv:2604.27393</td>
-<td>文/图/视频/语音 → 文本 + 语音（全双工）</td>
-<td>Apache-2.0</td>
-<td>PC/工作站级：llama.cpp-omni INT4 厂商自测 RTF 0.21、运行占用约 11 GB（非手机级常驻；手机需 12GB+ 且视运行时）</td>
-</tr>
-<tr>
-<td>面壁智能</td>
-<td><a href="https://huggingface.co/openbmb/MiniCPM-o-2_6" rel="noopener" target="_blank">MiniCPM-o 2.6</a>（建仓 2025-01-12（2025-01 开源））</td>
-<td>8.67B（整包）</td>
-<td>基座 Qwen2.5-7B + 视觉/语音模块；标称 8B / HF 整包 8.67B；流式语音视频对话（半双工/轮次式，非 4.5 的原生全双工 Omni-Flow）</td>
-<td>文/图/视频/语音 → 文本 + 语音（非全双工）</td>
-<td>Apache-2.0</td>
-<td>L 档 PC/Mac：INT4 约 4.8 GB 权重（推算），官方 GGUF/INT4/gguf-llama 仓齐备</td>
 </tr>
 <tr>
 <td>阿里 FunAudioLLM</td>
@@ -12581,7 +12692,7 @@ raw_log_path:
 </tr>
 </tbody>
 </table></div>
-<p>除单一端到端模型外，工业界端侧全双工还有一条<strong>模块化流水线拼装</strong>路线：<strong><a href="https://github.com/FireRedTeam/FireRedChat" rel="noopener" target="_blank">FireRedChat</a></strong>（小红书 FireRed 团队，2025-09 开源，Apache-2.0）把 FireRedASR、FireRedTTS、pVAD 与 TurnDetector 做成可插拔部件并提供 LiveKit 插件，其总内存与延迟取决于所选 ASR/TTS 组合而非一个统一参数数；复旦/OpenMOSS 的 <strong><a href="https://github.com/OpenMOSS/MOSS-Live" rel="noopener" target="_blank">MOSS-Live</a></strong>（2026-11-07 GitHub 发布）定位实时音频+视觉全双工加后台工具调用的系统仓，但其权重开放状态与仓库 license 未获一手确认。更早的 2024 年 <code>Mini-Omni / Mini-Omni2</code>（0.5B 级、MIT）仅作早期型号参照。</p>
+<p>除单一端到端模型外，工业界端侧全双工还有一条<strong>模块化流水线拼装</strong>路线：<strong><a href="https://github.com/FireRedTeam/FireRedChat" rel="noopener" target="_blank">FireRedChat</a></strong>（小红书 FireRed 团队，2025-09 开源，Apache-2.0）把 FireRedASR、FireRedTTS、pVAD 与 TurnDetector 做成可插拔部件并提供 LiveKit 插件，其总内存与延迟取决于所选 ASR/TTS 组合而非一个统一参数数；复旦/OpenMOSS 的 <strong><a href="https://github.com/OpenMOSS/MOSS-Live" rel="noopener" target="_blank">MOSS-Live</a></strong>（2026-11-07 GitHub 发布）定位实时音频+视觉全双工加后台工具调用的系统仓，但其权重开放状态与仓库 license 未获一手确认。更早的 2024 年 <code>Mini-Omni / Mini-Omni2</code>（0.5B 级、MIT）仅作早期型号参照。面向打断与轮次判别的轻量单件也有新选择：开源的 <code>anandh8x/ATD-Nano</code>（12-27 建仓，Apache-2.0）以 8.59M 参数在单 CPU 核上每 320 ms 音频块给出 <code>stop_playback</code> / <code>commit_turn</code> 信号，可像 FireRedChat 里的 pVAD/TurnDetector 一样作为独立模块插进全双工流水线，但其 <code>commit_turn</code> 准确率作者尚未实测（§7.7）。</p>
 <h3 id="f22-多模态--音频输入但只输出文本的模型防误当语音对话">F.2.2 多模态 / 音频输入但只输出文本的模型（防误当语音对话）</h3>
 <p>这一组模型常被误放进“语音对话 Omni”清单。它们的共同点是<strong>没有语音输出模块（Talker）</strong>，因此只能输出文本；做语音对话时后面必须再接一个 TTS：</p>
 <div class="table-wrap"><table>
@@ -12912,6 +13023,15 @@ raw_log_path:
 <td>仅作早期对照；Pixel Shuffle 2× 压缩</td>
 </tr>
 <tr>
+<td>蚂蚁 InclusionAI</td>
+<td><a href="https://huggingface.co/inclusionAI/SingGuard-RSI-4B" rel="noopener" target="_blank">SingGuard-RSI-Base（Agent/内容安全护栏）</a>（建仓 2026-12-29）</td>
+<td>5.17B（整包 <code>safetensors</code> 计数）</td>
+<td>基座 <code>Qwen3.5-4B</code>；实际开放 checkpoint 名为 <code>SingGuard-RSI-Base</code>（论文 <code>Evolved</code> 版未开放）；关闭 thinking、不生成 CoT，单前向直接读 <code>"A"/"B"</code> 的 <code>lm_head</code> logits 输出违规概率，统一 Agent 行为安全与内容安全，支持运行时自定义策略零样本适配</td>
+<td>对话/Agent 轨迹文本 → 违规概率（A/B logits）</td>
+<td>Apache-2.0</td>
+<td>本地/边缘 GPU 档：官方 P50 延迟 181.96 ms 为单张 GPU BF16 自测而非手机实测；官方七项 Agent 安全 79.68% Acc、内容子集 86.60% Macro Unsafe F1【厂商自测】；与紧邻的 Shieldstral 同属单次前向判别式护栏路线</td>
+</tr>
+<tr>
 <td>Mistral AI</td>
 <td><a href="https://huggingface.co/mistralai/Shieldstral-1.0-3B" rel="noopener" target="_blank">Shieldstral-1.0-3B（安全护栏分类器）</a>（建仓 2026-07-16）</td>
 <td>3.85B（整包）</td>
@@ -13238,9 +13358,9 @@ raw_log_path:
 </table></div>
 <p>（说明：表中延迟与精度保留数字凡标注“厂商自测”者均为对应公司自报测试条件结果；SmolVLM2 各档像素压缩比以官方 config 的 <code>scale_factor</code> 为准——核对模型卡与 config 可见不同子型号 r 不同，写工程代码不要硬编码。）</p>
 <p>下图把 GUI 与代码（规格表见 §F.1.5）以及 OCR、ASR、TTS 五条专用链路放在一起看代际脉络：前两条是“看懂界面并执行动作”与“写代码”，后三条是端侧最成熟的感知与表达流水线。代码模型全表见 §F.1.5，以下依次展开其余四条链路与向量检索、生成和具身模型：</p>
-<figure><svg aria-label="端侧专用模型代际谱系：代码、GUI、OCR、ASR 与 TTS" role="img" viewbox="0 0 1600 1032" width="100%" xmlns="http://www.w3.org/2000/svg">
+<figure><svg aria-label="端侧专用模型代际谱系：代码、GUI、OCR、ASR 与 TTS" role="img" viewbox="0 0 1600 1062" width="100%" xmlns="http://www.w3.org/2000/svg">
 <title>端侧专用模型代际谱系：代码、GUI、OCR、ASR 与 TTS</title>
-<rect fill="#f8fafc" height="1032" rx="12" stroke="#cbd5e1" width="1600"></rect>
+<rect fill="#f8fafc" height="1062" rx="12" stroke="#cbd5e1" width="1600"></rect>
 <text fill="#0f172a" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="22.5" font-weight="700" text-anchor="start" x="24.0" y="36.0">端侧专用模型代际谱系：代码、GUI 智能体、OCR 文档、ASR 识别与 TTS 合成</text>
 <text fill="#475569" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14" font-weight="400" text-anchor="start" x="24.0" y="62.0">横向卡片按家族主线与代表型号排布，具体发布或建仓日期见卡内标注。完整尺寸、许可与整包参数以附录 F.1 与 F.2 的全规格表为准。</text>
 <rect fill="#ecfdf5" height="17.0" rx="4" stroke="#10b981" stroke-width="1.5" width="18.0" x="24.0" y="76.0"></rect>
@@ -13267,10 +13387,10 @@ raw_log_path:
 <rect fill="#0e7490" height="176.0" rx="9" width="144.0" x="14.0" y="644.0"></rect>
 <text fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="86.0" y="726.0">ASR 识别</text>
 <text fill="#e2e8f0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" x="86.0" y="752.0">语音转文本</text>
-<rect fill="#ffffff" height="176.0" rx="8" stroke="#e2e8f0" stroke-width="1" width="1428.0" x="166.0" y="832.0"></rect>
-<rect fill="#b45309" height="176.0" rx="9" width="144.0" x="14.0" y="832.0"></rect>
-<text fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="86.0" y="914.0">TTS 合成</text>
-<text fill="#e2e8f0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" x="86.0" y="940.0">文本转语音</text>
+<rect fill="#ffffff" height="206.0" rx="8" stroke="#e2e8f0" stroke-width="1" width="1428.0" x="166.0" y="832.0"></rect>
+<rect fill="#b45309" height="206.0" rx="9" width="144.0" x="14.0" y="832.0"></rect>
+<text fill="#ffffff" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="86.0" y="929.0">TTS 合成</text>
+<text fill="#e2e8f0" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.5" font-weight="400" text-anchor="middle" x="86.0" y="955.0">文本转语音</text>
 <rect fill="#eff6ff" height="104.0" rx="9" stroke="#3b82f6" stroke-width="1.5" width="236.0" x="172.0" y="148.0"></rect>
 <rect fill="#1d4ed8" height="104.0" rx="2.5" width="5.0" x="172.0" y="148.0"></rect>
 <text fill="#1e3a8a" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.2" font-weight="700" text-anchor="start" x="187.0" y="172.0">早期代码基座参照</text>
@@ -13385,12 +13505,12 @@ raw_log_path:
 <text fill="#047857" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="700" text-anchor="start" x="1051.0" y="598.0">PC/高端手机压缩上下文</text>
 <rect fill="#ecfdf5" height="118.0" rx="9" stroke="#10b981" stroke-width="1.5" width="252.0" x="1332.0" y="490.0"></rect>
 <rect fill="#047857" height="118.0" rx="2.5" width="5.0" x="1332.0" y="490.0"></rect>
-<text fill="#065f46" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.6" font-weight="700" text-anchor="start" x="1347.0" y="514.0">其他 OCR 主力家族</text>
-<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" x="1347.0" y="533.0">dots.ocr→dots.mocr（3.04B）</text>
-<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" x="1347.0" y="552.0">MiniCPM-OCR 1.0 / Falcon-OCR</text>
-<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" x="1347.0" y="571.0">小米 Xiaomi-OCR-0（Qwen 衍生）</text>
+<text fill="#065f46" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="14.0" font-weight="700" text-anchor="start" x="1347.0" y="514.0">OCR 新开放与主力家族</text>
+<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" x="1347.0" y="533.0">DT-OCR-1.0（12-28 开权重）</text>
+<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" x="1347.0" y="552.0">0.85B｜Qwen3.5 系，Apache</text>
+<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" x="1347.0" y="571.0">dots.mocr / MiniCPM-OCR 等</text>
 <rect fill="#047857" height="20.0" opacity="0.12" rx="4" width="238.0" x="1340.0" y="583.0"></rect>
-<text fill="#047857" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="700" text-anchor="start" x="1347.0" y="598.0">Falcon-OCR 270M（Apache）</text>
+<text fill="#047857" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10.8" font-weight="700" text-anchor="start" x="1347.0" y="598.0">DT-OCR 吞吐为 A800 口径</text>
 <path d="M 408.0 549.0 L 442.6 549.0" fill="none" stroke="#047857" stroke-linejoin="round" stroke-width="2.0"></path>
 <polygon fill="#047857" points="452.0,549.0 441.0,553.5 441.0,544.5"></polygon>
 <path d="M 700.0 549.0 L 734.6 549.0" fill="none" stroke="#047857" stroke-linejoin="round" stroke-width="2.0"></path>
@@ -13425,12 +13545,12 @@ raw_log_path:
 <text fill="#047857" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="700" text-anchor="start" x="1051.0" y="786.0">另有 Nemotron 3.5 ASR 0.6B</text>
 <rect fill="#ecfdf5" height="118.0" rx="9" stroke="#10b981" stroke-width="1.5" width="252.0" x="1332.0" y="678.0"></rect>
 <rect fill="#047857" height="118.0" rx="2.5" width="5.0" x="1332.0" y="678.0"></rect>
-<text fill="#065f46" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.8" font-weight="700" text-anchor="start" x="1347.0" y="702.0">2026 下半年 ASR 补充</text>
-<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" x="1347.0" y="721.0">cohere-transcribe-2.0-nano</text>
-<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" x="1347.0" y="740.0">450M（Apache）｜Ming-asr-tiny</text>
-<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.5" font-weight="400" text-anchor="start" x="1347.0" y="759.0">VibeVoice / GLM-ASR-Nano 等</text>
+<text fill="#065f46" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="13.8" font-weight="700" text-anchor="start" x="1347.0" y="702.0">TinyASR 与新开放 ASR</text>
+<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.4" font-weight="400" text-anchor="start" x="1347.0" y="721.0">TinyASR（38 包，30–38MiB/包）</text>
+<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.4" font-weight="400" text-anchor="start" x="1347.0" y="740.0">12-29 许可 GPLv3 → Apache</text>
+<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.4" font-weight="400" text-anchor="start" x="1347.0" y="759.0">peel-listen-1（65M 英文）</text>
 <rect fill="#047857" height="20.0" opacity="0.12" rx="4" width="238.0" x="1340.0" y="771.0"></rect>
-<text fill="#047857" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11" font-weight="700" text-anchor="start" x="1347.0" y="786.0">nano 整包约 0.46B</text>
+<text fill="#047857" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10.8" font-weight="700" text-anchor="start" x="1347.0" y="786.0">TinyASR 纯 CPU｜peel 46MB</text>
 <path d="M 700.0 737.0 L 734.6 737.0" fill="none" stroke="#0e7490" stroke-dasharray="5 4" stroke-linejoin="round" stroke-width="2.0"></path>
 <polygon fill="#0e7490" points="744.0,737.0 733.0,741.5 733.0,732.5"></polygon>
 <path d="M 992.0 737.0 L 1026.7 737.0" fill="none" stroke="#0e7490" stroke-dasharray="5 4" stroke-linejoin="round" stroke-width="2.0"></path>
@@ -13471,6 +13591,9 @@ raw_log_path:
 <text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="11.4" font-weight="400" text-anchor="start" x="1347.0" y="947.0">Voxtral 4B TTS（CC-BY-NC）</text>
 <rect fill="#b45309" height="20.0" opacity="0.12" rx="4" width="238.0" x="1340.0" y="959.0"></rect>
 <text fill="#b45309" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="10.8" font-weight="700" text-anchor="start" x="1347.0" y="974.0">OmniVoice 底座 Qwen3-0.6B</text>
+<rect fill="#ecfdf5" height="44.0" rx="7" stroke="#10b981" stroke-width="1.2" width="1412.0" x="172.0" y="988.0"></rect>
+<text fill="#065f46" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.4" font-weight="700" text-anchor="start" x="186.0" y="1005.0">超小纯 CPU / MCU TTS（2026-12，均 Apache-2.0）</text>
+<text fill="#334155" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-size="12.0" font-weight="400" text-anchor="start" x="186.0" y="1024.0">mili-tts 中文 Q4_1 声学 2.96 MiB＋前端 1.88 MiB（单核 CPU 约 30× 实时自测）｜Kanti Tiny 英文整包 254 KB（ESP32-P4 实时、ESP32-C3 未实时）</text>
 </svg><figcaption>端侧代码、GUI、OCR、ASR 与 TTS 专用模型代际谱系</figcaption></figure>
 <h3 id="f24-端侧-gui-操控与工具调用模型">F.2.4 端侧 GUI 操控与工具调用模型</h3>
 <p>GUI 模型只负责“看图定位并输出动作指令”，真机点击、滑动与权限确认仍需 ADB、无障碍服务或 App Intents/AppFunctions 执行；端侧工具调用专用模型（如 FunctionGemma）则适合做单轮函数路由，复杂多步流程仍需外部编排：</p>
@@ -13713,6 +13836,15 @@ raw_log_path:
 </thead>
 <tbody>
 <tr>
+<td>蚂蚁 InclusionAI</td>
+<td><a href="https://huggingface.co/inclusionAI/DT-OCR-1.0" rel="noopener" target="_blank">DT-OCR-1.0</a>（权重与代码发布 2026-12-28（建仓同日；CLI 工具链 12-21 先发））</td>
+<td>0.853B（<code>safetensors</code> 精确 852,985,920；官方标 0.8B）</td>
+<td>官方 README 说明基于 <code>Qwen3.5</code> 微调（HF 未标 <code>base_model</code> 标签）；文字、LaTeX 公式与 HTML 表格识别，裁剪区域可单模型识别，全页 PDF 解析走配 <code>PP-DocLayoutV4</code> 的两阶段流水线</td>
+<td>文档图像/裁剪块 → 文字、LaTeX、HTML 表格</td>
+<td>Apache-2.0（已核 LICENSE 全文）</td>
+<td>S 手机档（体量）：BF16 约 1.7 GB、INT4 推算约 0.45 GB，已有 bartowski GGUF 与社区 MLX 包；官方自测 OmniDocBench v1.6 97.83（其对比榜第 1）、Real5-OmniDocBench 94.07（18 款对比第 2，仅前两名官方自测）、均值 95.95 @ 4.09 页/s【厂商自测】——<strong>4.09 页/s 是单张 A800、并发 160 的服务端吞吐而非手机速度</strong></td>
+</tr>
+<tr>
 <td>百度 Paddle</td>
 <td><a href="https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8" rel="noopener" target="_blank">PaddleOCR-VL-1.8（最新 1.8）</a>（2026-12-03 官方发布（仓早建于 2026-08-31））</td>
 <td>0.959B（HF safetensors 精确 958,588,736 参数）</td>
@@ -13947,6 +14079,15 @@ raw_log_path:
 </thead>
 <tbody>
 <tr>
+<td>BananaPeel Labs</td>
+<td><a href="https://huggingface.co/BananaPeelLabs/peel-listen-1" rel="noopener" target="_blank">Peel Listen 1（peel-listen-1，英文 ASR）</a>（建仓 2026-12-28）</td>
+<td>65M（官方标称 65M Zipformer，微调自 SpeedASR-v1-65M）</td>
+<td>Zipformer transducer，ONNX / sherpa-onnx 纯 CPU 部署；仓库直接提供 <code>46mb</code> 与 <code>71mb</code> 两档 int8 ONNX 目录（实文件约 45.8 MB / 70.5 MB）与 1.8 MB Silero VAD</td>
+<td>英语音频 → 英文文本（不支持其他语种）</td>
+<td>Apache-2.0</td>
+<td>纯 CPU 小内存档：无需显卡；官方自测 Open ASR 七项英文均值 93.2%（46 MB 档）/ 93.5%（71 MB 档），高于同表 Whisper large-v3 的 92.2%（下载 3.1 GB），噪声语音命令准确率 81.9%，桌面 CPU 10 s 录音约 0.2 s【厂商自测】</td>
+</tr>
+<tr>
 <td>小红书 / dots-studio</td>
 <td><a href="https://huggingface.co/dots-studio/dots.scribe-mini" rel="noopener" target="_blank">dots.scribe-mini</a>（建仓 2026-12-23（12-24 更新））</td>
 <td>2.35B（整包）</td>
@@ -13954,6 +14095,15 @@ raw_log_path:
 <td>音频（会议长音频） → 文本（含说话人/时间戳）</td>
 <td>Apache-2.0</td>
 <td>L/M 边缘档：INT4 权重约 1.3 GB（推算），BF16 包 4.7 GB；配套同门 30B 级 <code>dots.scribe</code>（31.72B，基座 Qwen3-Omni-30B-A3B）属服务器档</td>
+</tr>
+<tr>
+<td>Telegram</td>
+<td><a href="https://huggingface.co/TelegramMessenger/TinyASR" rel="noopener" target="_blank">TinyASR（38 语言包 / 75 语种文字体系）</a>（建仓 2026-12-17；GitHub 许可 12-29 由 GPLv3 改 Apache-2.0）</td>
+<td>未给 LLM 式标称总参（INT4 Zipformer 编码器 + 解码/连接头分语言包）</td>
+<td>INT4 Zipformer 流式识别，38 个语言包覆盖官方口径 75 种语言与文字体系；保持 INT4 在内存运行；自带 <code>tinylid</code>（约 4 MiB 78 语种口语识别）、Silero VAD、标点/词时间戳与段落分割，流式加二阶段精修；Rust + C API + WebAssembly 零外部依赖</td>
+<td>音频 → 文本（流式 + 二阶段精修）</td>
+<td><strong>Apache-2.0</strong>（12-29 commit 由 GPLv3 变更；GitHub 网页缓存可能仍显示旧 GPL）</td>
+<td>极致 CPU/手机档：单语言包 gzipped 约 30–38 MiB，最新 README 写加载内存约 40–46 MB（早期 HF 卡曾写约 100 MiB）；官方自测 Galaxy Z Fold7 约 48× 实时、M5 Pro 四线程二阶段约 155×，FLEURS 简体中 WER 10.0（Apple Speech 9.2、ML Kit 20.2）【厂商自测】；生态端口已有 <code>litert-community/TinyASR</code>（12-30，Android GPU/CPU TFLite）与 <code>onnx-community/TinyASR-ONNX</code>（12-31，Transformers.js 多包加载开发中）</td>
 </tr>
 <tr>
 <td>Cohere Labs</td>
@@ -14197,6 +14347,24 @@ raw_log_path:
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>kevinzhow（社区）</td>
+<td><a href="https://huggingface.co/kevinzhow/mili-tts" rel="noopener" target="_blank">mili-tts（纯普通话端侧 TTS）</a>（建仓 2026-12-28；v0.1.0 于 12-29、v0.2.0 于 12-30 发布）</td>
+<td>超小神经声学权重（<code>.pth</code>/GGUF 分发；Q4_1 声学文件 2.96 MiB，Q8_0 4.82 MiB，F16 8.81 MiB）</td>
+<td>基于 <code>n4ze3m/tiny-voca</code> 与 <code>chibi-tts</code> 的普通话 24 kHz 声学模型，配独立多音字/韵律前端 <code>mili-yomi-zh</code>（Q4_1 前端约 1.88 MiB），兼容 chibi-runtime，提供原生与 WASM（<code>wasm32</code> <code>relaxed-simd</code>）浏览器推理</td>
+<td>中文文本 → 24 kHz 语音</td>
+<td>Apache-2.0（权重与代码均可商用）</td>
+<td>极致 CPU/浏览器档：官方单核 CPU（<code>RAYON_NUM_THREADS=1</code>）自测 Q8_0 合成 RTF 0.0328（约 30.5× 实时）/ 端到端 RTF 0.0339，加载 0.7–0.9 ms、峰值 RSS 约 78.4 MiB【厂商自测】；内置多音色（如 <code>suqing</code>、<code>linxi</code>、<code>luchuan</code>），作者自曝 <code>luchuan</code> 部分句子仍有低频嗡声</td>
+</tr>
+<tr>
+<td>Kanti（kantiml）</td>
+<td><a href="https://huggingface.co/kantiml/kanti-tiny" rel="noopener" target="_blank">Kanti Tiny（MCU 级英文 TTS）</a>（建仓 2026-12-27）</td>
+<td>权重约 19 万参数（189,893 字节权重；HF safetensors 检查点计 556,153 参数，口径不同）</td>
+<td>纯 C99 自包含引擎、词典规则与模型权重合包的 MCU 英文 TTS，24 kHz 输出</td>
+<td>英文文本 → 语音（仅英文）</td>
+<td>Apache-2.0</td>
+<td>MCU 级：整包仅 254 KB（260,241 字节，含引擎代码），工作内存约 0.5 MB；官方真机自测 ESP32-P4 双核向量版约 0.5 s 合成 1 s 语音（实时），ESP32-C3 要 6 s 合成 1 s（不实时），其余板卡多为模拟估算；官方自曝约 1/5 生僻词、超 1/3 生僻人名读错【厂商自测】</td>
+</tr>
 <tr>
 <td>美团 LongCat</td>
 <td><a href="https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-AR-2.5B" rel="noopener" target="_blank">LongCat-AudioDiT2-AR-2.5B（自回归）</a>（建仓 2026-12-09）</td>
@@ -14442,6 +14610,7 @@ raw_log_path:
 </tr>
 </tbody>
 </table></div>
+<p>TTS 权重可下载但许可非商用的补充一例：<code>semfence/pingo-en-edge</code>（建仓 2026-12-27，参数计数 203,206 的 MCU 英文 TTS）许可为 <strong>CC BY-NC 4.0 非商用</strong>，不能因体积只有一百多 KB 就免费塞进商业固件；Kanti 同门更大的 <strong>Kanti Small</strong>（官方称包体积约 5.4 MB）截至 2026-12-31 权重尚未放出（官方写数日内，权重放出前只能下载 Tiny）。</p>
 <h3 id="f28-端侧向量嵌入embedding与重排reranker">F.2.8 端侧向量嵌入（Embedding）与重排（Reranker）</h3>
 <p>端侧 RAG 的内存大头往往不在向量库而在嵌入模型常驻内存；更大的隐患是<strong>许可非商用</strong>（Jina v5 系列、v3 等免费权重全是 CC-BY-NC，商业闭源 App 极易踩雷）：</p>
 <div class="table-wrap"><table>
@@ -14647,6 +14816,33 @@ raw_log_path:
 </thead>
 <tbody>
 <tr>
+<td>字节跳动</td>
+<td><a href="https://huggingface.co/ByteDance/DreamLite2" rel="noopener" target="_blank">DreamLite2（Base 与 4 步 Mobile 双变体）</a>（权重上传 2026-12-30（建仓同日；arXiv 论文 12-08 已挂出））</td>
+<td>官方标 DiT 主干 0.39B（Mobile transformer 权重文件 774.3 MB BF16；Base transformer 文件 1.55 GB；另配文本编码器文件 1.75 GB 与 VAE 文件 11 MB）</td>
+<td>紧凑混合 DiT（1024² 经 VAE 与下采样压到 32×32 视觉 token 网格，首尾各 2 个 DiT 块全注意力、中间 16 块混合结构），统一文生图与指令单图/多参考图编辑；<strong>Mobile 版</strong>为两阶段步蒸馏 4 步去噪、单条件分支无 CFG；<strong>Base 版</strong>文生图标准 CFG、编辑三分支 CFG；文本编码侧依赖 <code>transformers&gt;=5.16.1</code> 的 <code>Qwen3_5ForConditionalGeneration</code></td>
+<td>文本 / 文本+1–4 张参考图 → 图像（1024px 级生成与编辑）</td>
+<td><strong>CC BY-NC 4.0（非商用！）</strong></td>
+<td>手机端侧目标档但禁商用：官方 GitHub 自测 1024×1024、4 步、4 seeds 均值（不含加载/编译/预热/写盘）——<strong>iPhone 17 Pro</strong> 文生图 <strong>1.926 s</strong>（峰值内存 1791.0 MiB）、单图编辑 <strong>2.782 s</strong>（峰值 2458.0 MiB）、4 参考图合成 5.333 s，端侧模型体积 1485.55 MiB；<strong>小米 15 Pro</strong> 文生图 <strong>2.069 s</strong>（1385.3 MiB）、单图编辑 <strong>6.866 s</strong>（1440.3 MiB），模型体积 1245.25 MiB【厂商自测】</td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td><a href="https://huggingface.co/ByteDance-Seed/BAGEL-7B-MoT" rel="noopener" target="_blank">BAGEL-7B-MoT（Qwen2.5-7B 基座统一理解+生成）</a>（建仓 2025-05-19）</td>
+<td>14.69B（整包实测；命名 7B 指 LLM 主干规模）</td>
+<td>基座标签为 <code>Qwen/Qwen2.5-7B-Instruct</code>（Qwen 衍生！）；MoT 双专家混合架构同时承担图像理解、多轮图像编辑与文生图（含理解 VAE/ViT 与生成扩散解码组件，HF 整包 14.69B）；Apache-2.0</td>
+<td>文本/图像 → 文本 / 图像（理解与生成统一）</td>
+<td>Apache-2.0</td>
+<td>L/XL 档：INT4 全量权重约 8.1 GB（推算，需 16–32GB 显存或统一内存 PC 运行）</td>
+</tr>
+<tr>
+<td>字节跳动</td>
+<td><a href="https://huggingface.co/ByteDance/SDXL-Lightning" rel="noopener" target="_blank">SDXL-Lightning（OpenRAIL++ 可商用少步蒸馏）</a>（建仓 2024-02-20）</td>
+<td>LoRA 百 MB 级 / 全量 UNet 与 SDXL 同级（多规格分发未给单一汇总）</td>
+<td>渐进对抗蒸馏少步文生图（提供 1/2/4/8 步 LoRA 与全量 UNet 多种规格，因此 HF safetensors 元数据未给单一合并参数）；许可 OpenRAIL++ 可商用，适合替代 SDXL-Turbo</td>
+<td>文本 → 图像（1～8 步）</td>
+<td>OpenRAIL++</td>
+<td>L/M 端侧实用档：LoRA 形态挂在量化 SDXL 上几乎不增加多少存储，兼顾速度与可商用授权</td>
+</tr>
+<tr>
 <td>Black Forest Labs（FLUX）</td>
 <td><a href="https://huggingface.co/black-forest-labs/flux-3-image-klein" rel="noopener" target="_blank">FLUX.3 Image Klein（5.55B，自定义 Kommunity 许可）</a>（建仓 2026-10-13～14（klein / comfy 版））</td>
 <td>5.55B（klein 整包）</td>
@@ -14737,24 +14933,6 @@ raw_log_path:
 <td>M 边缘档：DiT 小杯可尝试边缘部署，NVIDIA 许可非 Apache 需按 Open Model License 使用</td>
 </tr>
 <tr>
-<td>字节跳动</td>
-<td><a href="https://huggingface.co/ByteDance-Seed/BAGEL-7B-MoT" rel="noopener" target="_blank">BAGEL-7B-MoT（Qwen2.5-7B 基座统一理解+生成）</a>（建仓 2025-05-19）</td>
-<td>14.69B（整包实测；命名 7B 指 LLM 主干规模）</td>
-<td>基座标签为 <code>Qwen/Qwen2.5-7B-Instruct</code>（Qwen 衍生！）；MoT 双专家混合架构同时承担图像理解、多轮图像编辑与文生图（含理解 VAE/ViT 与生成扩散解码组件，HF 整包 14.69B）；Apache-2.0</td>
-<td>文本/图像 → 文本 / 图像（理解与生成统一）</td>
-<td>Apache-2.0</td>
-<td>L/XL 档：INT4 全量权重约 8.1 GB（推算，需 16–32GB 显存或统一内存 PC 运行）</td>
-</tr>
-<tr>
-<td>字节跳动</td>
-<td><a href="https://huggingface.co/ByteDance/SDXL-Lightning" rel="noopener" target="_blank">SDXL-Lightning（OpenRAIL++ 可商用少步蒸馏）</a>（建仓 2024-02-20）</td>
-<td>LoRA 百 MB 级 / 全量 UNet 与 SDXL 同级（多规格分发未给单一汇总）</td>
-<td>渐进对抗蒸馏少步文生图（提供 1/2/4/8 步 LoRA 与全量 UNet 多种规格，因此 HF safetensors 元数据未给单一合并参数）；许可 OpenRAIL++ 可商用，适合替代 SDXL-Turbo</td>
-<td>文本 → 图像（1～8 步）</td>
-<td>OpenRAIL++</td>
-<td>L/M 端侧实用档：LoRA 形态挂在量化 SDXL 上几乎不增加多少存储，兼顾速度与可商用授权</td>
-</tr>
-<tr>
 <td>DeepSeek</td>
 <td><a href="https://huggingface.co/deepseek-ai/Janus-Pro-1B" rel="noopener" target="_blank">Janus-Pro-1B / 7B（理解与自回归生图统一）</a>（建仓 2025-01-26）</td>
 <td>官方标 1B（1B 版）/ 7B（Janus-Pro-7B 版，同仓 MIT）</td>
@@ -14801,9 +14979,9 @@ raw_log_path:
 </tr>
 </tbody>
 </table></div>
-<p>（补充口径：SnapGen / SnapGen++ 在论文中报告 0.4B 级模型可在移动端秒级出 1024² 图（1.8 秒为论文/厂商自测数字），但未有同规模统一开放权重仓可作默认下载基准；三值/1-bit 量化 DiT 在多物体、手部与细文字上退化明显，厂商自测质量保留 88%–95% 仅供量级参考。）</p>
+<p>（补充口径：SnapGen / SnapGen++ 在论文中报告 0.4B 级模型可在移动端秒级出 1024² 图（1.8 秒为论文/厂商自测数字），但未有同规模统一开放权重仓可作默认下载基准；同样是 0.39B 量级已放权重的 DreamLite2 给出了 iPhone 17 Pro 1.926 s 生图与 2.782 s 单图编辑的原表数据，但 CC BY-NC 4.0 非商用、且编辑峰值内存约 2.4 GiB 而非生图的约 1.75 GiB，商业项目仍只能退回 Apache-2.0 的 FLUX.2-klein-4B 等方案。Qwen 文生图方面，12-30 阿里云另发了 <strong>Qwen-Image-3.5</strong>，但仅上百炼 API、官方无权重仓（见 §F.2.11）。三值/1-bit 量化 DiT 在多物体、手部与细文字上退化明显，厂商自测质量保留 88%–95% 仅供量级参考。）</p>
 <h3 id="f210-端侧具身-vla-与机器人策略模型">F.2.10 端侧具身 VLA 与机器人策略模型</h3>
-<p>多模态与 GUI 模型向物理世界延伸就是具身智能（VLA，视觉-语言-动作模型）。这一领域跑在手机/嵌入式 SoC 上的实时策略控制与车机、Jetson 边缘电脑差异很大，基座也不全是 Qwen（π0/π0.5 基于 PaliGemma、SmolVLA 基于 SmolVLM2）；表中特别区分了 Qwen 传递链与非 Qwen 对照以及非商用许可：</p>
+<p>多模态与 GUI 模型向物理世界延伸就是具身智能（VLA，视觉-语言-动作模型）。这一领域跑在手机/嵌入式 SoC 上的实时策略控制与车机、Jetson 边缘电脑差异很大，基座也不全是 Qwen（π0/π0.5 基于 PaliGemma、SmolVLA 基于 SmolVLM2）；架构上还分直接输出动作/轨迹的 VLA 策略层与只输出高层规划 tool call 的规划层（如 Phai-E1，需配 π0.5 等执行模型），表中特别区分了 Qwen 传递链与非 Qwen 对照以及非商用许可：</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -14817,6 +14995,24 @@ raw_log_path:
 </tr>
 </thead>
 <tbody>
+<tr>
+<td>原力灵机 Dexmal</td>
+<td><a href="https://huggingface.co/Dexmal/DM1-Flash" rel="noopener" target="_blank">DM1-Flash（Thinking / Non-Thinking 双模式）</a>（HF 建仓 2026-12-25；官方开源发布 2026-12-28）</td>
+<td>5.40B（整包 <code>safetensors</code> 精确 5,399,509,568）</td>
+<td>基座 <code>Qwen3.5-4B</code> + 动作策略栈，统一显式具身推理 Thinking 与低延迟 Non-Thinking 双模式及跨本体动作表示；官方部署栈为 Dexinf Docker 或实验性 vLLM-Omni</td>
+<td>相机图像/文本指令 → 具身推理文本 + 机器人动作</td>
+<td>Apache-2.0（模型卡 License 段明写权重与主干）</td>
+<td>边缘 GPU/机载工作站档（非手机 NPU）：官方部署要求<strong>单张 RTX 4090 24GB</strong>（约 20 GiB 显存、20.2 GiB 磁盘、约 21 GiB 主机内存）；官方自测 178 项零样本真机任务成功率 Thinking 62.92%（Non-Thinking 54.87%，对照 Skydive 34.27%、GPT-6.3 Astra 74.16%），单次耗时 64.25 s vs Astra 1028.37 s，每小时成功次数 24.86 vs 2.26——胜率未超 Astra、优势在任务吞吐【厂商自测】</td>
+</tr>
+<tr>
+<td>范式智能 Phancy</td>
+<td><a href="https://huggingface.co/PhaiModelLab/Phai-E1" rel="noopener" target="_blank">Phai-E1（机器人高层规划模型）</a>（建仓 2026-12-24）</td>
+<td>4.54B（<code>safetensors</code> 精确 4,539,265,536）</td>
+<td>基于 <code>Qwen3.5-4B-Instruct</code> 后训练；<strong>规划与控制分离</strong>：只做高层任务规划并输出规划 tool call，动作执行交给 π0.5 等 VLA；支持离线端侧多步规划与失败重规划（LIBERO-Pro 具体数值仅在卡内图中，文字未列不编）</td>
+<td>指令/环境观测 → 高层规划 tool call（不直接出关节动作）</td>
+<td>Apache-2.0（另需遵守基座许可）</td>
+<td>边缘/机器人规划档：INT4 权重约 2.5 GB（推算），适合与低层 VLA 搭配部署；官方定位端侧离线规划，具体真机延迟未在文字卡中披露</td>
+</tr>
 <tr>
 <td>SteelmanLabs</td>
 <td><a href="https://huggingface.co/SteelmanLabs/Dexter-1-0.8B" rel="noopener" target="_blank">Dexter-1-0.8B（三级 Qwen 衍生链：Qwen→Holo→Dexter）</a>（建仓 2026-12-10）</td>
@@ -14901,7 +15097,7 @@ raw_log_path:
 </tbody>
 </table></div>
 <h3 id="f211-已发布但未开放权重或仓库无权重文件的排雷">F.2.11 已发布但未开放权重（或仓库无权重文件）的排雷</h3>
-<p>下表把“真实发布了型号”与“权重可下载本地端侧运行”严格切开——包括面壁最新 5.5、Qwen 最新闭源 Omni 代、Mistral 最新 Voxtral 3、有仓库却无权重文件的 R1V4，以及常被误引为开源模型的 Meta 论文模型：</p>
+<p>下表把“真实发布了型号或官方宣布了型号”与“权重可下载本地端侧运行”严格切开——MiniCPM-o 5.5 已于 12-29 开放权重移出本表（见 §F.2.1），留在本表的是 12 月底新发但仍仅 API 的 Qwen-Audio-4 / Qwen-Image-3.5、承诺开源但未放权重的小米与晰见型号、许可状态矛盾的 AlphaBrain 2.0、仓库无权重文件的 R1V4，以及常被误引为开源模型的 Meta 论文模型：</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
@@ -14916,22 +15112,31 @@ raw_log_path:
 </thead>
 <tbody>
 <tr>
-<td>面壁智能</td>
-<td><a href="https://github.com/OpenBMB/MiniCPM-o/blob/main/README.md" rel="noopener" target="_blank">MiniCPM-o 5.5（官方 GitHub README）</a> 与 <a href="https://github.com/OpenBMB/CPM-o-Desktop" rel="noopener" target="_blank">CPM-o-Desktop</a>（2026-12-23 发布并开放 API（截至 2026-12-27 权重未开源））</td>
-<td>官方标 35B-A3B（MoE；精确总参、激活参数、专家数与上下文长度均未披露）</td>
-<td>OmniAgent-Flow（保留 TDM + 可变长思考与原生工具调用）+ DuFlex 可定制交互 + LES 2.0（专家预读扩展到 prefill）+ 分层剪枝与混合精度量化；配套开源桌面框架 CPM-o-Desktop（前后台分工、delegate_task 消息总线）已开放代码，但模型权重 HF/ModelScope 均无仓</td>
-<td>连续音/视频流 → 文本 + 流式语音 + 原生工具调用（API 口径）</td>
-<td>API 服务（权重未发布，模型许可未随权重发布）</td>
-<td>官方 LES 2.0“内存 42.4→7.58 GiB、P95 2.28→0.88s”是 iPad M4 平板闪存流式加载下的运行内存自测，不是权重文件大小（35B INT4 权重下限约 17.5GB）；OmniLiveAct Pass@1 37.0 为官方仓口径，Omni-StreamingEval 75.1 等为媒体转引二手</td>
+<td>晰见科技 XeeAGI（与清华类脑中心）</td>
+<td><a href="https://huggingface.co/XeeAGI/XeeVision-1-9B" rel="noopener" target="_blank">XeeAGI-Vision / XeeVision-1-9B</a>（发布 2026-12-31（HF 建仓 12-30））</td>
+<td>9B 级（权重未放，<code>safetensors</code> 参数未实测）</td>
+<td>模型卡明确写 <code>Model weights, inference code, and the technical report are coming soon</code>；官方卡说明以 <code>Qwen3.5-9B</code> 初始化并重初始化 3×3 merger（27 层 ViT + 32 层含 24 GDN + 8 全注意力 LLM，原生 262K），主打时空自适应非均匀 token 采样（普通稠密算子可跑）</td>
+<td>视频/图/文 → 文本（规划目标）</td>
+<td>模型卡当前标 <strong>CC BY-NC 4.0</strong>（仅适用卡文本；权重许可待发布时公布）</td>
+<td>权重、推理代码与技术报告均未放出，不可下载端侧跑；官方 H200 自测 128 帧 4K 在 4× 压缩下提速 7.9×（35.5→4.5 s）属数据中心 GPU 自测【厂商自测】，非手机实测</td>
 </tr>
 <tr>
-<td>Mistral AI</td>
-<td><a href="https://docs.mistral.ai/" rel="noopener" target="_blank">Voxtral 3 语音套件（官方模型目录）</a>（2026-10-20 上架发布）</td>
+<td>阿里 Qwen</td>
+<td><a href="https://huggingface.co/Qwen" rel="noopener" target="_blank">Qwen-Audio-4 系列（Live / TTS / ASR / ASR-Streaming；官方 HF 组织核验无权重仓）</a>（2026-12-30 发布并上百炼 API）</td>
 <td>未披露</td>
-<td>Small Transcribe 3 / Mini Transcribe 3 / Mini Transcribe Realtime 3 / Mini TTS 3 套件（STT 与 TTS 分开，非单一全模态对话权重）</td>
-<td>音频 → 文本（STT）或 文本 → 语音（TTS）</td>
-<td>闭源 PREMIER API</td>
-<td>首次整代不开放权重；自托管/主权部署需走 Mistral 企业销售，不可免费下载本地跑</td>
+<td>Qwen 新一代音频与全双工语音套件（官方与报道提及部分后训练用自研芯片、TTS 相关榜单名次属官方/报道口径）；截至 2026-12-31 HF 官方 <code>Qwen</code> 组织无对应权重仓（可下载的开源音频模型仍是旧 Qwen2-Audio 系）</td>
+<td>音频/文本 → 语音或文本（仅 API）</td>
+<td>闭源商业 API（百炼）</td>
+<td>仅 API 服务，不可下载权重、不可本地端侧运行</td>
+</tr>
+<tr>
+<td>阿里 Qwen</td>
+<td><a href="https://huggingface.co/Qwen" rel="noopener" target="_blank">Qwen-Image-3.5（官方 HF 组织核验无权重仓）</a>（2026-12-30 发布并上百炼 API）</td>
+<td>未披露</td>
+<td>Qwen 新一代图像生成 API 型号；截至 2026-12-31 HF <code>Qwen</code> 官方组织无 <code>Qwen-Image-3.5</code> 权重仓（可下载本地图像模型仍是此前的 Qwen-Image 系，许可各异见 §F.2.9）</td>
+<td>文本 → 图像（仅 API）</td>
+<td>闭源商业 API（百炼）</td>
+<td>不可下载权重，不可本地端侧运行</td>
 </tr>
 <tr>
 <td>阿里 Qwen</td>
@@ -14961,13 +15166,40 @@ raw_log_path:
 <td>不可下载权重、不可本地端侧运行；可用本地版仅限开源的 30B-A3B 三兄弟</td>
 </tr>
 <tr>
-<td>小米 MiMo</td>
+<td>小米</td>
+<td>Xiaomi-Robotics-2（2026-12-30 官方发布，暂无权重仓链接）</td>
+<td>未披露（第三方综述称“5B 版本”未获官方参数表一手确认）</td>
+<td>小米新一代机器人基座模型，官方称一套权重覆盖 200+ 任务并提供 API；雷军与官方口径为<strong>计划近期全面开源</strong>，但截至 2026-12-31 权重未放出、官方未给确定开源日期与许可证（网传“2027-01-05”未获官方证实）</td>
+<td>视觉/指令 → 机器人动作与任务执行（官方演示口径）</td>
+<td>未定（承诺开源但未发布 LICENSE 与权重）</td>
+<td>官方宣传“工厂连续 20 小时叠 3294 个料箱”等为厂商自测【厂商自测】；在权重文件与 LICENSE 实际上架前不能当已开源端侧模型</td>
+</tr>
+<tr>
+<td>小米</td>
 <td><a href="https://huggingface.co/XiaomiMiMo" rel="noopener" target="_blank">MiMo-V2-Omni / MiMo-V2-TTS</a>（官方组织页核验无权重仓）（2026 年随 MiMo-V2 系发布（API 服务））</td>
 <td>未披露</td>
 <td>小米多模态全模态 API 型号（本地开源线仍为 MiMo-Audio-7B 等）</td>
 <td>多模态 → 多模态（API）</td>
 <td>闭源 API</td>
 <td>官方 HF 组织无对应权重仓，不可本地下载运行</td>
+</tr>
+<tr>
+<td>智平方 AlphaBrain</td>
+<td>AlphaBrain 2.0（2026-12-29 发布技术报告）</td>
+<td>约 4.8B（第三方解读口径，未核到一手参数表）</td>
+<td>智平方机器人基座模型；媒体报道称“同步开源”，但第三方下载实测指出权重下载与许可证状态矛盾（可下载链接存在但未附明确权重许可证 / 未见正式权重仓许可）</td>
+<td>视觉/语言 → 机器人策略（官方口径）</td>
+<td><strong>权重许可证状态不明（未确认为标准 Apache/MIT）</strong></td>
+<td>在正式 LICENSE 与官方权重仓许可明确前，不按“开源可商用”推荐，商用与二次分发风险高</td>
+</tr>
+<tr>
+<td>Mistral AI</td>
+<td><a href="https://docs.mistral.ai/" rel="noopener" target="_blank">Voxtral 3 语音套件（官方模型目录）</a>（2026-10-20 上架发布）</td>
+<td>未披露</td>
+<td>Small Transcribe 3 / Mini Transcribe 3 / Mini Transcribe Realtime 3 / Mini TTS 3 套件（STT 与 TTS 分开，非单一全模态对话权重）</td>
+<td>音频 → 文本（STT）或 文本 → 语音（TTS）</td>
+<td>闭源 PREMIER API</td>
+<td>首次整代不开放权重；自托管/主权部署需走 Mistral 企业销售，不可免费下载本地跑</td>
 </tr>
 <tr>
 <td>Meta（MobileLLM）</td>
@@ -14992,7 +15224,7 @@ raw_log_path:
 <p>同类纯云端方案还有字节跳动的实时语音模型 <strong>SeedRealtime</strong>（未在 Hugging Face 开放权重仓），同样只能按云服务调用，不能当作可下载的端侧本地模型。</p>
 <hr/>
 <blockquote>
-<p><strong>文档信息</strong>：标题《端侧大模型全景调研（2026年）》；数据检索与口径截止日 <strong>2026-12-27</strong>。全文由引言、11 个主题正文章与 6 个附录（A–F）组成，关键数据回溯官方模型卡、<code>config.json</code>、论文原表、芯片规格、法规原文与第三方实测，存疑数据已在正文与附录 E.2 中显式标注。建议后续每季度按第 9 章监管清单、第 10 章机构预测修订与第 3 章新模型发布三个维度滚动更新。</p>
+<p><strong>文档信息</strong>：标题《端侧大模型全景调研（2026年）》；数据检索与口径截止日 <strong>2026-12-31</strong>。全文由引言、11 个主题正文章与 6 个附录（A–F）组成，关键数据回溯官方模型卡、<code>config.json</code>、论文原表、芯片规格、法规原文与第三方实测，存疑数据已在正文与附录 E.2 中显式标注。建议后续每季度按第 9 章监管清单、第 10 章机构预测修订与第 3 章新模型发布三个维度滚动更新。</p>
 </blockquote>
 </main></div><button id="back-top">回到顶部</button><script>
 (function(){
