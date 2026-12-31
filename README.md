@@ -4,18 +4,18 @@
 
 在线阅读入口：<https://zuoqing1988.github.io/llm-research/>
 
-本仓库发布「大模型研究」2026 年版长文。各篇为自包含 HTML 页面，保留侧栏目录、表格、内嵌图与公式，请通过 GitHub Pages 链接阅读；直接在本仓库中打开 `.html` 文件只会看到源码。
+本仓库发布「大模型研究」2026 年版长文。各篇为自包含 HTML 页面，保留侧栏目录、表格、内嵌图与公式，请通过 GitHub Pages 链接阅读；直接在本仓库中打开 `.html` 文件只会看到源码。有精简版的文章将完整版与精简版放在同一条目中。
 
 ## 2026 年版
 
 - [LLM/VLM 智能起源（2026年）](https://zuoqing1988.github.io/llm-research/llm-vlm-origins-2026.html) — 正文约 8.1 万字 · 附录约 2.0 万字 · 全文约 10.1 万字
-- [通用大模型端到端生产工序全景（2026年）](https://zuoqing1988.github.io/llm-research/llm-production-pipeline-2026.html) — 正文约 18.2 万字 · 附录约 0.6 万字 · 全文约 18.8 万字
-- [前沿结构探索技术讲稿（2026年）](https://zuoqing1988.github.io/llm-research/frontier-architecture-2026.html) — 正文约 55.9 万字 · 附录约 0.2 万字 · 全文约 56.1 万字
-- [大模型 Infra 全景调研（2026年）](https://zuoqing1988.github.io/llm-research/llm-infra-2026.html) — 正文约 31.5 万字 · 附录约 13.2 万字 · 全文约 44.7 万字
-- [Omni 与全双工全景调研（2026年）：从 GPT-4o 到 Skydive](https://zuoqing1988.github.io/llm-research/omni-duplex-2026.html) — 正文约 31.8 万字 · 附录约 5.4 万字 · 全文约 37.3 万字
-- [文生图与文生视频全景调研（2026年）](https://zuoqing1988.github.io/llm-research/text-to-image-video-2026.html) — 正文约 29.6 万字 · 附录约 3.4 万字 · 全文约 33.0 万字
-- [视频理解技术全景调研（2026年）](https://zuoqing1988.github.io/llm-research/video-understanding-2026.html) — 正文约 29.0 万字 · 附录约 4.7 万字 · 全文约 33.7 万字
-- [端侧大模型全景调研（2026年）](https://zuoqing1988.github.io/llm-research/on-device-llm-2026.html) — 正文约 12.4 万字 · 附录约 7.3 万字 · 全文约 19.7 万字
+- 通用大模型端到端生产工序全景（2026年）— [完整版 18.8 万字](https://zuoqing1988.github.io/llm-research/llm-production-pipeline-2026.html)（正文约 18.2 万 · 附录约 0.6 万）｜ [精简版 9.3 万字](https://zuoqing1988.github.io/llm-research/llm-production-pipeline-compact-2026.html)（正文约 9.1 万 · 附录约 0.2 万）
+- 前沿结构探索技术讲稿（2026年）— [完整版 56.1 万字](https://zuoqing1988.github.io/llm-research/frontier-architecture-2026.html)（正文约 55.9 万 · 附录约 0.2 万）｜ [精简版 8.7 万字](https://zuoqing1988.github.io/llm-research/frontier-architecture-compact-2026.html)（正文约 8.4 万 · 附录约 0.3 万）
+- 大模型 Infra 全景调研（2026年）— [完整版 44.7 万字](https://zuoqing1988.github.io/llm-research/llm-infra-2026.html)（正文约 31.5 万 · 附录约 13.2 万）｜ [精简版 9.5 万字](https://zuoqing1988.github.io/llm-research/llm-infra-compact-2026.html)（正文约 8.6 万 · 附录约 0.9 万）
+- Omni 与全双工全景调研（2026年）：从 GPT-4o 到 Skydive — [完整版 37.3 万字](https://zuoqing1988.github.io/llm-research/omni-duplex-2026.html)（正文约 31.8 万 · 附录约 5.4 万）｜ [精简版 8.6 万字](https://zuoqing1988.github.io/llm-research/omni-duplex-compact-2026.html)（正文约 8.2 万 · 附录约 0.4 万）
+- 文生图与文生视频全景调研（2026年）— [完整版 33.0 万字](https://zuoqing1988.github.io/llm-research/text-to-image-video-2026.html)（正文约 29.6 万 · 附录约 3.4 万）｜ [精简版 9.7 万字](https://zuoqing1988.github.io/llm-research/text-to-image-video-compact-2026.html)（正文约 9.1 万 · 附录约 0.5 万）
+- 视频理解技术全景调研（2026年）— [完整版 33.7 万字](https://zuoqing1988.github.io/llm-research/video-understanding-2026.html)（正文约 29.0 万 · 附录约 4.7 万）｜ [精简版 9.7 万字](https://zuoqing1988.github.io/llm-research/video-understanding-compact-2026.html)（正文约 8.5 万 · 附录约 1.2 万）
+- 端侧大模型全景调研（2026年）— [完整版 19.7 万字](https://zuoqing1988.github.io/llm-research/on-device-llm-2026.html)（正文约 12.4 万 · 附录约 7.3 万）｜ [精简版 8.4 万字](https://zuoqing1988.github.io/llm-research/on-device-llm-compact-2026.html)（正文约 7.6 万 · 附录约 0.8 万）
 - [决策模型（System One / JEV）文献综述（2026年）](https://zuoqing1988.github.io/llm-research/decision-review-2026.html) — 正文约 7.4 万字 · 附录约 1.9 万字 · 全文约 9.3 万字
 - [检索模型全景调研（2026年）](https://zuoqing1988.github.io/llm-research/retrieval-models-2026.html) — 正文约 4.3 万字 · 附录约 4.0 万字 · 全文约 8.2 万字
 
@@ -28,12 +28,19 @@
 | `index.html` | 站点入口页（按年份分组） |
 | `llm-vlm-origins-2026.html` | LLM/VLM 智能起源（2026年） |
 | `llm-production-pipeline-2026.html` | 通用大模型端到端生产工序全景（2026年） |
+| `llm-production-pipeline-compact-2026.html` | 通用大模型端到端生产工序全景（2026年·精简版） |
 | `frontier-architecture-2026.html` | 前沿结构探索技术讲稿（2026年） |
+| `frontier-architecture-compact-2026.html` | 前沿结构探索技术讲稿（2026年·精简版） |
 | `llm-infra-2026.html` | 大模型 Infra 全景调研（2026年） |
+| `llm-infra-compact-2026.html` | 大模型 Infra 全景调研（2026年·精简版） |
 | `omni-duplex-2026.html` | Omni 与全双工全景调研（2026年）：从 GPT-4o 到 Skydive |
+| `omni-duplex-compact-2026.html` | Omni 与全双工全景调研（2026年·精简版）：从 GPT-4o 到 Skydive |
 | `text-to-image-video-2026.html` | 文生图与文生视频全景调研（2026年） |
+| `text-to-image-video-compact-2026.html` | 文生图与文生视频全景调研（2026年·精简版） |
 | `video-understanding-2026.html` | 视频理解技术全景调研（2026年） |
+| `video-understanding-compact-2026.html` | 视频理解技术全景调研（2026年·精简版） |
 | `on-device-llm-2026.html` | 端侧大模型全景调研（2026年） |
+| `on-device-llm-compact-2026.html` | 端侧大模型全景调研（2026年·精简版） |
 | `decision-review-2026.html` | 决策模型文献综述（2026年） |
 | `retrieval-models-2026.html` | 检索模型全景调研（2026年） |
 | `.nojekyll` | 让 GitHub Pages 原样提供静态文件 |
