@@ -9,7 +9,7 @@
 ## 2026 年版
 
 - [LLM/VLM 智能起源（2026年）](https://zuoqing1988.github.io/llm-research/llm-vlm-origins-2026.html) — 正文约 8.3 万字 · 附录约 2.0 万字 · 全文约 10.3 万字
-- 通用大模型端到端生产工序全景（2026年）— [完整版 19.1 万字](https://zuoqing1988.github.io/llm-research/llm-production-pipeline-2026.html)（正文约 18.4 万 · 附录约 0.6 万）｜ [精简版 12.5 万字](https://zuoqing1988.github.io/llm-research/llm-production-pipeline-compact-2026.html)（正文约 12.2 万 · 附录约 0.2 万）
+- 通用大模型端到端生产工序全景（2026年）— [完整版 19.1 万字](https://zuoqing1988.github.io/llm-research/llm-production-pipeline-2026.html)（正文约 18.5 万 · 附录约 0.6 万）｜ [精简版 12.5 万字](https://zuoqing1988.github.io/llm-research/llm-production-pipeline-compact-2026.html)（正文约 12.3 万 · 附录约 0.2 万）
 - 前沿结构探索技术调研（2026年）— [完整版 54.1 万字](https://zuoqing1988.github.io/llm-research/frontier-architecture-2026.html)（正文约 50.1 万 · 附录约 4.0 万）｜ [精简版 42.0 万字](https://zuoqing1988.github.io/llm-research/frontier-architecture-compact-2026.html)（正文约 39.0 万 · 附录约 3.0 万）
 - 大模型 Infra 全景调研（2026年）— [完整版 46.1 万字](https://zuoqing1988.github.io/llm-research/llm-infra-2026.html)（正文约 32.4 万 · 附录约 13.7 万）｜ [精简版 15.4 万字](https://zuoqing1988.github.io/llm-research/llm-infra-compact-2026.html)（正文约 14.1 万 · 附录约 1.2 万）
 - Omni 与全双工全景调研（2026年）：从 GPT-4o 到 Skydive — [完整版 37.9 万字](https://zuoqing1988.github.io/llm-research/omni-duplex-2026.html)（正文约 32.4 万 · 附录约 5.6 万）｜ [精简版 13.8 万字](https://zuoqing1988.github.io/llm-research/omni-duplex-compact-2026.html)（正文约 12.5 万 · 附录约 1.3 万）
