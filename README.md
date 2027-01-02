@@ -17,9 +17,9 @@
 - 文生图与文生视频全景调研（2026年）— [完整版 35.7 万字](https://zuoqing1988.github.io/llm-research/text-to-image-video-2026.html)（正文约 31.8 万 · 附录约 3.9 万）｜ [精简版 17.3 万字](https://zuoqing1988.github.io/llm-research/text-to-image-video-compact-2026.html)（正文约 16.1 万 · 附录约 1.2 万）
 - 视频理解技术全景调研（2026年）— [完整版 28.4 万字](https://zuoqing1988.github.io/llm-research/video-understanding-2026.html)（正文约 24.5 万 · 附录约 4.0 万）｜ [精简版 17.1 万字](https://zuoqing1988.github.io/llm-research/video-understanding-compact-2026.html)（正文约 14.7 万 · 附录约 2.4 万）
 - 端侧大模型全景调研（2026年）— [完整版 20.5 万字](https://zuoqing1988.github.io/llm-research/on-device-llm-2026.html)（正文约 12.7 万 · 附录约 7.8 万）｜ [精简版 12.8 万字](https://zuoqing1988.github.io/llm-research/on-device-llm-compact-2026.html)（正文约 11.8 万 · 附录约 1.0 万）
-- AI for 网络安全全景调研（2026年）：从智能攻防到模型安全与治理 — [完整版 20.3 万字](https://zuoqing1988.github.io/llm-research/ai4sec-2026.html)（正文约 20.3 万 · 附录约 3.2 万）｜ [精简版 8.9 万字](https://zuoqing1988.github.io/llm-research/ai4sec-compact-2026.html)（正文约 8.9 万 · 附录约 1.7 万）
-- 具身智能全景调研（2026年）— [完整版 18.2 万字](https://zuoqing1988.github.io/llm-research/embodied-ai-2026.html)（正文约 18.2 万 · 附录约 3.3 万）｜ [精简版 9.8 万字](https://zuoqing1988.github.io/llm-research/embodied-ai-compact-2026.html)（正文约 9.8 万 · 附录约 1.8 万）
-- [多智能体系统全景调研（2026年）：默认单循环，组队需证明](https://zuoqing1988.github.io/llm-research/multi-agent-systems-2026.html) — 正文约 12.8 万字 · 附录约 1.3 万字 · 全文约 14.1 万字
+- AI for 网络安全全景调研（2026年）：从智能攻防到模型安全与治理 — [完整版 20.0 万字](https://zuoqing1988.github.io/llm-research/ai4sec-2026.html)（正文约 20.0 万 · 附录约 2.9 万）｜ [精简版 8.8 万字](https://zuoqing1988.github.io/llm-research/ai4sec-compact-2026.html)（正文约 8.8 万 · 附录约 1.5 万）
+- 具身智能全景调研（2026年）— [完整版 18.7 万字](https://zuoqing1988.github.io/llm-research/embodied-ai-2026.html)（正文约 18.7 万 · 附录约 3.4 万）｜ [精简版 8.6 万字](https://zuoqing1988.github.io/llm-research/embodied-ai-compact-2026.html)（正文约 8.6 万 · 附录约 1.6 万）
+- [多智能体系统全景调研（2026年）：默认单循环，组队需证明](https://zuoqing1988.github.io/llm-research/multi-agent-systems-2026.html) — 正文约 6.2 万字 · 附录约 0.9 万字 · 全文约 7.1 万字
 - [决策模型全景调研（2026年）](https://zuoqing1988.github.io/llm-research/decision-review-2026.html) — 正文约 7.9 万字 · 附录约 2.0 万字 · 全文约 9.8 万字
 - [检索模型全景调研（2026年）](https://zuoqing1988.github.io/llm-research/retrieval-models-2026.html) — 正文约 4.3 万字 · 附录约 4.0 万字 · 全文约 8.3 万字
 
